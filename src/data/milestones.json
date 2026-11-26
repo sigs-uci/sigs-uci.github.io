@@ -8,6 +8,27 @@
     "precision": "year_context"
   },
   {
+    "id": "nowruz-invitation-2010",
+    "year": 2010,
+    "title": "A Nowruz invitation in 2010",
+    "summary": "SIGS was listed as organizer of a Nowruz party at the Marconi Automobile Museum in Tustin.",
+    "eventIds": [
+      "nowruz-2010"
+    ],
+    "precision": "day"
+  },
+  {
+    "id": "nowruz-and-namjoo-2011",
+    "year": 2011,
+    "title": "Nowruz and a conversation with Mohsen Namjoo",
+    "summary": "The year's invitations included Nowruz at Pacific Ballroom and a conversation with Mohsen Namjoo at the UCI Student Center.",
+    "eventIds": [
+      "nowruz-2011",
+      "mohsen-namjoo-2011"
+    ],
+    "precision": "day"
+  },
+  {
     "id": "campus-2012",
     "year": 2012,
     "title": "A community on campus",
@@ -153,5 +174,28 @@
       "movie-night-2024"
     ],
     "precision": "day_context_year"
+  },
+  {
+    "id": "games-and-yalda-2025",
+    "year": 2025,
+    "title": "Games and Yalda",
+    "summary": "IAWF and SIGS announced game nights at Palo Verde and Verano. The community celebrated Yalda at Verano Place in December.",
+    "eventIds": [
+      "game-night-iawf-2025-january",
+      "game-night-iawf-2025-february",
+      "yalda-2025"
+    ],
+    "precision": "day"
+  },
+  {
+    "id": "gatherings-and-games-2026",
+    "year": 2026,
+    "title": "Spring gathering and Gol Ya Pooch",
+    "summary": "SIGS gathered at the end of spring quarter and held a Gol Ya Pooch tournament at Verano Place in November.",
+    "eventIds": [
+      "spring-gathering-2026",
+      "gol-ya-pooch-2026"
+    ],
+    "precision": "day"
   }
 ]

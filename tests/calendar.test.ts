@@ -3,14 +3,28 @@ import assert from 'node:assert/strict';
 import { events } from '../src/data/index';
 import { calendarDownload, escapeCalendarText, foldCalendarLine } from '../src/lib/calendar';
 import { eventFixture } from './fixtures/events';
+import { archiveYears } from '../src/lib/archive';
 
 test('historical days never become invented calendar occurrences', () => {
-  for (const event of events.filter(record => record.archiveLabel)) assert.equal(calendarDownload(event), null);
+  for (const event of events.filter(record => record.archiveLabel && !record.startInstant && !record.allDay)) assert.equal(calendarDownload(event), null);
   assert.equal(calendarDownload(eventFixture({ publication: 'draft' })), null);
   assert.equal(calendarDownload(eventFixture({ startInstant: null })), null);
   assert.equal(calendarDownload(eventFixture({ endInstant: '2026-12-13T01:00:00Z' })), null);
   assert.equal(calendarDownload(eventFixture({ startInstant: '2026-12-12T19:00:00' })), null);
   assert.equal(calendarDownload(eventFixture({ startInstant: '2027-02-30T19:00:00Z', endInstant: '2027-03-03T20:00:00Z' })), null);
+});
+
+test('a completed event keeps its confirmed calendar schedule in the year archive', () => {
+  const event = eventFixture({ id: 'november-tournament', eventState: 'completed', archiveLabel: 'Documented gathering',
+    date: { value: '2026-11-14', precision: 'day', contextYear: 2026 },
+    startInstant: '2026-11-14T17:00:00-08:00', endInstant: '2026-11-14T23:00:00-08:00', timeZone: 'America/Los_Angeles' });
+  assert.deepEqual(archiveYears([event]).map(year => ({ year: year.year, ids: year.records.map(record => record.id) })),
+    [{ year: '2026', ids: [event.id] }]);
+  const download = calendarDownload(event)!;
+  assert.ok(download);
+  assert.match(download, /DTSTART:20261115T010000Z/);
+  assert.match(download, /DTEND:20261115T070000Z/);
+  assert.match(download, /STATUS:CONFIRMED/);
 });
 
 test('calendar output uses UTC instants across spring DST and midnight', () => {

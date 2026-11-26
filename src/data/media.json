@@ -40429,5 +40429,515 @@
       "en": "A silent recap shows a group in a swimming pool, with an animated clapping sticker below the photograph.",
       "fa": "مروری بی‌صدا بر مهمانی استخر: عکس گروه در استخر و برچسب متحرک دست‌زدن زیر آن دیده می‌شود."
     }
+  },
+  {
+    "id": "iawf-sigs-game-night-february-2025-poster",
+    "src": "/media/iawf-sigs-game-night-february-2025.webp",
+    "kind": "poster",
+    "width": 1080,
+    "height": 1080,
+    "eventId": "game-night-iawf-2025-february",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Game Night and pizza poster for February 28, 2025, from 6:30 to 10:30 PM at UCI Verano Lounge.",
+      "fa": "پوستر شب بازی و پیتزا در سالن Verano دانشگاه UCI، ۲۸ فوریهٔ ۲۰۲۵، از ۶:۳۰ عصر تا ۱۰:۳۰ شب."
+    },
+    "caption": {
+      "en": "IAWF and SIGS Game Night, February 28, 2025.",
+      "fa": "شب بازی IAWF و SIGS، ۲۸ فوریهٔ ۲۰۲۵."
+    },
+    "credit": "IAW Foundation",
+    "publication": "published",
+    "rights": "approved",
+    "thumbnail": "/media/iawf-sigs-game-night-february-2025-small.webp"
+  },
+  {
+    "id": "gol-ya-pooch-2026-dinner-tables",
+    "src": "/media/gol-ya-pooch-2026-dinner-tables.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-dinner-tables-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "Dinner at the Gol Ya Pooch tournament.",
+      "fa": "شام در تورنومنت گل یا پوچ."
+    },
+    "alt": {
+      "en": "Trays of kebabs, rice and salad are set on round dinner tables.",
+      "fa": "سینی‌های کباب، برنج و سالاد روی میزهای گرد شام چیده شده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-dinner-and-drinks",
+    "src": "/media/gol-ya-pooch-2026-dinner-and-drinks.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-dinner-and-drinks-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "Dinner at the tournament.",
+      "fa": "شام در تورنومنت گل یا پوچ."
+    },
+    "alt": {
+      "en": "Food trays are arranged on one table, with drinks on a smaller table at the back of the room.",
+      "fa": "سینی‌های غذا روی یک میز و نوشیدنی‌ها روی میز کوچک‌تری در انتهای سالن چیده شده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-dinner-menu",
+    "src": "/media/gol-ya-pooch-2026-dinner-menu.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-dinner-menu-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "On the menu for Gol Ya Pooch night.",
+      "fa": "شام شب گل یا پوچ."
+    },
+    "alt": {
+      "en": "Kebabs, rice and serving dishes are arranged together on the dinner table.",
+      "fa": "کباب، برنج و ظرف‌های غذا کنار هم روی میز شام چیده شده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-salad",
+    "src": "/media/gol-ya-pooch-2026-salad.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-salad-small.webp",
+    "kind": "photo",
+    "width": 1500,
+    "height": 2000,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "Salad for the tournament dinner.",
+      "fa": "سالاد برای شام تورنومنت."
+    },
+    "alt": {
+      "en": "A salad tray contains lettuce, tomatoes, cucumber, carrots and red cabbage.",
+      "fa": "سینی سالاد با کاهو، گوجه‌فرنگی، خیار، هویج و کلم قرمز."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-dinner-gathering",
+    "src": "/media/gol-ya-pooch-2026-dinner-gathering.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-dinner-gathering-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "Dinner together at Gol Ya Pooch.",
+      "fa": "شام کنار هم در گل یا پوچ."
+    },
+    "alt": {
+      "en": "Guests stand beside the dinner tables in a room with a yellow wall.",
+      "fa": "مهمانان کنار میزهای شام در سالنی با دیوار زرد ایستاده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-dinner-break",
+    "src": "/media/gol-ya-pooch-2026-dinner-break.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-dinner-break-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "Dinner at Gol Ya Pooch.",
+      "fa": "شام در گل یا پوچ."
+    },
+    "alt": {
+      "en": "Guests hold plates of food near the serving table, with other attendees behind them.",
+      "fa": "چند مهمان با بشقاب غذا کنار میز پذیرایی ایستاده‌اند و دیگران پشت سر آن‌ها هستند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-group-01",
+    "src": "/media/gol-ya-pooch-2026-group-01.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-group-01-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "Gol Ya Pooch at Verano Place, November 14, 2026.",
+      "fa": "گل یا پوچ در Verano Place، ۱۴ نوامبر ۲۰۲۶."
+    },
+    "alt": {
+      "en": "Tournament attendees stand together in the lounge near a screen and a large hanging light.",
+      "fa": "شرکت‌کنندگان تورنومنت کنار نمایشگر و چراغ آویز بزرگ سالن ایستاده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-group-02",
+    "src": "/media/gol-ya-pooch-2026-group-02.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-group-02-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "From our Gol Ya Pooch tournament.",
+      "fa": "از تورنومنت گل یا پوچ ما."
+    },
+    "alt": {
+      "en": "Another photograph of the tournament group standing across the lounge.",
+      "fa": "عکس دیگری از شرکت‌کنندگان تورنومنت که در عرض سالن ایستاده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-group-selfie",
+    "src": "/media/gol-ya-pooch-2026-group-selfie.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-group-selfie-small.webp",
+    "kind": "photo",
+    "width": 2000,
+    "height": 1500,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "The Gol Ya Pooch group at Verano Place.",
+      "fa": "جمع گل یا پوچ در Verano Place."
+    },
+    "alt": {
+      "en": "A wide group selfie shows attendees standing across the lounge.",
+      "fa": "عکس سلفی دسته‌جمعی از شرکت‌کنندگان که در عرض سالن ایستاده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-game-table",
+    "src": "/media/gol-ya-pooch-2026-game-table.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-game-table-small.webp",
+    "kind": "photo",
+    "width": 960,
+    "height": 1280,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "A round of Gol Ya Pooch.",
+      "fa": "یک دست گل یا پوچ."
+    },
+    "alt": {
+      "en": "Players sit on opposite sides of tables during a round of Gol Ya Pooch.",
+      "fa": "بازیکنان هنگام بازی گل یا پوچ در دو سوی میزها نشسته‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-buffet",
+    "src": "/media/gol-ya-pooch-2026-buffet.webp",
+    "thumbnail": "/media/gol-ya-pooch-2026-buffet-small.webp",
+    "kind": "photo",
+    "width": 960,
+    "height": 1280,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "caption": {
+      "en": "Dinner at our Gol Ya Pooch tournament.",
+      "fa": "شام تورنومنت گل یا پوچ SIGS."
+    },
+    "alt": {
+      "en": "A view along the buffet shows salad, rice, kebabs and plates ready for serving.",
+      "fa": "نمایی از میز شام با سالاد، برنج، کباب و بشقاب‌های آمادهٔ پذیرایی."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-dinner",
+    "src": "/media/gol-ya-pooch-2026-dinner.mp4",
+    "thumbnail": "/media/gol-ya-pooch-2026-dinner-small.webp",
+    "kind": "video",
+    "width": 1280,
+    "height": 720,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/gol-ya-pooch-2026-dinner-poster.webp",
+    "duration": 8.413,
+    "audioContent": "ambient",
+    "caption": {
+      "en": "Dinner at Gol Ya Pooch night.",
+      "fa": "شام در شب گل یا پوچ."
+    },
+    "alt": {
+      "en": "Guests talk and serve food beside the dinner tables.",
+      "fa": "مهمانان کنار میزهای شام گفت‌وگو می‌کنند و غذا می‌کشند."
+    },
+    "transcript": {
+      "en": "During the SIGS Gol Ya Pooch tournament, the camera moves past guests talking beside the dinner tables and people serving food.",
+      "fa": "در تورنومنت گل یا پوچ SIGS، دوربین از کنار مهمانانی می‌گذرد که کنار میزهای شام گفت‌وگو می‌کنند و غذا می‌کشند."
+    },
+    "captions": {
+      "en": "/media/gol-ya-pooch-2026-dinner-en.vtt",
+      "fa": "/media/gol-ya-pooch-2026-dinner-fa.vtt"
+    },
+    "audioNote": {
+      "en": "Background conversations are not fully transcribed.",
+      "fa": "گفت‌وگوهای پس‌زمینه به‌طور کامل پیاده نشده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-around-the-tables",
+    "src": "/media/gol-ya-pooch-2026-around-the-tables.mp4",
+    "thumbnail": "/media/gol-ya-pooch-2026-around-the-tables-small.webp",
+    "kind": "video",
+    "width": 406,
+    "height": 720,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/gol-ya-pooch-2026-around-the-tables-poster.webp",
+    "duration": 22.753,
+    "audioContent": "ambient",
+    "caption": {
+      "en": "Around the tables at Gol Ya Pooch.",
+      "fa": "دور میزهای گل یا پوچ."
+    },
+    "alt": {
+      "en": "The camera moves among several tables where teams are playing.",
+      "fa": "دوربین میان چند میز که تیم‌ها دور آن‌ها بازی می‌کنند حرکت می‌کند."
+    },
+    "transcript": {
+      "en": "The camera passes several tables during the Gol Ya Pooch tournament. Players sit facing one another while other guests watch nearby. Brief speech is heard against the room sound.",
+      "fa": "دوربین از کنار چند میز در تورنومنت گل یا پوچ می‌گذرد. بازیکنان روبه‌روی هم نشسته‌اند و مهمانان دیگری نزدیک آن‌ها بازی را تماشا می‌کنند. صدای صحبت کوتاهی در میان صدای محیط شنیده می‌شود."
+    },
+    "captions": {
+      "en": "/media/gol-ya-pooch-2026-around-the-tables-en.vtt",
+      "fa": "/media/gol-ya-pooch-2026-around-the-tables-fa.vtt"
+    },
+    "audioNote": {
+      "en": "Brief speech and background conversation are not fully transcribed.",
+      "fa": "صحبت کوتاه و گفت‌وگوهای پس‌زمینه به‌طور کامل پیاده نشده‌اند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-a-round",
+    "src": "/media/gol-ya-pooch-2026-a-round.mp4",
+    "thumbnail": "/media/gol-ya-pooch-2026-a-round-small.webp",
+    "kind": "video",
+    "width": 406,
+    "height": 720,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/gol-ya-pooch-2026-a-round-poster.webp",
+    "duration": 19.493,
+    "audioContent": "speech",
+    "caption": {
+      "en": "A round of Gol Ya Pooch.",
+      "fa": "یک دست گل یا پوچ."
+    },
+    "alt": {
+      "en": "Players sit around a table, point at hands and talk while others stand behind them.",
+      "fa": "بازیکنان دور میز نشسته‌اند، به دست‌ها اشاره می‌کنند و حرف می‌زنند و دیگران پشت سرشان ایستاده‌اند."
+    },
+    "transcript": {
+      "en": "Players sit around a table during a round of Gol Ya Pooch, with other attendees standing behind them. They gesture towards closed hands and talk over one another.",
+      "fa": "بازیکنان در یک دست گل یا پوچ دور میز نشسته‌اند و چند نفر پشت سر آن‌ها ایستاده‌اند. به دست‌های بسته اشاره می‌کنند و هم‌زمان حرف می‌زنند."
+    },
+    "captions": {
+      "en": "/media/gol-ya-pooch-2026-a-round-en.vtt",
+      "fa": "/media/gol-ya-pooch-2026-a-round-fa.vtt"
+    },
+    "audioNote": {
+      "en": "The timed tracks describe overlapping speech; they are not a verbatim dialogue transcript.",
+      "fa": "زیرنویس‌ها گفت‌وگوی هم‌زمان را توصیف می‌کنند و متن کلمه‌به‌کلمهٔ آن نیستند."
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-gameplay",
+    "src": "/media/gol-ya-pooch-2026-gameplay.mp4",
+    "thumbnail": "/media/gol-ya-pooch-2026-gameplay-small.webp",
+    "kind": "video",
+    "width": 1280,
+    "height": 720,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/gol-ya-pooch-2026-gameplay-poster.webp",
+    "duration": 80.933,
+    "audioContent": "music",
+    "caption": {
+      "en": "At the Gol Ya Pooch table.",
+      "fa": "سر میز گل یا پوچ."
+    },
+    "alt": {
+      "en": "A longer view of players showing and choosing hands while others watch the table.",
+      "fa": "نمای طولانی‌تری از بازیکنان که دست‌ها را نشان می‌دهند و انتخاب می‌کنند و دیگران میز را تماشا می‌کنند."
+    },
+    "transcript": {
+      "en": "A longer view of one Gol Ya Pooch table. Players sit opposite one another, gesture towards hands and react to the round while others watch. Music accompanies the footage.",
+      "fa": "نمای طولانی‌تری از یک میز گل یا پوچ. بازیکنان روبه‌روی هم نشسته‌اند، به دست‌ها اشاره می‌کنند و به جریان بازی واکنش نشان می‌دهند و دیگران تماشا می‌کنند. ویدیو با موسیقی همراه است."
+    },
+    "captions": {
+      "en": "/media/gol-ya-pooch-2026-gameplay-en.vtt",
+      "fa": "/media/gol-ya-pooch-2026-gameplay-fa.vtt"
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-across-the-room",
+    "src": "/media/gol-ya-pooch-2026-across-the-room.mp4",
+    "thumbnail": "/media/gol-ya-pooch-2026-across-the-room-small.webp",
+    "kind": "video",
+    "width": 720,
+    "height": 1280,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/gol-ya-pooch-2026-across-the-room-poster.webp",
+    "duration": 26.516009,
+    "audioContent": "music",
+    "caption": {
+      "en": "Games around the room.",
+      "fa": "بازی‌ها در گوشه‌وکنار سالن."
+    },
+    "alt": {
+      "en": "The camera moves through the room, showing several game tables and nearby spectators.",
+      "fa": "دوربین در سالن حرکت می‌کند و چند میز بازی و تماشاگران کنار آن‌ها را نشان می‌دهد."
+    },
+    "transcript": {
+      "en": "The camera moves through the room during the Gol Ya Pooch tournament. Teams are seated at several tables, with guests standing nearby. Music accompanies the footage.",
+      "fa": "دوربین هنگام تورنومنت گل یا پوچ در سالن حرکت می‌کند. تیم‌ها دور چند میز نشسته‌اند و مهمانانی نزدیک آن‌ها ایستاده‌اند. ویدیو با موسیقی همراه است."
+    },
+    "captions": {
+      "en": "/media/gol-ya-pooch-2026-across-the-room-en.vtt",
+      "fa": "/media/gol-ya-pooch-2026-across-the-room-fa.vtt"
+    }
+  },
+  {
+    "id": "gol-ya-pooch-2026-recap",
+    "src": "/media/gol-ya-pooch-2026-recap.mp4",
+    "thumbnail": "/media/gol-ya-pooch-2026-recap-small.webp",
+    "kind": "video",
+    "width": 1280,
+    "height": 720,
+    "eventId": "gol-ya-pooch-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/gol-ya-pooch-2026-recap-poster.webp",
+    "duration": 31.8,
+    "audioContent": "music",
+    "caption": {
+      "en": "Gol Ya Pooch night, in 32 seconds.",
+      "fa": "خلاصهٔ شب گل یا پوچ در ۳۲ ثانیه."
+    },
+    "alt": {
+      "en": "The tournament poster introduces an edited sequence of games and dinner.",
+      "fa": "پوستر تورنومنت آغازگر مجموعه‌ای تدوین‌شده از تصاویر بازی‌ها و شام است."
+    },
+    "transcript": {
+      "en": "The recap opens with the Gol Ya Pooch tournament poster, then moves through close views of games, another table and the dinner area. Music accompanies the edited footage.",
+      "fa": "خلاصهٔ برنامه با پوستر تورنومنت گل یا پوچ شروع می‌شود و سپس نماهایی نزدیک از بازی‌ها، میز دیگری و محل شام را نشان می‌دهد. ویدیو با موسیقی همراه است."
+    },
+    "captions": {
+      "en": "/media/gol-ya-pooch-2026-recap-en.vtt",
+      "fa": "/media/gol-ya-pooch-2026-recap-fa.vtt"
+    }
   }
 ]

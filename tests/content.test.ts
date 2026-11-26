@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { data, events, media, programs, organization, validatePublicData } from '../src/data/index';
+import { registrationAction } from '../src/lib/events';
 
 test('public content passes validation and keeps the historical evidence split', () => {
   assert.deepEqual(validatePublicData(data), []);
@@ -146,9 +147,13 @@ test('archive facts preserve dates, unknown rooms and closed registration', () =
   for (const [eventId, imageId] of approved) assert.ok(media.some(image => image.id === imageId && image.eventId === eventId && image.publication === 'published' && image.rights === 'approved'));
   for (const event of events.filter(record => record.archiveLabel !== null)) {
     assert.equal(event.registration, 'closed');
-    assert.equal(event.registrationUrl, null);
-    assert.equal(event.startInstant, null);
-    assert.equal(event.endInstant, null);
+    assert.equal(registrationAction(event).href, null);
+    if (!event.startInstant && !event.allDay) {
+      assert.equal(event.startInstant, null);
+      assert.equal(event.endInstant, null);
+      assert.equal(event.generateCalendarDownload, false);
+      assert.equal(event.generateEventStructuredData, false);
+    }
     const imageId = approved.get(event.id);
     if (imageId) assert.ok(event.gallery.includes(imageId));
     for (const id of [...event.gallery, ...(event.heroImage ? [event.heroImage] : [])]) {
@@ -163,8 +168,6 @@ test('archive facts preserve dates, unknown rooms and closed registration', () =
       assert.equal(image.publication, 'published');
       assert.equal(image.rights, 'approved');
     }
-    assert.equal(event.generateCalendarDownload, false);
-    assert.equal(event.generateEventStructuredData, false);
     assert.equal(event.editorial.fa, 'reviewed');
   }
   assert.deepEqual(events.filter(event => event.gallery.includes('jordan-film-weekend-2016-program-poster')).map(event => event.id).sort(), ['a-dragon-arrives-2016', 'a-modest-reception-2016']);

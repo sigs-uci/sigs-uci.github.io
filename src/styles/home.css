@@ -38,6 +38,18 @@
 .gathering-event-poster img{display:block;width:100%;height:auto;object-fit:contain}
 .gathering-event-poster figcaption{font-size:12px;color:var(--muted);margin-top:8px}
 html[lang=fa] .gathering-next-featured h3{line-height:1.55}
+.gathering-recent{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,240px);gap:32px;align-items:center;padding-block:26px 30px;border-bottom:1px solid var(--line)}
+.gathering-recent h2{font-size:13px;line-height:1.5;font-weight:650;color:var(--muted);margin:0 0 10px}
+.gathering-recent h3{font-size:24px;line-height:1.4;font-weight:650;margin:0 0 8px;overflow-wrap:anywhere}
+.gathering-recent h3 a{text-decoration:none}
+.gathering-recent h3 a:hover{text-decoration:underline}
+.gathering-recent p{font-size:14px;line-height:1.7;color:var(--muted);margin:0}
+.gathering-recent .text-link{font-size:14px;min-height:44px;color:var(--cobalt);margin-top:4px}
+.gathering-recent figure{margin:0;min-width:0}
+.gathering-recent figure a{display:block}
+.gathering-recent img{display:block;width:100%;height:auto;max-height:200px;object-fit:contain;border-radius:3px}
+.gathering-recent figcaption{font-size:12px;line-height:1.6;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
+html[lang=fa] .gathering-recent h3{line-height:1.7}
 .gathering-section-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:30px}
 .gathering-section-heading h2{font-size:clamp(28px,2.5vw,34px);line-height:1.16;margin:0;max-width:650px;text-wrap:balance}
 .gathering-section-heading>.text-link{flex-shrink:0;color:var(--ink)}
@@ -108,6 +120,10 @@ html[lang=fa] .gathering-section-heading h2{line-height:1.5}
   .gathering-event-details dd{font-size:15px}
   .gathering-event-actions{margin-top:22px;gap:8px 20px}
   .gathering-event-poster{max-width:390px;justify-self:center}
+  .gathering-recent{grid-template-columns:minmax(0,1fr) minmax(84px,112px);gap:20px;padding-block:24px 28px}
+  .gathering-recent h2{font-size:12px;margin-bottom:8px}
+  .gathering-recent h3{font-size:20px;line-height:1.4}
+  .gathering-recent p,.gathering-recent .text-link{font-size:13px}
   .gathering-community{padding-block:38px}
   .gathering-section-heading{display:block;margin-bottom:24px}
   .gathering-section-heading h2{font-size:28px;max-width:370px}

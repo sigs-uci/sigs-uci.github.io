@@ -109,6 +109,10 @@ export function isFeatureCandidate(event: EventFeatureRecord): boolean {
   return isPublicEvent(event) && !['tentative', 'postponed', 'cancelled'].includes(event.eventState);
 }
 
+function hasConfirmedEventDay(event: EventSchedule): boolean {
+  return Boolean(event.startInstant || event.allDay || (event.date.precision === 'day' && event.date.value));
+}
+
 export function publicEventClocks(records: readonly EventFeatureRecord[]): EventFeatureRecord[] {
   return records.filter(isPublicEvent).map(event => ({
     id: event.id, publication: event.publication, editorial: { ...event.editorial }, eventState: event.eventState,
@@ -121,7 +125,7 @@ export function publicEventClocks(records: readonly EventFeatureRecord[]): Event
 export function featuredEvent<T extends EventFeatureRecord>(records: readonly T[], now = new Date()): T | undefined {
   const publicRecords = records.filter(isFeatureCandidate);
   const currentOrUpcoming = publicRecords.filter(event => ['scheduled', 'rescheduled'].includes(event.eventState)
-    && Boolean(event.startInstant || event.allDay) && !hasEnded(event, now))
+    && hasConfirmedEventDay(event) && !hasEnded(event, now))
     .sort((a, b) => scheduleStart(a) - scheduleStart(b))[0];
   return currentOrUpcoming ?? newestEventsFirst(publicRecords.filter(event => hasEnded(event, now)))[0];
 }
@@ -186,7 +190,7 @@ export function filterEvents<T extends EventSearchRecord>(records: readonly T[],
     if (!isPublicEvent(event)) return false;
     if (filters.year && !String(effectiveDay(event) ?? event.date.contextYear ?? '').startsWith(filters.year)) return false;
     if (filters.category && event.category !== filters.category) return false;
-    if (filters.period === 'upcoming' && (!event.startInstant && !event.allDay
+    if (filters.period === 'upcoming' && (!hasConfirmedEventDay(event)
       || hasEnded(event, now) || !['scheduled', 'rescheduled'].includes(event.eventState))) return false;
     if (filters.period === 'past' && !hasEnded(event, now)) return false;
     const text = filterText([event.title, event.summary, event.venue, event.category, event.searchText, effectiveDay(event), event.date.contextYear, event.eventState].filter(Boolean).join(' '));

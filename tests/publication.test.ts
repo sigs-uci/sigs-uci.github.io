@@ -41,13 +41,16 @@ test('stories cannot publish into a disabled locale or with draft editorial stat
   assert.equal(isPublicStory({ ...story, editorial: 'draft' }, ['en', 'fa']), false);
 });
 
-test('historical events emit no Event metadata and future metadata reflects cancellation', () => {
-  for (const event of events.filter(record => record.archiveLabel !== null)) assert.equal(eventMetadata(event), null);
+test('date-only historical records omit Event metadata and precise lifecycle data stays available', () => {
+  for (const event of events.filter(record => record.archiveLabel !== null && !record.startInstant && !record.allDay)) assert.equal(eventMetadata(event), null);
   const future = eventFixture({ generateEventStructuredData: true, eventState: 'cancelled', registration: 'closed' });
   const metadata = eventMetadata(future)!;
   assert.equal(metadata.eventStatus, 'https://schema.org/EventCancelled');
   assert.equal(metadata.startDate, future.startInstant);
   assert.equal(eventMetadata({ ...future, startInstant: null }), null);
+  const completed = { ...future, eventState: 'completed' as const, archiveLabel: 'Documented gathering' as const };
+  assert.equal(eventMetadata(completed)?.startDate, completed.startInstant);
+  assert.equal(eventMetadata(completed)?.endDate, completed.endInstant);
   assert.equal(organizationMetadata.email, 'sigs@uci.edu');
   assert.equal('taxID' in organizationMetadata, false);
 });

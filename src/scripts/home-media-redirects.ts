@@ -1,15 +1,24 @@
 import { canonicalMediaTarget, type MediaRedirectBrowser, type MediaRedirectLocation, type RedirectCollection, type RedirectMedia } from './media-redirects';
 
 const previousHomeMoments = [
-  'nowruz-2017-photo-017', 'yalda-2018-kamyar-performance', 'yalda-2019-photo-001', 'mehmooni-2018-photo-001',
-  'welcome-2023-photo-002', 'beach-volleyball-2018-recap', 'boat-outing-image-071', 'halloween-2018-photo-019',
-  'yalda-2018-photo-015', 'nowruz-2019-photo-016', 'nowruz-2019-k-von-invitation', 'nowruz-2019-dance-rehearsal',
-  'community-meals-video-093', 'bonfire-fall-2017-photo-007', 'football-gathering-recap', 'iftar-2017-photo-003',
-  'taco-tuesday-2018-recap', 'welcome-2018-community', 'yalda-2019-sandy-invitation', 'yalda-2016-photo-011',
-  'community-meals-video-091', 'poetry-night-2019-photo', 'beach-gatherings-video-050', 'nowruz-2019-photo-010',
-  'beach-gatherings-image-083', 'community-meals-image-110', 'community-meals-video-092', 'costume-and-karaoke-image-087',
-  'watching-football-image-119', 'innovation-forum-2018-community', 'yalda-2018-kamyar-invitation', 'beach-gatherings-video-051',
-  'group-portraits-image-118', 'community-meals-video-094', 'beach-gatherings-video-052', 'indoor-community-gathering-image-073',
+  'nowruz-2017-photo-017', 'yalda-2018-kamyar-performance', 'yalda-2019-photo-001',
+  'mehmooni-2018-photo-001', 'welcome-2023-photo-002', 'beach-volleyball-2018-recap',
+  'boat-outing-image-071', 'halloween-2018-photo-019', 'yalda-2018-photo-015',
+  'nowruz-2019-photo-016', 'nowruz-2019-k-von-invitation', 'nowruz-2019-dance-rehearsal',
+  'community-meals-video-093', 'bonfire-fall-2017-photo-007', 'football-gathering-recap',
+  'iftar-2017-photo-003', 'taco-tuesday-2018-recap', 'welcome-2018-community',
+  'yalda-2019-sandy-invitation', 'yalda-2016-photo-011', 'community-meals-video-091',
+  'poetry-night-2019-photo', 'beach-gatherings-video-050', 'nowruz-2019-photo-010',
+  'beach-gatherings-image-083', 'community-meals-image-110', 'community-meals-video-092',
+  'costume-and-karaoke-image-087', 'watching-football-image-119', 'innovation-forum-2018-community',
+  'yalda-2018-kamyar-invitation', 'beach-gatherings-video-051', 'group-portraits-image-118',
+  'community-meals-video-094', 'beach-gatherings-video-052', 'indoor-community-gathering-image-073',
+  'uci-mentoring-session-2024-video', 'beach-gatherings-image-075', 'costume-and-karaoke-image-085',
+  'yalda-2023-archive-clip-04', 'nowruz-celebrations-image-022', 'poetry-night-2019-tombak-video',
+  'nowruz-2019-group-dance-clip-01', 'world-cup-iran-portugal-2018-gathering-clip-01', 'iftar-2019-archive-clip-02',
+  'bonfire-2019-archive-photo-01',
+  'gol-ya-pooch-2026-game-table', 'gol-ya-pooch-2026-recap',
+  'gol-ya-pooch-2026-dinner-gathering', 'gol-ya-pooch-2026-a-round',
 ] as const;
 
 export interface HomeMediaRedirect {

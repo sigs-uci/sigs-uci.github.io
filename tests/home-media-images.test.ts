@@ -26,11 +26,12 @@ test('homepage image candidates declare the real widths of their public thumbnai
   }
 });
 
-test('expanded homepage keeps the previous moments and links each addition to a published event', async () => {
+test('homepage includes the latest gathering and links every selection to a published event', async () => {
   const component = await readFile(new URL('../src/components/HomeMedia.astro', import.meta.url), 'utf8');
   const selected = [...component.match(/const selected = \[([\s\S]*?)\];/)![1].matchAll(/'([^']+)'/g)].map(match => match[1]);
   assert.equal(new Set(selected).size, 20);
-  for (const id of ['group-portraits-image-118', 'community-meals-image-110', 'beach-volleyball-2018-recap',
+  for (const id of ['gol-ya-pooch-2026-game-table', 'gol-ya-pooch-2026-recap',
+    'gol-ya-pooch-2026-dinner-gathering', 'gol-ya-pooch-2026-a-round', 'beach-volleyball-2018-recap',
     'costume-and-karaoke-image-085', 'welcome-2023-photo-002', 'yalda-2018-kamyar-performance',
     'nowruz-celebrations-image-022', 'poetry-night-2019-photo']) assert.ok(selected.includes(id), id);
   const items = selected.map(id => publicMedia.find(item => item.id === id)!);

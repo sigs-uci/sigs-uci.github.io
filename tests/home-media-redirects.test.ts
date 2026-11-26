@@ -34,14 +34,14 @@ test('shared canonical lookup counts approved photographs while videos stay on a
   assert.equal(canonicalMediaTarget(clip, collections, records, 'en', 0), undefined);
 });
 
-test('all 52 removed homepage fragments resolve to existing media in the same language', () => {
+test('all 60 removed homepage fragments resolve to existing media in the same language', () => {
   assert.equal(current.length, 20);
   for (const locale of ['en', 'fa'] as const) {
     const redirects = buildHomeMediaRedirects(current, mediaCollections, publicMedia, locale);
-    assert.equal(redirects.length, 52);
-    assert.equal(new Set(redirects.map(item => item.hash)).size, 52);
-    assert.equal(redirects.filter(item => item.hash.startsWith('#home-moment-')).length, 26);
-    assert.equal(redirects.filter(item => item.hash.endsWith('-caption')).length, 13);
+    assert.equal(redirects.length, 60);
+    assert.equal(new Set(redirects.map(item => item.hash)).size, 60);
+    assert.equal(redirects.filter(item => item.hash.startsWith('#home-moment-')).length, 30);
+    assert.equal(redirects.filter(item => item.hash.endsWith('-caption')).length, 15);
     const map = Object.fromEntries(redirects.map(item => [item.hash, item.href]));
     for (const redirect of redirects) {
       assert.equal(current.includes(redirect.mediaId), false);

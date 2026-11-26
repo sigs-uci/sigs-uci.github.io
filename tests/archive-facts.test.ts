@@ -51,9 +51,10 @@ test('cancelled and rescheduled invitations retain their later outcome', () => {
 test('recovered places and poster associations do not fill unrelated date gaps', () => {
   assert.equal(event('welcome-2019').venue, 'Verano Housing Office, UC Irvine');
   assert.equal(event('pol-media-film-weekend-2019').venue, 'Triangle Square Cinemas');
-  assert.equal(event('secrets-of-the-surface-2020').venue, 'Online');
-  assert.equal(event('nowruz-2022').date.value, null);
-  assert.equal(event('nowruz-2022').venue, null);
+  assert.equal(event('secrets-of-the-surface-2020').venue, 'Online (Zoom webinar)');
+  assert.equal(event('nowruz-2022').date.value, '2022-03-18');
+  assert.equal(event('nowruz-2022').venue, 'Online');
+  assert.equal(event('nowruz-2022').timeDisplay, '4 to 5 PM PDT');
   assert.equal(event('graduate-orientation-2019').date.value, null);
   assert.equal(event('yalda-2021').venue, null);
   const welcome = event('welcome-2020');

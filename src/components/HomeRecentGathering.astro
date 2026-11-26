@@ -1,0 +1,35 @@
+---
+import { href, type Locale } from '../config/site';
+import { events } from '../data';
+import { effectiveDay, formatDate, hasEnded, isPublicEvent, newestEventsFirst } from '../lib/events';
+import { collectionPath, mediaCollections, publicMedia } from '../lib/media';
+import { displayMediaCredit } from '../lib/media-credit';
+import { eventHref, eventLocale, reviewedTranslation } from '../lib/publication';
+import { tr } from '../i18n/ui';
+
+const { locale, featuredId } = Astro.props as { locale: Locale; featuredId?: string };
+const t = (text: string) => tr(locale, text);
+const photographs = publicMedia.filter(item => !item.kind || item.kind === 'photo');
+const recent = newestEventsFirst(events.filter(event => isPublicEvent(event)
+  && event.eventState === 'completed' && hasEnded(event)))
+  .find(event => photographs.some(item => item.eventId === event.id || event.gallery.includes(item.id)));
+const photos = recent ? photographs.filter(item => recent.gallery.includes(item.id) || item.eventId === recent.id) : [];
+const photo = recent && (photographs.find(item => item.id === recent.heroImage) ?? photos[0]);
+const album = recent && mediaCollections.find(collection => collection.eventIds.includes(recent.id));
+const language = recent ? eventLocale(recent, locale) : locale;
+const translation = recent && language === 'fa' ? reviewedTranslation(recent.id) : undefined;
+const credit = photo ? displayMediaCredit(photo.credit, locale) : undefined;
+const destination = recent ? album ? href(locale, collectionPath(album)) : eventHref(recent, locale) : undefined;
+---
+{recent && photo && recent.id !== featuredId && <aside class="wrap gathering-recent" aria-labelledby="recent-gathering-title" data-recent-gathering={recent.id}>
+  <div>
+    <h2 id="recent-gathering-title">{t('From our last gathering')}</h2>
+    <h3 lang={language}><a href={eventHref(recent, locale)}>{translation?.title ?? recent.title}</a></h3>
+    <p><time datetime={effectiveDay(recent) ?? undefined}><bdi>{formatDate(recent, locale)}</bdi></time></p>
+    <a class="text-link" href={destination}>{t(album ? 'Browse the full album' : 'View event details')} <span aria-hidden="true">↗</span></a>
+  </div>
+  <figure>
+    <a href={destination}><img src={photo.thumbnail ?? photo.src} width={photo.width} height={photo.height} alt={photo.alt[locale]} loading="lazy" decoding="async" /></a>
+    {credit && <figcaption dir="auto">{credit}</figcaption>}
+  </figure>
+</aside>}

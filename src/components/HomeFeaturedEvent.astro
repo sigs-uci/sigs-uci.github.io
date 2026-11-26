@@ -5,6 +5,7 @@ import { featuredEvent, isFeatureCandidate, publicEventClocks } from '../lib/eve
 import { publicMedia } from '../lib/media';
 import { tr } from '../i18n/ui';
 import HomeFeaturedEventCard from './HomeFeaturedEventCard.astro';
+import HomeRecentGathering from './HomeRecentGathering.astro';
 
 const { locale } = Astro.props as { locale: Locale };
 const candidates = events.filter(isFeatureCandidate);
@@ -15,6 +16,7 @@ const poster = feature && publicMedia.some(item => item.id === feature.heroImage
   <section class:list={['wrap', 'gathering-next', { 'gathering-next-featured': Boolean(feature), 'gathering-next-with-poster': Boolean(poster) }]} aria-labelledby="next-title" data-feature-content data-featured-event={feature?.id ?? ''}>
     <HomeFeaturedEventCard event={feature} locale={locale} headingId="next-title" />
   </section>
+  <HomeRecentGathering locale={locale} featuredId={feature?.id} />
   <div hidden data-pagefind-ignore>
     {candidates.map(event => <template data-feature-template={event.id}><HomeFeaturedEventCard event={event} locale={locale} /></template>)}
     <template data-feature-empty><HomeFeaturedEventCard locale={locale} /></template>

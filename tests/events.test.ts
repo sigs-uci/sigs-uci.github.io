@@ -4,6 +4,7 @@ import { events, eventTranslations } from '../src/data/index';
 import { campusDay, filterEvents, filtersFromQuery, filtersToQuery, formatDate, isPublicEvent,
   featuredEvent, nextEvent, newestEventsFirst, normalizeSearch, registrationAction } from '../src/lib/events';
 import { eventFixture, testClock } from './fixtures/events';
+import { calendarDownload } from '../src/lib/calendar';
 
 test('next event excludes every ineligible lifecycle and publication state', () => {
   const eligible = eventFixture({ id: 'eligible', eventState: 'rescheduled' });
@@ -60,15 +61,37 @@ test('homepage feature excludes drafts and unsupported lifecycle states', () => 
   const excluded = ['tentative', 'cancelled', 'postponed'].map(eventState => eventFixture({ eventState: eventState as typeof recent.eventState }));
   excluded.push(eventFixture({ publication: 'draft' }));
   excluded.push(eventFixture({ editorial: { en: 'draft', fa: 'not_translated' } }));
-  excluded.push(eventFixture({ startInstant: null, endInstant: null }));
+  excluded.push(eventFixture({ date: { value: null, precision: 'year_context', contextYear: 2026 }, startInstant: null, endInstant: null }));
   excluded.push({ ...eventFixture(), synthetic: true } as typeof recent);
   assert.equal(featuredEvent([...excluded, recent], testClock)?.id, 'recent');
   assert.equal(featuredEvent(excluded, testClock), undefined);
 });
 
+test('a confirmed day can lead the homepage before its time is announced', () => {
+  const recent = eventFixture({ id: 'recent', date: { value: '2026-11-14', precision: 'day', contextYear: 2026 },
+    eventState: 'completed', startInstant: null, endInstant: null });
+  const dateOnly = eventFixture({ id: 'date-only', date: { value: '2026-12-19', precision: 'day', contextYear: 2026 },
+    startInstant: null, endInstant: null, allDay: null, registration: 'not_open',
+    generateCalendarDownload: false, generateEventStructuredData: false });
+  const later = eventFixture({ id: 'later', date: { value: '2027-01-09', precision: 'day', contextYear: 2027 },
+    startInstant: '2027-01-09T18:00:00-08:00', endInstant: '2027-01-09T21:00:00-08:00' });
+  const uncertain = { ...dateOnly, id: 'uncertain', date: { value: '2026-12-18', precision: 'day_context_year' as const, contextYear: 2026 } };
+  const records = [recent, uncertain, later, dateOnly];
+  assert.equal(featuredEvent(records, new Date('2026-11-26T12:00:00-08:00'))?.id, dateOnly.id);
+  assert.equal(featuredEvent(records, new Date('2026-12-19T23:59:59-08:00'))?.id, dateOnly.id);
+  assert.equal(featuredEvent(records, new Date('2026-12-20T00:00:00-08:00'))?.id, later.id);
+  assert.equal(featuredEvent([recent, uncertain], new Date('2026-11-26T12:00:00-08:00'))?.id, recent.id);
+  assert.deepEqual(filterEvents(records, { period: 'upcoming' }, new Date('2026-11-26T12:00:00-08:00')).map(event => event.id), [later.id, dateOnly.id]);
+  assert.deepEqual(filterEvents([dateOnly], { period: 'upcoming' }, new Date('2026-12-20T00:00:00-08:00')), []);
+  assert.equal(registrationAction(dateOnly).href, null);
+  assert.equal(calendarDownload(dateOnly), null);
+  assert.equal(dateOnly.startInstant, null);
+  assert.equal(dateOnly.allDay, null);
+});
+
 test('date-only filtering uses the campus day and keeps announcements past', () => {
   assert.equal(campusDay(new Date('2026-10-23T03:00:00Z')), '2026-10-22');
-  const historical = events.filter(event => event.archiveLabel);
+  const historical = events.filter(event => event.archiveLabel && !event.startInstant && !event.allDay);
   assert.equal(filterEvents(historical, { period: 'upcoming' }, testClock).length, 0);
   assert.equal(filterEvents(historical, { period: 'past' }, testClock).length, historical.length);
   const films = filterEvents(events, { year: '2019', category: 'film-poetry' }, testClock);

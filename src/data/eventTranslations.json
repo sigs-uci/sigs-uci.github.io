@@ -903,11 +903,11 @@
     "eventId": "gol-ya-pooch-2026",
     "locale": "fa",
     "title": "تورنومنت گل یا پوچ SIGS",
-    "summary": "تیم سه‌نفره‌تان را برای یک شب گل یا پوچ و شام کنار هم آماده کنید. تورنومنت SIGS شنبه ۱۴ نوامبر، از ساعت ۵ عصر تا ۱۱ شب، در سالن چندمنظورهٔ مرکز اجتماعات Verano Place برگزار می‌شود و برای تیم قهرمان جایزه داریم.",
+    "summary": "عکس‌ها و ویدیوهای تورنومنت گل یا پوچ SIGS در مرکز اجتماعات Verano Place، ۱۴ نوامبر ۲۰۲۶.",
     "body": [],
     "status": "reviewed",
-    "sourceRevision": "65fe34488ee09d68fb128c0e5d8ed5054847b371eed82a0f7e6c604f3da630da",
-    "reviewedOn": "2026-10-29"
+    "sourceRevision": "43f2f0ae234711c3e7ab78e263b15a8383b9df0e3a99a28658ba3ed011c9a015",
+    "reviewedOn": "2026-11-26"
   },
   {
     "eventId": "world-cup-iran-egypt-2026",
@@ -1908,5 +1908,85 @@
     "status": "reviewed",
     "sourceRevision": "f9aad9b402ec85d987518dba769ba8592ec7dab2cacf2beea89eac59415b459f",
     "reviewedOn": "2026-11-06"
+  },
+  {
+    "eventId": "nowruz-2010",
+    "locale": "fa",
+    "title": "جشن نوروز ۲۰۱۰",
+    "summary": "دعوت‌نامهٔ جشن نوروز در موزهٔ خودرو مارکونی در تاستین.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "692813bfcb1ae1b90233110d36477c1bb7e15ccf6ba5e8f9fc07376999c89bec",
+    "reviewedOn": "2026-11-26"
+  },
+  {
+    "eventId": "nowruz-2011",
+    "locale": "fa",
+    "title": "جشن نوروز ۲۰۱۱",
+    "summary": "در دعوت‌نامهٔ جشن نوروز در سالن Pacific Ballroom دانشگاه UCI، موسیقی زندهٔ ایرانی، سخنرانی تورج دریایی، مسابقهٔ هفت‌سین، شعرخوانی و شام ایرانی آمده بود.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "a0892dd54dc1739258b5b35bd1036088c2b1365dc36daa8d4ff7d614a885de79",
+    "reviewedOn": "2026-11-26"
+  },
+  {
+    "eventId": "mohsen-namjoo-2011",
+    "locale": "fa",
+    "title": "گفت‌وگو با محسن نامجو",
+    "summary": "SIGS از دانشگاهیان UCI برای گفت‌وگویی فارسی با محسن نامجو دعوت کرده بود. در دعوت‌نامه، پرسش‌وپاسخ با حاضران و پذیرایی در نظر گرفته شده بود.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "3bd3f7054be4b4f331b8f81faebfd19220707e3a9eacc37a391576e59b0783b8",
+    "reviewedOn": "2026-11-26"
+  },
+  {
+    "eventId": "nowruz-2015",
+    "locale": "fa",
+    "title": "جشن نوروز ۲۰۱۵",
+    "summary": "SIGS برای جشن نوروز در ۲۸ مارس ۲۰۱۵ در ارواین دعوت کرده بود.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "c847cc05663b4632f5aa6f0bb262f0f304c6c4d97741db2747bae63b847039aa",
+    "reviewedOn": "2026-11-26"
+  },
+  {
+    "eventId": "docunight-irans-arrow-2017",
+    "locale": "fa",
+    "title": "داکیونایت ۴۲: پیکان",
+    "summary": "داکیونایت و SIGS نمایش فیلم «پیکان» را در سالن نمایش مک‌کورمیک دانشگاه UCI اعلام کرده بودند.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "9656419c563d14064d67e88c43637a904a350e9e6fea24eae3c217f7ef9ced6f",
+    "reviewedOn": "2026-11-26"
+  },
+  {
+    "eventId": "game-night-iawf-2025-january",
+    "locale": "fa",
+    "title": "شب بازی IAWF و SIGS، ژانویهٔ ۲۰۲۵",
+    "summary": "IAWF و SIGS برای یک شب بازی و پیتزا در سالن اجتماعات پالو وردهٔ UCI دعوت کرده بودند.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "a0a4f9ead125a164535100c8c90437f2371cbf19560e20eb96bfbbaa4694d3be",
+    "reviewedOn": "2026-11-26"
+  },
+  {
+    "eventId": "game-night-iawf-2025-february",
+    "locale": "fa",
+    "title": "شب بازی IAWF و SIGS، فوریهٔ ۲۰۲۵",
+    "summary": "IAWF و SIGS شب دیگری از بازی و پیتزا را اعلام کرده بودند؛ این بار در لانژ Verano در UCI.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "7b4c0f41882a870ba7b929264499fc7b296f8210cd6a9d56b2d6035d01109b6e",
+    "reviewedOn": "2026-11-26"
+  },
+  {
+    "eventId": "yalda-2026",
+    "locale": "fa",
+    "title": "شب یلدای SIGS، ۲۰۲۶",
+    "summary": "برای جشن یلدا، ۱۹ دسامبر در سالن چندمنظورهٔ Verano Place دانشگاه UCI دور هم جمع می‌شویم. ساعت و جزئیات ثبت‌نام را به‌زودی اعلام می‌کنیم.",
+    "body": [],
+    "status": "reviewed",
+    "sourceRevision": "aceecb13b6c26c8accf221e2e47401347c7d5159e097204ee1dac1461db42891",
+    "reviewedOn": "2026-11-26"
   }
 ]

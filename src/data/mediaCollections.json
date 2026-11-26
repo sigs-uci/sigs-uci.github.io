@@ -1979,7 +1979,8 @@
       "csulb-yalda-invitation-video",
       "shabhaye-tehran-la-2024-promotion-video",
       "ali-azimi-2019-concert-preview-video",
-      "stress-management-2021-speaker-invitation"
+      "stress-management-2021-speaker-invitation",
+      "iawf-sigs-game-night-february-2025-poster"
     ],
     "eventIds": [
       "mafia-night-2021",
@@ -2081,7 +2082,8 @@
       "iransa-csuf-nowruz-2018",
       "doornavazi-album-conversation-2021",
       "shabhaye-tehran-la-2024-07-06",
-      "tehrangeles-nights-2023"
+      "tehrangeles-nights-2023",
+      "game-night-iawf-2025-february"
     ]
   },
   {
@@ -2153,14 +2155,31 @@
       "fa": "گل یا پوچ ۲۰۲۶"
     },
     "description": {
-      "en": "The invitation to the SIGS 3 vs 3 Gol Ya Pooch tournament on November 14, 2026.",
-      "fa": "دعوت‌نامهٔ تورنومنت سه‌به‌سهٔ گل یا پوچ SIGS در ۱۴ نوامبر ۲۰۲۶."
+      "en": "Games, dinner and a look back at our Gol Ya Pooch tournament at Verano Place on November 14, 2026.",
+      "fa": "بازی، شام و خاطرات تورنومنت گل یا پوچ ما در Verano Place، ۱۴ نوامبر ۲۰۲۶."
     },
     "eventIds": [
       "gol-ya-pooch-2026"
     ],
-    "coverId": "gol-ya-pooch-2026-poster",
+    "coverId": "gol-ya-pooch-2026-group-01",
     "mediaIds": [
+      "gol-ya-pooch-2026-group-01",
+      "gol-ya-pooch-2026-recap",
+      "gol-ya-pooch-2026-dinner-tables",
+      "gol-ya-pooch-2026-dinner-and-drinks",
+      "gol-ya-pooch-2026-dinner-menu",
+      "gol-ya-pooch-2026-salad",
+      "gol-ya-pooch-2026-dinner-gathering",
+      "gol-ya-pooch-2026-dinner-break",
+      "gol-ya-pooch-2026-group-02",
+      "gol-ya-pooch-2026-group-selfie",
+      "gol-ya-pooch-2026-game-table",
+      "gol-ya-pooch-2026-buffet",
+      "gol-ya-pooch-2026-dinner",
+      "gol-ya-pooch-2026-around-the-tables",
+      "gol-ya-pooch-2026-a-round",
+      "gol-ya-pooch-2026-gameplay",
+      "gol-ya-pooch-2026-across-the-room",
       "gol-ya-pooch-2026-poster"
     ]
   },
