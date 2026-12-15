@@ -19,6 +19,7 @@ const summary = translation?.summary ?? event.summary;
 const roleNotes: Record<string, string> = { organizer: 'Organized by SIGS.', 'co-organizer': 'Co-organized by SIGS.', 'co-sponsor': 'Co-sponsored by SIGS.', partner: 'In partnership with SIGS.', collaborator: 'In collaboration with SIGS.', participant: 'SIGS took part in this event.', shared_invitation: 'SIGS shared this event with the community.', organizer_named_in_title: 'Announced by SIGS.', organizer_indexed: 'SIGS was listed as the organizer.', board_invitation: 'Invitation shared by the SIGS board.' };
 const roleNote = roleNotes[event.sigsRole];
 const action = registrationAction(event);
+const registrationLabel = event.id === 'yalda-2026' && event.registration === 'open' ? 'Register for Yalda' : action.label;
 const { past, status } = eventViewState(event);
 const pastStatus = elapsedEventStatus(event);
 const hero = media.find(item => item.id === event.heroImage && item.publication === 'published' && item.rights === 'approved');
@@ -53,7 +54,7 @@ const time = formatTimeRange(event, locale);
       </dl>
       {event.registrationNote && (past || !action.href) && <p class="event-historical-note">{t(event.registrationNote)}</p>}
       <div class="event-detail-actions">
-        {!past && action.href && <div class="event-live-registration" data-live-registration><a class="button primary" href={action.href} data-event-registration>{t(action.label)}</a>{event.registrationNote && <p>{t(event.registrationNote)}</p>}</div>}
+        {!past && action.href && <div class="event-live-registration" data-live-registration><a class="button primary" href={action.href} data-event-registration>{t(registrationLabel)}</a>{event.registrationNote && <p>{t(event.registrationNote)}</p>}</div>}
         {event.rulesUrl && <a class="button light" href={event.rulesUrl}>{t('Tournament rules')}</a>}
         {calendar && <a class="button light" href={href('en', `events/${event.slug}/calendar.ics`).replace(/\/$/, '')} download={`${event.slug}.ics`}>{t('Download calendar file')}</a>}
         <p>{t('Questions or a correction?')} <a href={emailLink(`${t('Event question')}: ${title}`)}>{t('Contact SIGS')}</a>.</p>

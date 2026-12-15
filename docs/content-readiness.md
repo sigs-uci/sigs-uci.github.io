@@ -1,8 +1,8 @@
 # Published content and next additions
 
-The site includes 199 events and invitations in English and Persian: Yalda on December 19, 2026, and 198 earlier entries, including two cancelled events. The archive covers 2010 through 2026, retains incomplete dates and distinguishes SIGS events from collaborations, participation and shared invitations. Listings run newest first, with cancellations and schedule changes marked.
+The site includes 199 events and invitations in English and Persian: Yalda on December 20, 2026, and 198 earlier entries, including two cancelled events. The archive covers 2010 through 2026, retains incomplete dates and distinguishes SIGS events from collaborations, participation and shared invitations. Listings run newest first, with cancellations and schedule changes marked.
 
-Yalda is the next gathering, at the Verano Place Multipurpose Room at UCI. Its time, admission and registration details have not been announced, and there is no poster yet. The page shows the confirmed date and venue, with further details to follow. The homepage also links to the completed Gol Ya Pooch tournament on November 14, 2026. Its album includes eleven photographs, six videos and the original poster; the event page retains the rules document and calendar download, with registration marked closed.
+Yalda is the next gathering, on Sunday, December 20, 2026, from 7 to 11 PM Pacific time. It will be at Verano Place Community Center, Multipurpose Room (Sides A & B), 70000 Verano Rd S, Irvine, CA 92617. Both language editions link to the registration form and include the confirmed schedule in event metadata and a calendar download. Admission details and a poster have not been announced. The homepage also links to the completed Gol Ya Pooch tournament on November 14, 2026. Its album includes eleven photographs, six videos and the original poster; the event page retains the rules document and calendar download, with registration marked closed.
 
 Seven historical invitations have been added: Nowruz in 2010, 2011 and 2015; a conversation with Mohsen Namjoo in 2011; the Docunight screening of Iran's Arrow in 2017; and two IAWF and SIGS game nights in 2025. Their dates, venues and SIGS roles were checked against public invitations and listings. These records describe each program as advertised. The February 2025 game-night poster carries an IAW Foundation credit. Event pages use plain explanations of SIGS's involvement.
 
@@ -24,7 +24,7 @@ English and Persian versions cover all 199 event records, six program profiles, 
 
 Before adding further public content, confirm:
 
-- Yalda's time, audience, admission and registration details, along with a poster when one is ready.
+- Yalda's audience and admission details, along with a poster when one is ready.
 - Event names, dates, credits and publication permission for future media additions.
 - Remaining historical date, venue and photo-to-event details where the archive leaves them unknown.
 - A community invitation or membership destination, if one is wanted.

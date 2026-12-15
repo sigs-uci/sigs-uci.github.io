@@ -7683,25 +7683,25 @@
     "title": "SIGS Yalda Night 2026",
     "locale": "en",
     "date": {
-      "value": "2026-12-19",
+      "value": "2026-12-20",
       "precision": "day",
       "contextYear": 2026
     },
-    "timeDisplay": null,
+    "timeDisplay": "7:00 to 11:00 PM Pacific time",
     "timeZone": "America/Los_Angeles",
-    "startInstant": null,
-    "endInstant": null,
-    "venue": "Verano Place Multipurpose Room, UC Irvine",
+    "startInstant": "2026-12-20T19:00:00-08:00",
+    "endInstant": "2026-12-20T23:00:00-08:00",
+    "venue": "Verano Place Community Center, Multipurpose Room (Sides A & B), 70000 Verano Rd S, Irvine, CA 92617",
     "category": "culture",
     "sigsRole": "organizer",
-    "summary": "Join us for Yalda on December 19 at the Verano Place Multipurpose Room at UCI. We'll share the time and registration details when they're ready.",
+    "summary": "Join us for Yalda on Sunday, December 20, from 7 to 11 PM Pacific at the Verano Place Community Center.",
     "occurrenceEvidence": "announced",
     "archiveLabel": null,
     "publication": "published",
     "eventState": "scheduled",
-    "registration": "not_open",
-    "registrationUrl": null,
-    "registrationNote": "Time and registration details will be announced.",
+    "registration": "open",
+    "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScLSmYx0c6IJrJXVIcqMDhIkL-IITgLULgOFKnQWmP2PBUD_g/viewform?usp=dialog",
+    "registrationNote": null,
     "gallery": [],
     "heroImage": null,
     "editorial": {
@@ -7709,7 +7709,9 @@
       "fa": "reviewed"
     },
     "publicSourceLinks": [],
-    "generateCalendarDownload": false,
-    "generateEventStructuredData": false
+    "generateCalendarDownload": true,
+    "generateEventStructuredData": true,
+    "calendarUpdated": "2026-12-15T18:41:06Z",
+    "calendarSequence": 0
   }
 ]
