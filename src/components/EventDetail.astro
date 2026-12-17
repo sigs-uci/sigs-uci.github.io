@@ -17,7 +17,7 @@ const t = (s: string) => tr(locale, s);
 const title = translation?.title ?? event.title;
 const summary = translation?.summary ?? event.summary;
 const roleNotes: Record<string, string> = { organizer: 'Organized by SIGS.', 'co-organizer': 'Co-organized by SIGS.', 'co-sponsor': 'Co-sponsored by SIGS.', partner: 'In partnership with SIGS.', collaborator: 'In collaboration with SIGS.', participant: 'SIGS took part in this event.', shared_invitation: 'SIGS shared this event with the community.', organizer_named_in_title: 'Announced by SIGS.', organizer_indexed: 'SIGS was listed as the organizer.', board_invitation: 'Invitation shared by the SIGS board.' };
-const roleNote = roleNotes[event.sigsRole];
+const roleNote = event.id === 'yalda-2026' ? "Organized by SIGS in collaboration with the Iranian Student Union at UCI and the Iranian Student Association at CSUN. Event partner: Iranian American Women Foundation (IAWF)." : roleNotes[event.sigsRole];
 const action = registrationAction(event);
 const registrationLabel = event.id === 'yalda-2026' && event.registration === 'open' ? 'Register for Yalda' : action.label;
 const { past, status } = eventViewState(event);

@@ -2,13 +2,13 @@
 
 The site includes 199 events and invitations in English and Persian: Yalda on December 20, 2026, and 198 earlier entries, including two cancelled events. The archive covers 2010 through 2026, retains incomplete dates and distinguishes SIGS events from collaborations, participation and shared invitations. Listings run newest first, with cancellations and schedule changes marked.
 
-Yalda is the next gathering, on Sunday, December 20, 2026, from 7 to 11 PM Pacific time. It will be at Verano Place Community Center, Multipurpose Room (Sides A & B), 70000 Verano Rd S, Irvine, CA 92617. Both language editions link to the registration form and include the confirmed schedule in event metadata and a calendar download. Admission details and a poster have not been announced. The homepage also links to the completed Gol Ya Pooch tournament on November 14, 2026. Its album includes eleven photographs, six videos and the original poster; the event page retains the rules document and calendar download, with registration marked closed.
+Yalda is the next gathering, on Sunday, December 20, 2026, from 7 to 11 PM Pacific time. It will be at Verano Place Community Center, Multipurpose Room (Sides A & B), 70000 Verano Rd S, Irvine, CA 92617. Both language editions link to the registration form and include the confirmed schedule in event metadata and a calendar download. The poster is shown on the homepage and event pages. The gathering includes Persian food, Hafez poetry and music, and welcomes students and non-students. SIGS is organizing in collaboration with the Iranian Student Union at UCI and the Iranian Student Association at CSUN, with Iranian American Women Foundation (IAWF) as event partner. Admission pricing remains unconfirmed. The homepage also links to the completed Gol Ya Pooch tournament on November 14, 2026. Its album includes eleven photographs, six videos and the original poster; the event page retains the rules document and calendar download, with registration marked closed.
 
 Seven historical invitations have been added: Nowruz in 2010, 2011 and 2015; a conversation with Mohsen Namjoo in 2011; the Docunight screening of Iran's Arrow in 2017; and two IAWF and SIGS game nights in 2025. Their dates, venues and SIGS roles were checked against public invitations and listings. These records describe each program as advertised. The February 2025 game-night poster carries an IAW Foundation credit. Event pages use plain explanations of SIGS's involvement.
 
 The organization contact is `sigs@uci.edu`. The official Instagram account is linked from Contact and the footer. Current registration for 2026-2027 is user-confirmed. It does not establish tax status, university endorsement or permission to use university branding.
 
-The community library contains 1,653 media records: 1,265 photographs, 228 posters or document pages, and 160 videos in 70 collections. Albums include Nowruz and Yalda celebrations, beach bonfires, Iftar, welcome gatherings, films, professional conversations, football screenings and Gol Ya Pooch. The UCI Class of 2020 cards retain the graduates' printed names and degrees. Separate records retain the March 19, 2024 Nowruz gathering at Verano Place and the March 25 joint USC and SIGS celebration. Shared invitations identify their hosts rather than present every program as a SIGS event.
+The community library contains 1,654 media records: 1,265 photographs, 229 posters or document pages, and 160 videos in 70 collections. Albums include Nowruz and Yalda celebrations, beach bonfires, Iftar, welcome gatherings, films, professional conversations, football screenings and Gol Ya Pooch. The UCI Class of 2020 cards retain the graduates' printed names and degrees. Separate records retain the March 19, 2024 Nowruz gathering at Verano Place and the March 25 joint USC and SIGS celebration. Shared invitations identify their hosts rather than present every program as a SIGS event.
 
 Large photo albums have 36 images per page, with each image available in its full view. The homepage presents 20 selected moments: twelve photographs and eight videos. The complete collections remain in Memories. Earlier photo and video links continue to open the corresponding media after it moves to an event album. Every public community media record belongs to one collection, with English and Persian captions and descriptions. Named creator credits are retained.
 
@@ -24,7 +24,7 @@ English and Persian versions cover all 199 event records, six program profiles, 
 
 Before adding further public content, confirm:
 
-- Yalda's audience and admission details, along with a poster when one is ready.
+- Yalda's admission pricing.
 - Event names, dates, credits and publication permission for future media additions.
 - Remaining historical date, venue and photo-to-event details where the archive leaves them unknown.
 - A community invitation or membership destination, if one is wanted.

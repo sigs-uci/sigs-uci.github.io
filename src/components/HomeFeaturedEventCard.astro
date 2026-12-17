@@ -29,7 +29,7 @@ const past = event && hasEnded(event);
     <p class="gathering-event-status" data-feature-past hidden={!past}>{t('This date has passed. Registration is closed.')}</p>
     <div class="gathering-event-actions"><a class="button primary" href={eventHref(event, locale)}>{t('View event details')} <span aria-hidden="true">↗</span></a><a class="text-link" href={href(locale, 'events')}>{t('View all events')} <span aria-hidden="true">↗</span></a></div>
   </div>
-  {poster && <figure class="gathering-event-poster"><a href={eventHref(event, locale)}><img src={poster.src} width={poster.width} height={poster.height} alt={poster.alt[locale] ?? poster.alt.en} loading="lazy" /></a>{posterCredit && <figcaption dir="auto">{posterCredit}</figcaption>}</figure>}
+  {poster && <figure class="gathering-event-poster"><a href={eventHref(event, locale)}><img src={poster.thumbnail ?? poster.src} width={poster.width} height={poster.height} alt={poster.alt[locale] ?? poster.alt.en} loading="lazy" /></a>{posterCredit && <figcaption dir="auto">{posterCredit}</figcaption>}</figure>}
 </> : <>
   <h2 id={headingId} data-feature-heading>{t('The next gathering')}</h2><p>{t('No new date is posted yet. Contact the team to ask about taking part or helping organize.')}</p><a class="text-link" href={emailLink(t('Connect with SIGS'))}>{t('Email the team')}</a>
 </>}

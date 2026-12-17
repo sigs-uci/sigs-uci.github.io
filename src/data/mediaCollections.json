@@ -1799,8 +1799,8 @@
       "fa": "پوسترها و طرح‌های برنامه‌ها، در کنار نماهایی از سالن‌ها و مکان‌های دیگر."
     },
     "note": {
-      "en": "Venue images are references. The invitations are historical; registration is closed.",
-      "fa": "تصاویر مکان‌ها برای معرفی فضاها آمده‌اند. دعوت‌نامه‌ها مربوط به گذشته‌اند و ثبت‌نام بسته است."
+      "en": "Venue images are references. Check the linked event page for its date and registration details.",
+      "fa": "تصاویر مکان‌ها برای آشنایی با محل هستند. تاریخ و جزئیات ثبت‌نام را در صفحهٔ مرتبط با هر برنامه ببینید."
     },
     "coverId": "movie-night-2024-poster",
     "mediaIds": [
@@ -1980,7 +1980,8 @@
       "shabhaye-tehran-la-2024-promotion-video",
       "ali-azimi-2019-concert-preview-video",
       "stress-management-2021-speaker-invitation",
-      "iawf-sigs-game-night-february-2025-poster"
+      "iawf-sigs-game-night-february-2025-poster",
+      "yalda-night-2026-poster"
     ],
     "eventIds": [
       "mafia-night-2021",

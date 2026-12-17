@@ -7694,7 +7694,7 @@
     "venue": "Verano Place Community Center, Multipurpose Room (Sides A & B), 70000 Verano Rd S, Irvine, CA 92617",
     "category": "culture",
     "sigsRole": "organizer",
-    "summary": "Join us for Yalda on Sunday, December 20, from 7 to 11 PM Pacific at the Verano Place Community Center.",
+    "summary": "Join us for Yalda on Sunday, December 20, with Persian food, Hafez poetry and music. Bring a friend; everyone's welcome.",
     "occurrenceEvidence": "announced",
     "archiveLabel": null,
     "publication": "published",
@@ -7702,8 +7702,10 @@
     "registration": "open",
     "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScLSmYx0c6IJrJXVIcqMDhIkL-IITgLULgOFKnQWmP2PBUD_g/viewform?usp=dialog",
     "registrationNote": null,
-    "gallery": [],
-    "heroImage": null,
+    "gallery": [
+      "yalda-night-2026-poster"
+    ],
+    "heroImage": "yalda-night-2026-poster",
     "editorial": {
       "en": "edited",
       "fa": "reviewed"
@@ -7711,7 +7713,8 @@
     "publicSourceLinks": [],
     "generateCalendarDownload": true,
     "generateEventStructuredData": true,
-    "calendarUpdated": "2026-12-15T18:41:06Z",
-    "calendarSequence": 0
+    "calendarUpdated": "2026-12-17T23:01:57Z",
+    "calendarSequence": 1,
+    "audience": "Everyone is welcome, including non-students"
   }
 ]

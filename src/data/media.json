@@ -40939,5 +40939,29 @@
       "en": "/media/gol-ya-pooch-2026-recap-en.vtt",
       "fa": "/media/gol-ya-pooch-2026-recap-fa.vtt"
     }
+  },
+  {
+    "id": "yalda-night-2026-poster",
+    "src": "/media/yalda-night-2026-poster.webp",
+    "thumbnail": "/media/yalda-night-2026-poster-small.webp",
+    "kind": "poster",
+    "width": 1024,
+    "height": 1536,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Poster for SIGS Yalda Night, Sunday, December 20, from 7 to 11 PM at Verano Place Community Center.",
+      "fa": "پوستر شب یلدای SIGS، یکشنبه ۲۰ دسامبر، ساعت ۷ تا ۱۱ شب در مرکز اجتماعات Verano Place."
+    },
+    "caption": {
+      "en": "SIGS Yalda Night at UCI, December 20, 2026.",
+      "fa": "شب یلدای SIGS در UCI، ۲۰ دسامبر ۲۰۲۶."
+    },
+    "credit": "SIGS",
+    "publication": "published",
+    "rights": "approved"
   }
 ]
