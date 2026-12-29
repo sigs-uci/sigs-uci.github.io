@@ -143,6 +143,47 @@ export interface StoryRecord {
   contextNote?: string;
 }
 
+export interface SupporterRecord {
+  name: string;
+  url?: string | null;
+  logo?: string | null;
+  displayFrom?: string;
+  displayUntil?: string;
+}
+
+export interface SponsorshipTier {
+  amount: number;
+  minimum: boolean;
+  funding: string;
+  recognition: string;
+}
+
+export interface SupportDownload {
+  href: string;
+  label: string;
+  bytes: number;
+  language: 'en';
+}
+
+export interface SupportContent {
+  id: 'support';
+  campaign: string;
+  title: string;
+  description: string;
+  navigationLabel: string;
+  hero: { eyebrow: string; intro: string; primaryAction: string; secondaryAction: string; caption: string; filmAction: string; albumAction: string };
+  story: { title: string; text: string; scope: string };
+  ways: { title: string; items: { target: 'business' | 'giving' | 'funding'; label: string }[] };
+  business: { title: string; intro: string; fallback: string; comparisonCaption: string; headers: { amount: string; funding: string; recognition: string }; tiers: SponsorshipTier[]; sharedRecognition: string[]; customText: string; action: string; customAction: string; download: SupportDownload | null };
+  audience: { title: string; approximateLabel: string; estimates: { value: number; label: string }[]; note: string };
+  giving: { title: string; intro: string; routeParagraph: string | null; fallback: string; action: string; foundationUrl: string | null; foundationLabel: string | null; download: SupportDownload | null };
+  funding: { title: string; intro: string; action: string; download: SupportDownload | null };
+  supporters: { title: string; emptyText: string; populatedText: string; action: string };
+  contact: { title: string; intro: string; subjects: Record<'general' | 'business' | 'custom' | 'personal' | 'funding', string>; collaborationText: string; collaborationAction: string };
+  links: { homeInvitation: string; partnersPrompt: string; partnersAction: string; supportersAction: string };
+  media: { heroId: string; supportingIds: string[]; recapId: string; collectionId: string };
+}
+
 export interface OrganizationRecord {
   name: string;
   shortName: string;
@@ -152,7 +193,7 @@ export interface OrganizationRecord {
   origin: string;
   timeZone: string;
   description: string;
-  currentSponsors: { name: string; url: string | null; logo: string | null }[];
+  currentSponsors: SupporterRecord[];
   telegramInvite: string | null;
   upcomingEvents: string[];
   registration: { status: 'registered'; termId: string; confirmedOn: string; confirmation: 'user_confirmed' };
@@ -169,6 +210,7 @@ export interface MigrationRecord {
 
 export interface PublicData {
   organization: OrganizationRecord;
+  support: SupportContent;
   events: EventRecord[];
   programs: ProgramRecord[];
   programDetails: ProgramDetail[];
@@ -180,7 +222,7 @@ export interface PublicData {
   migrations: MigrationRecord[];
 }
 
-const publicDataKeys = new Set(['organization', 'events', 'programs', 'programDetails', 'milestones', 'resources', 'media', 'stories', 'eventTranslations', 'migrations']);
+const publicDataKeys = new Set(['organization', 'support', 'events', 'programs', 'programDetails', 'milestones', 'resources', 'media', 'stories', 'eventTranslations', 'migrations']);
 const organizationKeys = new Set(['name', 'shortName', 'institution', 'displayName', 'email', 'origin', 'timeZone', 'description', 'currentSponsors', 'telegramInvite', 'upcomingEvents', 'registration', 'historicalAcknowledgments', 'socialChannels']);
 const occurrenceSupported = new Set<OccurrenceEvidence>(['occurrence_corroborated', 'occurrence_reported', 'institutional_retrospective', 'reported_occurrence']);
 const eventKeys = new Set(['id', 'slug', 'title', 'locale', 'date', 'timeDisplay', 'timeZone', 'startInstant', 'endInstant', 'venue', 'category', 'sigsRole', 'summary', 'occurrenceEvidence', 'archiveLabel', 'publication', 'eventState', 'registration', 'registrationUrl', 'registrationNote', 'rulesUrl', 'gallery', 'heroImage', 'editorial', 'publicSourceLinks', 'generateCalendarDownload', 'generateEventStructuredData', 'allDay', 'calendarUpdated', 'calendarSequence', 'accessibility', 'cost', 'audience']);
@@ -215,6 +257,130 @@ function localMediaPath(value: string, extension?: string): boolean {
     && (!extension || value.toLowerCase().endsWith(extension));
 }
 
+export const supporterNameKey = (name: string): string => name.normalize('NFKC').replace(/ي/g, 'ی').replace(/ك/g, 'ک').replace(/\s+/gu, ' ').trim().toLocaleLowerCase('en-US');
+
+export function supporterUrl(value: string): boolean {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password;
+  } catch { return false; }
+}
+
+export const supporterLogoPath = (value: string): boolean => /^\/(?:media|images)\/supporters\/[A-Za-z0-9_/-]+\.(?:svg|webp|png|jpe?g)$/i.test(value) && !value.split('/').some(part => part === '.' || part === '..');
+
+export function validateSupporters(records: readonly SupporterRecord[]): string[] {
+  if (!Array.isArray(records)) return ['organization.currentSponsors: Expected a public supporter list'];
+  const errors: string[] = [];
+  const names = new Set<string>();
+  const fields = new Set(['name', 'url', 'logo', 'displayFrom', 'displayUntil']);
+  records.forEach((record, index) => {
+    const key = `organization.currentSponsors.${index}`;
+    const issue = (message: string) => errors.push(`${key}: ${message}`);
+    if (!record || typeof record !== 'object' || Array.isArray(record)) { issue('Expected a supporter record'); return; }
+    if (Object.keys(record).some(field => !fields.has(field))) issue('Contains an unsupported public field');
+    if (typeof record.name !== 'string' || !record.name.trim() || /[\u0000-\u001f\u007f\u202a-\u202e]/u.test(record.name)) issue('A readable public name is required');
+    else {
+      const name = supporterNameKey(record.name);
+      if (names.has(name)) issue('Public names must be unique');
+      names.add(name);
+    }
+    if (record.url !== undefined && record.url !== null && (typeof record.url !== 'string' || !supporterUrl(record.url))) issue('Outbound links need an ordinary HTTPS URL');
+    if (record.logo !== undefined && record.logo !== null && (typeof record.logo !== 'string' || !supporterLogoPath(record.logo))) issue('Logos need a local supporter image path');
+    for (const field of ['displayFrom', 'displayUntil'] as const) if (record[field] !== undefined && (typeof record[field] !== 'string' || !isDay(record[field]))) issue('Display dates must be valid ISO days');
+    if (record.displayFrom && record.displayUntil && record.displayUntil < record.displayFrom) issue('Display end must follow the start');
+  });
+  return errors;
+}
+
+export function validateSupportContent(content: SupportContent): string[] {
+  const errors: string[] = [];
+  const issue = (path: string, message: string) => errors.push(`support.${path}: ${message}`);
+  const object = (value: unknown, path: string, fields: string[]): value is Record<string, unknown> => {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) { issue(path, 'Expected a content record'); return false; }
+    if (Object.keys(value).some(field => !fields.includes(field))) issue(path, 'Contains an unsupported field');
+    return true;
+  };
+  const text = (value: unknown, path: string) => { if (typeof value !== 'string' || !value.trim()) issue(path, 'Text is required'); };
+  const texts = (value: unknown, path: string, fields: string[]) => {
+    if (object(value, path, fields)) for (const field of fields) text(value[field], `${path}.${field}`);
+  };
+  const download = (value: SupportDownload | null, path: string) => {
+    if (value === null) return;
+    if (!object(value, path, ['href', 'label', 'bytes', 'language'])) return;
+    text(value.label, `${path}.label`);
+    if (typeof value.href !== 'string' || !/^\/documents\/support\/[A-Za-z0-9_.-]+\.pdf$/.test(value.href)) issue(path, 'Documents need a local support PDF path');
+    if (!Number.isInteger(value.bytes) || value.bytes <= 0 || value.language !== 'en') issue(path, 'Documents need their size and language');
+  };
+  if (!object(content, '', ['id', 'campaign', 'title', 'description', 'navigationLabel', 'hero', 'story', 'ways', 'business', 'audience', 'giving', 'funding', 'supporters', 'contact', 'links', 'media'])) return errors;
+  if (content.id !== 'support') issue('id', 'Use the support page identifier');
+  for (const field of ['campaign', 'title', 'description', 'navigationLabel'] as const) text(content[field], field);
+  texts(content.hero, 'hero', ['eyebrow', 'intro', 'primaryAction', 'secondaryAction', 'caption', 'filmAction', 'albumAction']);
+  texts(content.story, 'story', ['title', 'text', 'scope']);
+  texts(content.supporters, 'supporters', ['title', 'emptyText', 'populatedText', 'action']);
+  texts(content.links, 'links', ['homeInvitation', 'partnersPrompt', 'partnersAction', 'supportersAction']);
+  if (object(content.ways, 'ways', ['title', 'items'])) {
+    text(content.ways.title, 'ways.title');
+    if (!Array.isArray(content.ways.items) || content.ways.items.length !== 3) issue('ways.items', 'Keep the three support sections');
+    else {
+      const targets = content.ways.items.map(item => item && typeof item === 'object' ? item.target : undefined);
+      if (targets.join(',') !== 'business,giving,funding') issue('ways.items', 'Support sections must keep their reading order');
+      content.ways.items.forEach((item, index) => { if (object(item, `ways.items.${index}`, ['target', 'label'])) text(item.label, `ways.items.${index}.label`); });
+    }
+  }
+  if (object(content.business, 'business', ['title', 'intro', 'fallback', 'comparisonCaption', 'headers', 'tiers', 'sharedRecognition', 'customText', 'action', 'customAction', 'download'])) {
+    for (const field of ['title', 'intro', 'fallback', 'comparisonCaption', 'customText', 'action', 'customAction'] as const) text(content.business[field], `business.${field}`);
+    texts(content.business.headers, 'business.headers', ['amount', 'funding', 'recognition']);
+    if (!Array.isArray(content.business.tiers) || ![0, 4].includes(content.business.tiers.length)) issue('business.tiers', 'Use four complete contribution options or none');
+    else {
+      let previous = 0;
+      content.business.tiers.forEach((tier, index) => {
+        if (!object(tier, `business.tiers.${index}`, ['amount', 'minimum', 'funding', 'recognition'])) return;
+        if (!Number.isInteger(tier.amount) || tier.amount <= previous || typeof tier.minimum !== 'boolean' || (tier.minimum && index !== content.business.tiers.length - 1)) issue(`business.tiers.${index}`, 'Amounts must increase and only the final option may be a minimum');
+        previous = tier.amount;
+        text(tier.funding, `business.tiers.${index}.funding`); text(tier.recognition, `business.tiers.${index}.recognition`);
+      });
+    }
+    if (!Array.isArray(content.business.sharedRecognition)) issue('business.sharedRecognition', 'Expected recognition paragraphs');
+    else {
+      content.business.sharedRecognition.forEach((paragraph, index) => text(paragraph, `business.sharedRecognition.${index}`));
+      if (Array.isArray(content.business.tiers) && Boolean(content.business.tiers.length) !== Boolean(content.business.sharedRecognition.length)) issue('business.sharedRecognition', 'Shared recognition accompanies complete contribution options');
+    }
+    download(content.business.download, 'business.download');
+  }
+  if (object(content.audience, 'audience', ['title', 'approximateLabel', 'estimates', 'note'])) {
+    for (const field of ['title', 'approximateLabel', 'note'] as const) text(content.audience[field], `audience.${field}`);
+    if (typeof content.audience.approximateLabel === 'string' && content.audience.approximateLabel.split('{number}').length !== 2) issue('audience.approximateLabel', 'Keep one number placeholder in the estimate label');
+    if (!Array.isArray(content.audience.estimates) || content.audience.estimates.length !== 3) issue('audience.estimates', 'Keep separate figures for the three channels');
+    else content.audience.estimates.forEach((estimate, index) => {
+      if (!object(estimate, `audience.estimates.${index}`, ['value', 'label'])) return;
+      if (!Number.isInteger(estimate.value) || estimate.value < 0) issue(`audience.estimates.${index}`, 'Use a nonnegative channel estimate');
+      text(estimate.label, `audience.estimates.${index}.label`);
+    });
+  }
+  if (object(content.giving, 'giving', ['title', 'intro', 'routeParagraph', 'fallback', 'action', 'foundationUrl', 'foundationLabel', 'download'])) {
+    for (const field of ['title', 'intro', 'fallback', 'action'] as const) text(content.giving[field], `giving.${field}`);
+    const route = [content.giving.routeParagraph, content.giving.foundationUrl, content.giving.foundationLabel];
+    if (route.some(value => value !== null)) {
+      route.forEach((value, index) => text(value, `giving.${['routeParagraph', 'foundationUrl', 'foundationLabel'][index]}`));
+      if (content.giving.foundationUrl !== 'https://www.iawfoundation.org/') issue('giving.foundationUrl', 'Use the foundation informational homepage');
+    }
+    download(content.giving.download, 'giving.download');
+  }
+  if (object(content.funding, 'funding', ['title', 'intro', 'action', 'download'])) {
+    for (const field of ['title', 'intro', 'action'] as const) text(content.funding[field], `funding.${field}`);
+    download(content.funding.download, 'funding.download');
+  }
+  if (object(content.contact, 'contact', ['title', 'intro', 'subjects', 'collaborationText', 'collaborationAction'])) {
+    for (const field of ['title', 'intro', 'collaborationText', 'collaborationAction'] as const) text(content.contact[field], `contact.${field}`);
+    texts(content.contact.subjects, 'contact.subjects', ['general', 'business', 'custom', 'personal', 'funding']);
+  }
+  if (object(content.media, 'media', ['heroId', 'supportingIds', 'recapId', 'collectionId'])) {
+    for (const field of ['heroId', 'recapId', 'collectionId'] as const) if (typeof content.media[field] !== 'string' || !slugPattern.test(content.media[field])) issue(`media.${field}`, 'Use an existing media or collection identifier');
+    if (!Array.isArray(content.media.supportingIds) || content.media.supportingIds.length > 2 || new Set(content.media.supportingIds).size !== content.media.supportingIds.length || content.media.supportingIds.some(id => typeof id !== 'string' || !slugPattern.test(id))) issue('media.supportingIds', 'Choose up to two distinct supporting photographs');
+  }
+  return errors;
+}
+
 export function validatePublicData(data: PublicData): string[] {
   const errors: string[] = [];
   const issue = (path: string, message: string) => errors.push(`${path}: ${message}`);
@@ -225,10 +391,15 @@ export function validatePublicData(data: PublicData): string[] {
   for (const key of ['events', 'programs', 'programDetails', 'milestones', 'resources', 'media', 'stories'] as const) unique(data[key], key);
   if (Object.keys(data).some(field => !publicDataKeys.has(field))) issue('data', 'Contains an unsupported public collection');
   if (Object.keys(data.organization).some(field => !organizationKeys.has(field))) issue('organization', 'Contains an unsupported public field');
+  errors.push(...validateSupporters(data.organization.currentSponsors), ...validateSupportContent(data.support));
   const eventIds = new Set(data.events.map(event => event.id));
   const mediaIds = new Set(data.media.map(media => media.id));
   const mediaRecords = new Map(data.media.map(media => [media.id, media]));
   const visibleMedia = (id: string): boolean => mediaRecords.get(id)?.publication === 'published' && mediaRecords.get(id)?.rights === 'approved';
+  if (data.support?.media) {
+    for (const id of [data.support.media.heroId, ...(Array.isArray(data.support.media.supportingIds) ? data.support.media.supportingIds : [])]) if (!visibleMedia(id) || mediaRecords.get(id)?.kind === 'video') issue('support.media', 'Support photographs need published media with permission');
+    if (!visibleMedia(data.support.media.recapId) || mediaRecords.get(data.support.media.recapId)?.kind !== 'video') issue('support.media', 'The recap needs a published video with permission');
+  }
   const slugs = data.events.map(event => event.slug);
   if (new Set(slugs).size !== slugs.length) issue('events', 'Slugs must be unique');
   data.events.forEach(event => {

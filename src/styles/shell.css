@@ -42,3 +42,16 @@
 
 .footer :is(p,a){font-size:14px}
 .footer-bottom,.footer-bottom a{font-size:12px}
+/* Keep the complete navigation on one line before switching to the native menu. */
+.desktop-nav{gap:20px}
+@media(min-width:1024px) and (max-width:1190px){
+  .desktop-nav{display:none}.header-tools{margin-inline-start:auto}
+  .mobile-menu{display:block;position:relative}
+  .mobile-menu summary{list-style:none;cursor:pointer;padding:10px 12px;border:1px solid var(--control);border-radius:6px;min-height:44px;white-space:nowrap}
+  .mobile-menu summary::-webkit-details-marker{display:none}
+  .mobile-menu summary span{margin-inline-start:10px}
+  .mobile-menu[open] summary{background:var(--navy);color:white}
+  .mobile-menu nav{position:absolute;inset-inline-end:0;top:calc(100% + 16px);width:280px;background:white;border:1px solid var(--line);box-shadow:0 12px 36px #071b3820;border-radius:6px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+  .mobile-menu nav a{font-size:14px;padding:10px;text-decoration:none;min-height:44px}
+  .mobile-menu nav a:hover{background:var(--ice)}
+}

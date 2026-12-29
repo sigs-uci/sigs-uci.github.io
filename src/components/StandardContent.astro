@@ -9,6 +9,8 @@ import { eventHref, eventLocale, isPublicStory, reviewedTranslation } from '../l
 import '../styles/editorial.css';
 import { cloudflareWebAnalyticsSiteId } from '../config/analytics';
 import { analyticsSiteId } from '../lib/analytics';
+import { supportContent } from '../lib/support';
+import LocalizedText from './LocalizedText.astro';
 
 const { locale = 'en', path } = Astro.props as { locale: Locale; path: string };
 const t = (text: string) => tr(locale, text);
@@ -74,7 +76,7 @@ const contactRoutes = [
   </>}
 
   {path === 'partners' && <>
-    {organization.currentSponsors.length>0 && <section class="prose"><h2>{t('Current partners')}</h2><ul>{organization.currentSponsors.map(partner=><li>{partner.url?<a href={partner.url}>{partner.name}</a>:partner.name}</li>)}</ul></section>}
+    <section class="partner-support" aria-labelledby="partner-support-title"><h2 id="partner-support-title">{t(supportContent.links.partnersPrompt)}</h2><div><a class="text-link" href={href(locale,'support')}><LocalizedText locale={locale} text={t(supportContent.links.partnersAction)} /><span aria-hidden="true">↗</span></a><a class="text-link" href={`${href(locale,'support')}#our-supporters`}>{t(supportContent.links.supportersAction)} <span aria-hidden="true">↗</span></a></div></section>
     <section class="partner-intro"><p class="eyebrow" style="color:var(--navy)">{t('Start a conversation')}</p><h2>{t('Plan an event with SIGS.')}</h2><p>{t('Want to host a cultural event, welcome new students, or arrange a conversation with the community? We would like to hear from campus groups, alumni, and local organizations.')}</p><a class="button navy" href={emailLink(t('SIGS partnership inquiry'))}>{t('Discuss a collaboration')} <span aria-hidden="true">↗</span></a></section>
     <div class="program-list"><section class="program"><h2>{t('A cultural gathering.')}</h2><p>{t('Help us put on a Nowruz or Yalda celebration. Get in touch about a venue, a performance, or other help with the event.')}</p><a class="text-link" href={contextLink('events/nowruz-2018')} hreflang={contextLanguage('events/nowruz-2018')}>{contextLabel('events/nowruz-2018', 'A Nowruz example from 2018')}{locale === 'fa' && contextLanguage('events/nowruz-2018') === 'en' && <span> ({t('English record')})</span>}</a></section><section class="program"><h2>{t('A professional conversation.')}</h2><p>{t('Past examples include the 2018 Iranian American Innovation Forum and the 2025 Rising Leaders networking invitation. If you have a speaker or topic in mind, send us your idea.')}</p><a class="text-link" href={contextLink('events/innovation-forum-2018')} hreflang={contextLanguage('events/innovation-forum-2018')}>{contextLabel('events/innovation-forum-2018', 'The Iranian American Innovation Forum')}{locale === 'fa' && contextLanguage('events/innovation-forum-2018') === 'en' && <span> ({t('English record')})</span>}</a></section><section class="program"><h2>{t('A welcome to campus.')}</h2><p>{t('Help new students find their feet at UCI. You could share what you know about campus or help arrange a welcome gathering.')}</p><a class="text-link" href={contextLink('events/welcome-2017')} hreflang={contextLanguage('events/welcome-2017')}>{contextLabel('events/welcome-2017', 'The 2017 welcome announcement')}{locale === 'fa' && contextLanguage('events/welcome-2017') === 'en' && <span> ({t('English record')})</span>}</a></section><section class="program"><h2>{t('Film, poetry, and discussion.')}</h2><p>{t('Our past programs include Docunight screenings and Persian Poetry Night. Suggest a film, a poetry session, or a discussion you would like to help organize.')}</p><a class="text-link" href={href(locale, 'community/programs/docunight')}>{t('Read about Docunight')}</a></section></div>
     <section class="prose" style="margin-top:56px"><h2>{t('Historical acknowledgments.')}</h2>{organization.historicalAcknowledgments.map(acknowledgment => <><p>{t('A presentation associated with Yalda 2019 thanks these organizations:')}</p><ul>{acknowledgment.names.map(name => <li>{t(name)}</li>)}</ul><p>{t('These names are part of the 2019 record. Contact the SIGS team about any new partnership.')}</p></>)}</section>
@@ -123,6 +125,9 @@ const contactRoutes = [
   .standard-page .notice h2{font-size:25px;line-height:1.4}
   .standard-page .notice p{max-inline-size:70ch;font-size:16px}
   .standard-page .partner-intro{padding:32px 0;border-block:1px solid var(--line);border-radius:0;background:transparent}
+  .partner-support{padding-block:0 28px}
+  .partner-support h2{font-size:25px;font-weight:600}
+  .partner-support>div{display:flex;gap:8px 32px;flex-wrap:wrap}
   .standard-page .partner-intro h2{font-size:clamp(28px,2.8vw,38px);max-inline-size:22ch}
   .standard-page .partner-intro p:not(.eyebrow){max-inline-size:70ch;font-size:17px;color:var(--muted)}
   .standard-page .callout{padding:4px 0;padding-inline-start:28px;border:0;border-inline-start:1px solid var(--line);border-radius:0;background:transparent}

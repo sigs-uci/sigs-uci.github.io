@@ -1,0 +1,77 @@
+---
+import { href, emailLink, site, type Locale } from '../config/site';
+import { organization } from '../data';
+import { tr, formatNumber } from '../i18n/ui';
+import { publicMedia, mediaCollections, collectionPath } from '../lib/media';
+import { displayMediaCredit } from '../lib/media-credit';
+import { supportContent as content, formatContribution, supportDownload } from '../lib/support';
+import LocalizedText from './LocalizedText.astro';
+import Supporters from './Supporters.astro';
+import '../styles/support.css';
+const { locale } = Astro.props as { locale: Locale };
+const t = (text: string) => tr(locale, text);
+const photo = (id: string) => publicMedia.find(item => item.id === id && (item.kind === 'photo' || !item.kind));
+const hero = photo(content.media.heroId);
+const photographs = content.media.supportingIds.map(photo).filter(item => item !== undefined);
+const album = mediaCollections.find(item => item.id === content.media.collectionId);
+const albumHref = album ? href(locale, collectionPath(album)) : undefined;
+const recap = album?.mediaIds.includes(content.media.recapId) && publicMedia.some(item => item.id === content.media.recapId && item.kind === 'video');
+const instagram = organization.socialChannels.find(channel => channel.name === 'Instagram');
+const businessDownload = supportDownload(content.business.download);
+const givingDownload = supportDownload(content.giving.download);
+const fundingDownload = supportDownload(content.funding.download);
+const downloadSize = (bytes: number) => `${formatNumber(locale, Math.ceil(bytes / 1024))} ${t('KB')}`;
+const downloadLabel = (label: string) => {
+  const text = t(label);
+  return text.replace(/\s*\(PDF\)$/u, '');
+};
+const estimateTemplate = t(content.audience.approximateLabel);
+const [estimatePrefix, estimateSuffix] = estimateTemplate.split('{number}');
+const audienceNote = t(content.audience.note);
+const instagramLabel = instagram ? t(instagram.name) : '';
+const instagramPosition = instagramLabel ? audienceNote.indexOf(instagramLabel) : -1;
+---
+<div class="support-page">
+  <section class="support-opening wrap" aria-labelledby="support-title">
+    <div class="support-introduction">
+      <p class="eyebrow"><LocalizedText locale={locale} text={t(content.hero.eyebrow)} /></p>
+      <h1 id="support-title" data-pagefind-meta="title"><LocalizedText locale={locale} text={t(content.title)} /></h1>
+      <p class="support-intro"><LocalizedText locale={locale} text={t(content.hero.intro)} /></p>
+      <div class="support-actions"><a class="button gold" href={`${href(locale, 'support')}#ways-to-help`}>{t(content.hero.primaryAction)}</a><a class="text-link" href={emailLink(t(content.contact.subjects.general))}><LocalizedText locale={locale} text={t(content.hero.secondaryAction)} /></a></div>
+    </div>
+    {hero && <figure class="support-cover">
+      <a href={albumHref ? `${albumHref}#image-${hero.id}` : hero.src}><img src={hero.src} srcset={hero.thumbnail ? `${hero.thumbnail} 800w, ${hero.src} ${hero.width}w` : undefined} sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1190px) 52vw, 710px" width={hero.width} height={hero.height} loading="eager" fetchpriority="high" alt={hero.alt[locale]} /></a>
+      <figcaption><span>{t(content.hero.caption)}</span>{displayMediaCredit(hero.credit, locale) && <span>{displayMediaCredit(hero.credit, locale)}</span>}</figcaption>
+      {albumHref && <div class="support-photo-links">{recap && <a href={`${albumHref}#${content.media.recapId}`}>{t(content.hero.filmAction)} <span aria-hidden="true">↗</span></a>}<a href={`${albumHref}#photographs`}>{t(content.hero.albumAction)} <span aria-hidden="true">↗</span></a></div>}
+    </figure>}
+  </section>
+
+  <div class="wrap">
+    <section class="support-story" aria-labelledby="support-story-title">
+      <div><h2 id="support-story-title">{t(content.story.title)}</h2><p>{t(content.story.text)}</p><p class="support-scope"><LocalizedText locale={locale} text={t(content.story.scope)} /></p></div>
+      {photographs.length > 0 && <div class="support-story-photos">{photographs.map(item => <figure><a href={albumHref ? `${albumHref}#image-${item.id}` : item.src}><img src={item.src} srcset={item.thumbnail ? `${item.thumbnail} 600w, ${item.src} ${item.width}w` : undefined} sizes="(max-width: 767px) 46vw, 28vw" width={item.width} height={item.height} loading="lazy" decoding="async" alt={item.alt[locale]} /></a><figcaption>{item.caption[locale]}{displayMediaCredit(item.credit, locale) && <span> {displayMediaCredit(item.credit, locale)}</span>}</figcaption></figure>)}</div>}
+    </section>
+
+    <nav id="ways-to-help" class="support-ways" aria-labelledby="support-ways-title"><h2 id="support-ways-title">{t(content.ways.title)}</h2><ul role="list">{content.ways.items.map(item => <li><a href={`${href(locale, 'support')}#${item.target}`}>{t(item.label)}<span aria-hidden="true">↓</span></a></li>)}</ul></nav>
+
+    <section id="business" class="support-business support-section" aria-labelledby="support-business-title">
+      <div class="support-section-heading"><p class="eyebrow">{t(content.campaign)}</p><h2 id="support-business-title">{t(content.business.title)}</h2><p>{t(content.business.tiers.length ? content.business.intro : content.business.fallback)}</p></div>
+      {content.business.tiers.length > 0 && <>
+        <table class="support-comparison" role="table"><caption>{t(content.business.comparisonCaption)}</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">{t(content.business.headers.amount)}</th><th scope="col" role="columnheader">{t(content.business.headers.funding)}</th><th scope="col" role="columnheader">{t(content.business.headers.recognition)}</th></tr></thead><tbody role="rowgroup">{content.business.tiers.map(tier => <tr role="row"><th scope="row" role="rowheader"><bdi>{formatContribution(tier.amount, locale, tier.minimum)}</bdi></th><td role="cell"><span class="support-cell-label" aria-hidden="true">{t(content.business.headers.funding)}</span><LocalizedText locale={locale} text={t(tier.funding)} /></td><td role="cell"><span class="support-cell-label" aria-hidden="true">{t(content.business.headers.recognition)}</span><LocalizedText locale={locale} text={t(tier.recognition)} /></td></tr>)}</tbody></table>
+        {content.business.sharedRecognition.length > 0 && <ul class="support-recognition">{content.business.sharedRecognition.map(text => <li><LocalizedText locale={locale} text={t(text)} /></li>)}</ul>}
+      </>}
+      <div class="support-business-actions"><a class="button navy" href={emailLink(t(content.contact.subjects.business))}>{t(content.business.action)}</a>{businessDownload && <a class="support-download" href={businessDownload.href} type="application/pdf" hreflang="en"><LocalizedText locale={locale} text={downloadLabel(businessDownload.label)} /> <span class="support-download-meta">({locale === 'en' && <>{t('English PDF')}, </>}<bdi>{downloadSize(businessDownload.bytes)}</bdi>)</span></a>}</div>
+      {content.business.tiers.length > 0 && <div class="support-custom"><p>{t(content.business.customText)}</p><a class="text-link" href={emailLink(t(content.contact.subjects.custom))}>{t(content.business.customAction)}<span aria-hidden="true">↗</span></a></div>}
+    </section>
+
+    <section class="support-audience" aria-labelledby="support-audience-title"><h2 id="support-audience-title">{t(content.audience.title)}</h2><dl>{content.audience.estimates.map(estimate => <div><dt>{t(estimate.label)}</dt><dd><span>{estimatePrefix}</span><bdi>{formatNumber(locale, estimate.value, { useGrouping: true })}</bdi><span>{estimateSuffix}</span></dd></div>)}</dl><p>{instagram && instagramPosition >= 0 ? <><LocalizedText locale={locale} text={audienceNote.slice(0, instagramPosition)} /><a href={instagram.url}><LocalizedText locale={locale} text={instagramLabel} /></a><LocalizedText locale={locale} text={audienceNote.slice(instagramPosition + instagramLabel.length)} /></> : <LocalizedText locale={locale} text={audienceNote} />}</p></section>
+
+    <div class="support-other-ways">
+      <section id="giving" class="support-section" aria-labelledby="support-giving-title"><h2 id="support-giving-title">{t(content.giving.title)}</h2><p>{t(content.giving.intro)}</p><p><LocalizedText locale={locale} text={t(content.giving.routeParagraph ?? content.giving.fallback)} /></p><a class="text-link" href={emailLink(t(content.contact.subjects.personal))}>{t(content.giving.action)}<span aria-hidden="true">↗</span></a>{content.giving.foundationUrl && content.giving.foundationLabel && <p class="support-foundation"><a href={content.giving.foundationUrl}><LocalizedText locale={locale} text={t(content.giving.foundationLabel)} /></a></p>}{givingDownload && <a class="support-download" href={givingDownload.href} type="application/pdf" hreflang="en"><LocalizedText locale={locale} text={downloadLabel(givingDownload.label)} /> <span class="support-download-meta">({locale === 'en' && <>{t('English PDF')}, </>}<bdi>{downloadSize(givingDownload.bytes)}</bdi>)</span></a>}</section>
+      <section id="funding" class="support-section" aria-labelledby="support-funding-title"><h2 id="support-funding-title">{t(content.funding.title)}</h2><p>{t(content.funding.intro)}</p><a class="text-link" href={emailLink(t(content.contact.subjects.funding))}>{t(content.funding.action)}<span aria-hidden="true">↗</span></a>{fundingDownload && <a class="support-download" href={fundingDownload.href} type="application/pdf" hreflang="en"><LocalizedText locale={locale} text={downloadLabel(fundingDownload.label)} /> <span class="support-download-meta">({locale === 'en' && <>{t('English PDF')}, </>}<bdi>{downloadSize(fundingDownload.bytes)}</bdi>)</span></a>}</section>
+    </div>
+
+    <Supporters locale={locale} />
+  </div>
+  <section id="contact" class="support-contact" aria-labelledby="support-contact-title"><div class="wrap"><div><h2 id="support-contact-title">{t(content.contact.title)}</h2><p>{t(content.contact.intro)}</p><p class="support-contact-email"><a href={`mailto:${site.email}`}><bdi dir="ltr">{site.email}</bdi></a></p><a class="button gold" href={emailLink(t(content.contact.subjects.general))}><LocalizedText locale={locale} text={t(content.hero.secondaryAction)} /></a></div><p class="support-collaboration">{t(content.contact.collaborationText)}<br/><a href={href(locale, 'partners')}><LocalizedText locale={locale} text={t(content.contact.collaborationAction)} /><span aria-hidden="true">↗</span></a></p></div></section>
+</div>

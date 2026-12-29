@@ -1,0 +1,166 @@
+{
+  "id": "support",
+  "campaign": "Winter and spring 2027",
+  "title": "Support SIGS",
+  "description": "Help Iranian graduate students at UC Irvine connect through cultural gatherings, shared meals and career conversations. Explore giving and sponsorship options.",
+  "navigationLabel": "Support",
+  "hero": {
+    "eyebrow": "Society of Iranian Graduate Students at UC Irvine",
+    "intro": "A game night can be the first time a new student meets someone outside their lab. A dinner can introduce them to a friend or a mentor. Your support helps us keep those moments affordable for graduate students in Irvine.",
+    "primaryAction": "Explore ways to help",
+    "secondaryAction": "Email the SIGS board",
+    "caption": "Yalda Night at Verano Place, December 20, 2026",
+    "filmAction": "Watch the 30-second recap",
+    "albumAction": "See the photos"
+  },
+  "story": {
+    "title": "A place at the table",
+    "text": "More than 120 people joined us for Yalda in December 2026. Students shared a Persian meal, played games and read poetry. We want to make it just as easy to meet people at a small gathering during the quarter.",
+    "scope": "Support on this page funds independent SIGS programs."
+  },
+  "ways": {
+    "title": "Ways to help",
+    "items": [
+      {
+        "target": "business",
+        "label": "Sponsor a program"
+      },
+      {
+        "target": "giving",
+        "label": "Make a personal gift"
+      },
+      {
+        "target": "funding",
+        "label": "Fund a student initiative"
+      }
+    ]
+  },
+  "business": {
+    "title": "Business sponsorships",
+    "intro": "Help cover the cost of a game night, a student dinner or a conversation with alumni. Tell us which program matters to you. We’ll agree on the budget and how to thank your team before you commit.",
+    "fallback": "Your business can help fund a game night, student dinners or a series of alumni conversations. We’ll share a proposed budget and discuss ways to recognize your support in our programs and updates.",
+    "comparisonCaption": "Suggested sponsorships for winter and spring 2027",
+    "headers": {
+      "amount": "Contribution",
+      "funding": "What it helps fund",
+      "recognition": "Proposed recognition"
+    },
+    "tiers": [
+      {
+        "amount": 250,
+        "minimum": false,
+        "funding": "One game night",
+        "recognition": "Your name on one thank-you slide."
+      },
+      {
+        "amount": 500,
+        "minimum": false,
+        "funding": "Two student gatherings",
+        "recognition": "Your name on screen and a spoken thank-you at both gatherings, plus one shared acknowledgment on Telegram."
+      },
+      {
+        "amount": 1000,
+        "minimum": false,
+        "funding": "Two dinners or career panels",
+        "recognition": "Your logo and a spoken thank-you at both events, plus recognition in one Instagram Story, one SIGS program email and one Telegram post."
+      },
+      {
+        "amount": 2500,
+        "minimum": true,
+        "funding": "A series of three events",
+        "recognition": "Your logo and a spoken thank-you at all three events, plus one Instagram feed post, two SIGS program email acknowledgments and two Telegram acknowledgments."
+      }
+    ],
+    "sharedRecognition": [
+      "Each option includes three months of recognition on the SIGS website and a short recap. We share sponsor acknowledgments in our program updates. For eligible events, we can discuss an information table or guest tickets for your team, subject to space and venue approval. We’ll confirm the details in writing."
+    ],
+    "customText": "Have a different amount in mind? We can build a proposal around a specific cost or several programs.",
+    "action": "Discuss a sponsorship",
+    "customAction": "Request a tailored proposal",
+    "download": {
+      "href": "/documents/support/SIGS_Business_Sponsorship_2027.pdf",
+      "label": "Business sponsorship overview (PDF)",
+      "bytes": 241255,
+      "language": "en"
+    }
+  },
+  "audience": {
+    "title": "Our community",
+    "approximateLabel": "About {number}",
+    "estimates": [
+      {
+        "value": 1100,
+        "label": "email contacts"
+      },
+      {
+        "value": 500,
+        "label": "Telegram group members"
+      },
+      {
+        "value": 100,
+        "label": "Telegram channel subscribers"
+      }
+    ],
+    "note": "SIGS estimates from December 2026. Some people follow us in more than one place. We also share program updates on Instagram."
+  },
+  "giving": {
+    "title": "Personal gifts",
+    "intro": "Alumni and friends can help with tea and snacks for a game night, refreshments for two gatherings or meals for student dinners. Gifts of any size are welcome.",
+    "routeParagraph": "Gifts for approved SIGS programs go directly to the Iranian American Women Foundation (IAWF), a 501(c)(3) nonprofit, and may be tax-deductible. With your permission, SIGS and IAWF can thank you by name on both websites. We’ll send you a short update about what your gift helped fund.",
+    "fallback": "Email our board to choose a program and receive the current giving instructions. We’ll share a short update about what your gift helped fund.",
+    "action": "Request giving instructions",
+    "foundationUrl": "https://www.iawfoundation.org/",
+    "foundationLabel": "Iranian American Women Foundation (IAWF)",
+    "download": {
+      "href": "/documents/support/SIGS_Community_Giving_2027_Mail.pdf",
+      "label": "Personal giving overview (PDF)",
+      "bytes": 246703,
+      "language": "en"
+    }
+  },
+  "funding": {
+    "title": "Program funding",
+    "intro": "Foundations, campus units and community organizations can support a specific expense. Examples include bilingual workshop materials, an artist’s fee, sound equipment or space for an alumni panel. We can provide an itemized budget before a decision and a short report on attendance and spending afterward.",
+    "action": "Request a program budget",
+    "download": {
+      "href": "/documents/support/SIGS_Program_Funding_2027.pdf",
+      "label": "Program funding overview (PDF)",
+      "bytes": 243894,
+      "language": "en"
+    }
+  },
+  "supporters": {
+    "title": "Our Supporters",
+    "emptyText": "To everyone who helps students find a place at the table, thank you. If you’d like to support an upcoming gathering, we’d love to hear from you.",
+    "populatedText": "Thank you to the people and organizations helping students gather, share a meal and learn from one another.",
+    "action": "Become a supporter"
+  },
+  "contact": {
+    "title": "Let’s talk",
+    "intro": "Tell us a little about yourself, the program you care about and any budget you have in mind. The student board will follow up with the next steps.",
+    "subjects": {
+      "general": "Supporting SIGS at UC Irvine",
+      "business": "SIGS business sponsorship inquiry",
+      "custom": "A tailored sponsorship proposal for SIGS",
+      "personal": "Giving to a SIGS student program",
+      "funding": "SIGS program budget request"
+    },
+    "collaborationText": "Have an idea for a collaboration?",
+    "collaborationAction": "Work with SIGS"
+  },
+  "links": {
+    "homeInvitation": "Help students find their community in Irvine.",
+    "partnersPrompt": "Interested in funding a student program?",
+    "partnersAction": "See ways to support SIGS",
+    "supportersAction": "Our Supporters"
+  },
+  "media": {
+    "heroId": "yalda-2026-group-01",
+    "supportingIds": [
+      "yalda-2026-persian-dinner",
+      "yalda-2026-table-02"
+    ],
+    "recapId": "yalda-2026-recap",
+    "collectionId": "yalda-2026"
+  }
+}

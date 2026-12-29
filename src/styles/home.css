@@ -152,3 +152,7 @@ html[lang=fa] .gathering-section-heading h2{line-height:1.5}
 }
 @media(max-width:350px){.gathering-opening h1{font-size:32px}.gathering-film{grid-template-columns:100px minmax(0,1fr);gap:18px}.gathering-film h3{font-size:22px}html[lang=fa] .gathering-opening h1{font-size:31px}}
 @media print{.gathering-opening,.gathering-newcomers,.gathering-collaborate{color:var(--ink);background:white}.gathering-opening h1>span{color:var(--ink)}.gathering-actions{display:none}}
+.gathering-collaborate>.gathering-help-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:start}
+.gathering-help-grid>section:last-child{border-inline-start:1px solid var(--line);padding-inline-start:48px}
+.gathering-help-grid>section:last-child h2{font-size:27px;max-inline-size:25ch}
+@media(max-width:767px){.gathering-collaborate>.gathering-help-grid{grid-template-columns:1fr;gap:28px}.gathering-help-grid>section:last-child{border-inline-start:0;border-block-start:1px solid var(--line);padding-inline-start:0;padding-block-start:28px}.gathering-help-grid>section:last-child h2{font-size:25px}}

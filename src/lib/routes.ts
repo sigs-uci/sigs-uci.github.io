@@ -2,6 +2,7 @@ import { programs } from '../data';
 import { archiveYears, archiveDescription } from './archive';
 import { mediaCollections, albumPagePath, albumRoutePages } from './media';
 import type { Locale } from '../config/site';
+import { supportContent } from './support';
 
 export interface PageDefinition {
   path: string;
@@ -23,6 +24,7 @@ const corePages = [
   { path: 'about', title: 'About SIGS', description: 'Learn about the Society of Iranian Graduate Students at UC Irvine and its activities.' },
   { path: 'about/history', title: 'SIGS history', description: 'Look back at SIGS celebrations, outings and student activities by year.' },
   { path: 'partners', title: 'Work with SIGS', description: 'Have an idea for a SIGS event or collaboration? Get in touch with the team.' },
+  { path: 'support', title: supportContent.title, description: supportContent.description },
   { path: 'join', title: 'Join SIGS', description: 'Get in touch with SIGS, attend a gathering, or help organize the next one.' },
   { path: 'contact', title: 'Contact SIGS', description: 'Contact SIGS about joining, events, partnerships, accessibility, or archive corrections.' },
   { path: 'search', title: 'Search SIGS', description: 'Search events, resources, and the SIGS community website.' },

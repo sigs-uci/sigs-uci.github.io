@@ -41563,5 +41563,75 @@
       "en": "/media/yalda-2026-snacks-and-tea-en.vtt",
       "fa": "/media/yalda-2026-snacks-and-tea-fa.vtt"
     }
+  },
+  {
+    "id": "pol-media-film-weekend-2019-tangsir-discussion-excerpt",
+    "src": "/media/pol-media-film-weekend-2019-tangsir-discussion-excerpt.mp4",
+    "thumbnail": "/media/pol-media-film-weekend-2019-tangsir-discussion-excerpt-small.webp",
+    "kind": "video",
+    "width": 720,
+    "height": 720,
+    "eventId": "pol-media-film-weekend-2019",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A speaker holding a microphone sits in front of the cinema screen, with the audience in the foreground.",
+      "fa": "سخنرانی با میکروفن مقابل پردهٔ سینما نشسته و تماشاگران در پیش‌زمینه دیده می‌شوند."
+    },
+    "caption": {
+      "en": "An excerpt from the film Q&A, 2019: Tangsir",
+      "fa": "بخشی از پرسش‌وپاسخ سینمایی ۲۰۱۹: تنگسیر"
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "duration": 8.033333,
+    "videoPoster": "/media/pol-media-film-weekend-2019-tangsir-discussion-excerpt-poster.webp",
+    "audioContent": "speech",
+    "captions": {
+      "en": "/media/captions/pol-media-film-weekend-2019-tangsir-discussion-excerpt-en.vtt",
+      "fa": "/media/captions/pol-media-film-weekend-2019-tangsir-discussion-excerpt-fa.vtt"
+    },
+    "transcript": {
+      "en": "Tangsir, a film that still works so beautifully on the big screen after all this time.",
+      "fa": "تنگسیر، فیلمی که به این زیبایی بعد از مدت‌ها روی پردهٔ سینما هنوز کار می‌کنه."
+    }
+  },
+  {
+    "id": "pol-media-film-weekend-2019-dialect-discussion-excerpt",
+    "src": "/media/pol-media-film-weekend-2019-dialect-discussion-excerpt.mp4",
+    "thumbnail": "/media/pol-media-film-weekend-2019-dialect-discussion-excerpt-small.webp",
+    "kind": "video",
+    "width": 720,
+    "height": 720,
+    "eventId": "pol-media-film-weekend-2019",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Two speakers sit beside a small table below the cinema screen; the speaker on the right holds a microphone.",
+      "fa": "دو سخنران زیر پردهٔ سینما کنار میز کوچکی نشسته‌اند؛ سخنران سمت راست میکروفن در دست دارد."
+    },
+    "caption": {
+      "en": "An excerpt from the film Q&A, 2019: learning an accent",
+      "fa": "بخشی از پرسش‌وپاسخ سینمایی ۲۰۱۹: یاد گرفتن لهجه"
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "duration": 6.066667,
+    "videoPoster": "/media/pol-media-film-weekend-2019-dialect-discussion-excerpt-poster.webp",
+    "audioContent": "speech",
+    "captions": {
+      "en": "/media/captions/pol-media-film-weekend-2019-dialect-discussion-excerpt-en.vtt",
+      "fa": "/media/captions/pol-media-film-weekend-2019-dialect-discussion-excerpt-fa.vtt"
+    },
+    "transcript": {
+      "en": "In the market, so I could pick up that Bushehri accent, the Tangestani accent.",
+      "fa": "توی بازار که بتونم اون لهجهٔ بوشهری رو، تنگستانی رو بگیرم."
+    }
   }
 ]

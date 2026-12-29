@@ -1,0 +1,44 @@
+---
+import { href, type Locale } from '../config/site';
+import { tr } from '../i18n/ui';
+import { supportContent as content, currentSupporters, supporterLogo } from '../lib/support';
+import LocalizedText from './LocalizedText.astro';
+interface Props { locale: Locale; compact?: boolean }
+const { locale, compact = false } = Astro.props;
+const t = (text: string) => tr(locale, text);
+const supporters = currentSupporters().map(record => ({ ...record, image: supporterLogo(record) }));
+const target = `${href(locale, 'support')}#${compact ? 'our-supporters' : 'contact'}`;
+---
+<section class:list={['support-thanks', { 'support-thanks-compact': compact }]} id={compact ? undefined : 'our-supporters'} aria-labelledby={compact ? 'home-supporters-title' : 'supporters-title'}>
+  <div class="support-thanks-heading">
+    <h2 id={compact ? 'home-supporters-title' : 'supporters-title'}><LocalizedText locale={locale} text={t(compact && !supporters.length ? content.links.homeInvitation : content.supporters.title)} /></h2>
+    {!compact && <p><LocalizedText locale={locale} text={t(supporters.length ? content.supporters.populatedText : content.supporters.emptyText)} /></p>}
+    <a class="text-link" href={target}><LocalizedText locale={locale} text={t(compact ? supporters.length ? content.links.supportersAction : content.title : content.supporters.action)} /><span aria-hidden="true">↗</span></a>
+  </div>
+  {supporters.length > 0 && <ul class="supporter-list" role="list">{supporters.map(record => <li>
+    {record.url ? <a href={record.url} class="supporter-name">
+      {record.image && <img src={record.image.src} width={record.image.width} height={record.image.height} loading="lazy" decoding="async" alt="" />}
+      <bdi dir="auto">{record.name}</bdi>
+    </a> : <div class="supporter-name">
+      {record.image && <img src={record.image.src} width={record.image.width} height={record.image.height} loading="lazy" decoding="async" alt="" />}
+      <bdi dir="auto">{record.name}</bdi>
+    </div>}
+  </li>)}</ul>}
+</section>
+<style>
+  .support-thanks{padding-block:64px;border-block-start:1px solid var(--line);scroll-margin-block-start:28px}
+  .support-thanks-heading{max-inline-size:750px}
+  .support-thanks h2{font-size:32px;font-weight:600}
+  .support-thanks p{font-size:17px;color:var(--muted);max-inline-size:62ch}
+  .supporter-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 40px;list-style:none;padding:0;margin:32px 0 0}
+  .supporter-list li{margin:0;min-inline-size:0;display:flex;align-items:center}
+  .supporter-name{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;min-block-size:100px;padding-block:12px;max-inline-size:100%;font-size:17px;text-decoration:none;overflow-wrap:anywhere}
+  a.supporter-name:hover{text-decoration:underline}
+  .supporter-name img{inline-size:auto;block-size:auto;max-inline-size:180px;max-block-size:64px;object-fit:contain;object-position:center}
+  .support-thanks-compact{padding:0;border:0}
+  .support-thanks-compact h2{font-size:27px;max-inline-size:28ch}
+  .support-thanks-compact .supporter-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  @media(max-width:1023px){.supporter-list{grid-template-columns:repeat(3,minmax(0,1fr))}.support-thanks-compact .supporter-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:767px){.support-thanks{padding-block:40px}.support-thanks-compact{padding:0}.support-thanks h2{font-size:28px}.support-thanks-compact h2{font-size:25px}.supporter-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.supporter-name img{max-inline-size:130px}.support-thanks p{font-size:16px}}
+  @media(max-width:350px){.supporter-list,.support-thanks-compact .supporter-list{grid-template-columns:1fr}}
+</style>

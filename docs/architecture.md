@@ -35,3 +35,7 @@ These checks support review; they do not establish accessibility conformance or 
 ## Assets and licensing
 
 Font files and their licenses are served locally. The logo master and derivatives preserve the supplied emblem. Photograph rights are separate and may require credits or removal. Cloudflare Web Analytics uses a public site ID in `src/config/analytics.ts`; its loader runs only on the production HTTPS hostname. The privacy page reflects whether a valid ID is configured. No membership form, payment system or private member database is configured by this static site.
+
+## Support page
+
+`src/components/Support.astro` renders the bilingual `/support/` route from typed `src/data/support.json`. `Supporters.astro` shares the current recognition list with the homepage. `src/lib/support.ts` validates display windows in the campus time zone, resolves safe local logos with dimensions and checks optional PDF downloads. Empty supporter and proposal states are complete contact invitations. The page uses existing media records and album links, with no initial video download or additional JavaScript. Sponsorship terms, giving routes and downloadable materials require content approval before they enter public source.
