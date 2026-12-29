@@ -40963,5 +40963,605 @@
     "credit": "SIGS",
     "publication": "published",
     "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-group-01",
+    "src": "/media/yalda-2026-group-01.webp",
+    "thumbnail": "/media/yalda-2026-group-01-small.webp",
+    "kind": "photo",
+    "width": 2400,
+    "height": 1800,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Ten guests stand behind the decorated Yalda table with candles, fruit and a mirror.",
+      "fa": "ده نفر از مهمانان پشت سفرهٔ یلدا با شمع، میوه و آینه ایستاده‌اند."
+    },
+    "caption": {
+      "en": "Yalda Night at UCI, December 20, 2026.",
+      "fa": "شب یلدا در UCI، ۲۰ دسامبر ۲۰۲۶."
+    },
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-persian-dinner",
+    "src": "/media/yalda-2026-persian-dinner.webp",
+    "thumbnail": "/media/yalda-2026-persian-dinner-small.webp",
+    "kind": "photo",
+    "width": 1800,
+    "height": 2400,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Guests serve rice, salad, chicken and other dishes at the dinner buffet.",
+      "fa": "مهمانان در بوفهٔ شام برنج، سالاد، مرغ و غذاهای دیگر می‌کشند."
+    },
+    "caption": {
+      "en": "Persian dinner at Yalda Night 2026.",
+      "fa": "شام ایرانی در شب یلدای ۲۰۲۶."
+    },
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-dinner-room-01",
+    "src": "/media/yalda-2026-dinner-room-01.webp",
+    "thumbnail": "/media/yalda-2026-dinner-room-01-small.webp",
+    "kind": "photo",
+    "width": 2400,
+    "height": 1800,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Guests stand behind round tables with red cloths, plates and cups in the Verano Place room.",
+      "fa": "مهمانان پشت میزهای گرد با رومیزی قرمز، بشقاب و لیوان در سالن ورانو پلیس ایستاده‌اند."
+    },
+    "caption": {
+      "en": "Yalda Night 2026 at Verano Place.",
+      "fa": "شب یلدای ۲۰۲۶ در ورانو پلیس."
+    },
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-dinner-room-02",
+    "src": "/media/yalda-2026-dinner-room-02.webp",
+    "thumbnail": "/media/yalda-2026-dinner-room-02-small.webp",
+    "kind": "photo",
+    "width": 2400,
+    "height": 1800,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A wide view shows guests talking near the dinner tables and glass doors.",
+      "fa": "نمایی باز از گفت‌وگوی مهمانان کنار میزهای شام و درهای شیشه‌ای."
+    },
+    "caption": {
+      "en": "Yalda Night 2026, December 20.",
+      "fa": "شب یلدای ۲۰۲۶، ۲۰ دسامبر."
+    },
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-dinner-room-03",
+    "src": "/media/yalda-2026-dinner-room-03.webp",
+    "thumbnail": "/media/yalda-2026-dinner-room-03-small.webp",
+    "kind": "photo",
+    "width": 2400,
+    "height": 1800,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Guests chat beside the red-covered tables, with people in the foreground and near the glass doors.",
+      "fa": "مهمانان کنار میزهای با رومیزی قرمز گفت‌وگو می‌کنند و گروهی در پیش‌زمینه و کنار درهای شیشه‌ای دیده می‌شوند."
+    },
+    "caption": {
+      "en": "An evening together at Yalda 2026.",
+      "fa": "شبی در کنار هم در یلدای ۲۰۲۶."
+    },
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-table-01",
+    "src": "/media/yalda-2026-table-01.webp",
+    "thumbnail": "/media/yalda-2026-table-01-small.webp",
+    "kind": "photo",
+    "width": 1350,
+    "height": 2400,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A decorated Yalda table holds pomegranates, watermelon, persimmons, an open Hafez book, a mirror and lit candles.",
+      "fa": "روی سفرهٔ یلدا انار، هندوانه، خرمالو، کتاب باز حافظ، آینه و شمع‌های روشن قرار دارد."
+    },
+    "caption": {
+      "en": "The Yalda table, December 20, 2026.",
+      "fa": "سفرهٔ یلدا، ۲۰ دسامبر ۲۰۲۶."
+    },
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-table-02",
+    "src": "/media/yalda-2026-table-02.webp",
+    "thumbnail": "/media/yalda-2026-table-02-small.webp",
+    "kind": "photo",
+    "width": 1800,
+    "height": 2400,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A portrait view of the red Yalda table shows fruit, an open Hafez book, candles and green envelopes.",
+      "fa": "نمایی عمودی از سفرهٔ قرمز یلدا با میوه، کتاب باز حافظ، شمع و پاکت‌های سبز."
+    },
+    "caption": {
+      "en": "Hafez and fruit on the Yalda table.",
+      "fa": "حافظ و میوه بر سفرهٔ یلدا."
+    },
+    "credit": "Photographer not recorded.",
+    "publication": "published",
+    "rights": "approved"
+  },
+  {
+    "id": "yalda-2026-recap",
+    "src": "/media/yalda-2026-recap.mp4",
+    "thumbnail": "/media/yalda-2026-recap-small.webp",
+    "kind": "video",
+    "width": 1080,
+    "height": 1920,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "An edited recap moves from the decorated Yalda table to the Don't Forget the Lyrics poetry game, dancing, dinner and back to the table.",
+      "fa": "ویدیوی تدوین‌شده‌ای از سفرهٔ یلدا، بازی «شعر یادت نره»، رقص، شام و دوباره سفرهٔ یلدا."
+    },
+    "caption": {
+      "en": "Yalda Night 2026, in 30 seconds.",
+      "fa": "خلاصهٔ شب یلدای ۲۰۲۶ در ۳۰ ثانیه."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-recap-poster.webp",
+    "duration": 30.393,
+    "audioContent": "music",
+    "transcript": {
+      "en": "A Yalda table with fruit, candles and Hafez opens the recap. Music. Poetry game: Don't Forget the Lyrics. Friends dance together in the room. Music continues. Guests clap and share the evening around the dinner tables. Dinner is served at the buffet. The recap returns to the decorated Yalda table.",
+      "fa": "ویدیو با سفرهٔ یلدا، میوه، شمع و حافظ آغاز می‌شود. موسیقی. بازی «شعر یادت نره». دوستان در سالن با هم می‌رقصند. موسیقی ادامه دارد. مهمانان دور میزهای شام نشسته‌اند و دست می‌زنند. شام در بوفه کشیده می‌شود. ویدیو دوباره سفرهٔ یلدا را نشان می‌دهد."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-recap-en.vtt",
+      "fa": "/media/yalda-2026-recap-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-program-01",
+    "src": "/media/yalda-2026-program-01.mp4",
+    "thumbnail": "/media/yalda-2026-program-01-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Guests play Don't Forget the Lyrics near the microphone as the camera pans across the seated audience.",
+      "fa": "مهمانان کنار میکروفن در بازی «شعر یادت نره» شرکت می‌کنند و دوربین از حاضران نشسته در سالن می‌گذرد."
+    },
+    "caption": {
+      "en": "Don't Forget the Lyrics: poetry game, Yalda 2026 (1).",
+      "fa": "بازی «شعر یادت نره» در یلدای ۲۰۲۶، بخش ۱."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-program-01-poster.webp",
+    "duration": 29.502,
+    "audioContent": "music",
+    "transcript": {
+      "en": "Guests play Don't Forget the Lyrics. Music and room sound. The camera pans across guests seated at the dinner tables. The camera returns to the game at the front of the room.",
+      "fa": "مهمانان در بازی «شعر یادت نره» شرکت می‌کنند. موسیقی و صدای سالن. دوربین از مهمانان نشسته دور میزهای شام می‌گذرد. دوربین دوباره بازی در جلوی سالن را نشان می‌دهد."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-program-01-en.vtt",
+      "fa": "/media/yalda-2026-program-01-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-program-02",
+    "src": "/media/yalda-2026-program-02.mp4",
+    "thumbnail": "/media/yalda-2026-program-02-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A wide view shows the Don't Forget the Lyrics poetry game and dinner tables in the Verano Place room.",
+      "fa": "نمایی باز از بازی «شعر یادت نره» و میزهای شام در سالن ورانو پلیس."
+    },
+    "caption": {
+      "en": "Don't Forget the Lyrics: poetry game, Yalda 2026 (2).",
+      "fa": "بازی «شعر یادت نره» در یلدای ۲۰۲۶، بخش ۲."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-program-02-poster.webp",
+    "duration": 17.3,
+    "audioContent": "music",
+    "transcript": {
+      "en": "Don't Forget the Lyrics, with dinner tables in view. Music and room sound. Guests watch the game at the microphone. People at the front react and clap.",
+      "fa": "بازی «شعر یادت نره» و میزهای شام در تصویر دیده می‌شوند. موسیقی و صدای سالن. مهمانان بازی پشت میکروفن را تماشا می‌کنند. حاضران جلوی سالن واکنش نشان می‌دهند و دست می‌زنند."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-program-02-en.vtt",
+      "fa": "/media/yalda-2026-program-02-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-program-03",
+    "src": "/media/yalda-2026-program-03.mp4",
+    "thumbnail": "/media/yalda-2026-program-03-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Participants in Don't Forget the Lyrics pass the microphone and react while seated guests watch.",
+      "fa": "شرکت‌کنندگان بازی «شعر یادت نره» میکروفن را به یکدیگر می‌دهند و مهمانان نشسته آن‌ها را تماشا می‌کنند."
+    },
+    "caption": {
+      "en": "Don't Forget the Lyrics: poetry game, Yalda 2026 (3).",
+      "fa": "بازی «شعر یادت نره» در یلدای ۲۰۲۶، بخش ۳."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-program-03-poster.webp",
+    "duration": 125.246,
+    "audioContent": "speech",
+    "transcript": {
+      "en": "Participants pass the microphone during Don't Forget the Lyrics. Music and voices. The group reacts to each turn while seated guests watch. The poetry game continues with gestures and applause.",
+      "fa": "شرکت‌کنندگان بازی «شعر یادت نره» میکروفن را به یکدیگر می‌دهند. موسیقی و صدای گفت‌وگو. گروه به نوبت هر نفر واکنش نشان می‌دهد و مهمانان نشسته برنامه را تماشا می‌کنند. بازی با اشاره‌ها و دست‌زدن حاضران ادامه دارد."
+    },
+    "audioNote": {
+      "en": "The captions describe the scene and sounds; they are not a word-for-word dialogue transcript.",
+      "fa": "زیرنویس‌ها صحنه و صداهای فیلم را توصیف می‌کنند و متن کلمه‌به‌کلمهٔ گفت‌وگوها نیستند."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-program-03-en.vtt",
+      "fa": "/media/yalda-2026-program-03-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-program-04",
+    "src": "/media/yalda-2026-program-04.mp4",
+    "thumbnail": "/media/yalda-2026-program-04-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "The Don't Forget the Lyrics poetry game continues at the front of the room, with clapping and reactions among the participants.",
+      "fa": "بازی «شعر یادت نره» در جلوی سالن ادامه دارد و حاضران دست می‌زنند و واکنش نشان می‌دهند."
+    },
+    "caption": {
+      "en": "Don't Forget the Lyrics: poetry game, Yalda 2026 (4).",
+      "fa": "بازی «شعر یادت نره» در یلدای ۲۰۲۶، بخش ۴."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-program-04-poster.webp",
+    "duration": 123.646,
+    "audioContent": "speech",
+    "transcript": {
+      "en": "The Don't Forget the Lyrics poetry game continues. Music and voices. Participants take turns while others wait and react beside them. The camera keeps the group and nearby dinner tables in view. Guests at the front clap and react to the game.",
+      "fa": "بازی «شعر یادت نره» ادامه دارد. موسیقی و صدای گفت‌وگو. حاضران به نوبت شرکت می‌کنند و دیگران در کنارشان منتظرند و واکنش نشان می‌دهند. گروه و میزهای شام نزدیک آن‌ها در تصویر دیده می‌شوند. حاضران جلوی سالن دست می‌زنند و به بازی واکنش نشان می‌دهند."
+    },
+    "audioNote": {
+      "en": "The captions describe the scene and sounds; they are not a word-for-word dialogue transcript.",
+      "fa": "زیرنویس‌ها صحنه و صداهای فیلم را توصیف می‌کنند و متن کلمه‌به‌کلمهٔ گفت‌وگوها نیستند."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-program-04-en.vtt",
+      "fa": "/media/yalda-2026-program-04-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-program-05",
+    "src": "/media/yalda-2026-program-05.mp4",
+    "thumbnail": "/media/yalda-2026-program-05-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A guest uses the microphone during Don't Forget the Lyrics while others wait nearby and react.",
+      "fa": "یکی از مهمانان در بازی «شعر یادت نره» از میکروفن استفاده می‌کند و دیگران در کنار او منتظرند و واکنش نشان می‌دهند."
+    },
+    "caption": {
+      "en": "Don't Forget the Lyrics: poetry game, Yalda 2026 (5).",
+      "fa": "بازی «شعر یادت نره» در یلدای ۲۰۲۶، بخش ۵."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-program-05-poster.webp",
+    "duration": 38.334,
+    "audioContent": "music",
+    "transcript": {
+      "en": "A guest uses the microphone during Don't Forget the Lyrics. Music and room sound. The group reacts as the microphone changes hands. Another moment from the poetry game at Yalda Night.",
+      "fa": "یکی از مهمانان در بازی «شعر یادت نره» از میکروفن استفاده می‌کند. موسیقی و صدای سالن. گروه با جابه‌جا شدن میکروفن واکنش نشان می‌دهد. بخشی دیگر از بازی «شعر یادت نره» در شب یلدا."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-program-05-en.vtt",
+      "fa": "/media/yalda-2026-program-05-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-program-06",
+    "src": "/media/yalda-2026-program-06.mp4",
+    "thumbnail": "/media/yalda-2026-program-06-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "Participants in Don't Forget the Lyrics take turns at the microphone beside the red-covered side table as the audience watches.",
+      "fa": "شرکت‌کنندگان بازی «شعر یادت نره» به نوبت پشت میکروفن کنار میز با رومیزی قرمز می‌روند و مهمانان آن‌ها را تماشا می‌کنند."
+    },
+    "caption": {
+      "en": "Don't Forget the Lyrics: poetry game, Yalda 2026 (6).",
+      "fa": "بازی «شعر یادت نره» در یلدای ۲۰۲۶، بخش ۶."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-program-06-poster.webp",
+    "duration": 118.42,
+    "audioContent": "speech",
+    "transcript": {
+      "en": "Don't Forget the Lyrics continues beside the Yalda tables. Music and voices. A participant steps forward as people nearby clap and react. Participants take turns at the microphone. The group reacts and applauds while the audience watches.",
+      "fa": "بازی «شعر یادت نره» کنار میزهای یلدا ادامه دارد. موسیقی و صدای گفت‌وگو. یکی از حاضران جلو می‌آید و دیگران دست می‌زنند و واکنش نشان می‌دهند. شرکت‌کنندگان بازی به نوبت پشت میکروفن می‌روند. گروه واکنش نشان می‌دهد و دست می‌زند و مهمانان برنامه را تماشا می‌کنند."
+    },
+    "audioNote": {
+      "en": "The captions describe the scene and sounds; they are not a word-for-word dialogue transcript.",
+      "fa": "زیرنویس‌ها صحنه و صداهای فیلم را توصیف می‌کنند و متن کلمه‌به‌کلمهٔ گفت‌وگوها نیستند."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-program-06-en.vtt",
+      "fa": "/media/yalda-2026-program-06-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-dinner-moment",
+    "src": "/media/yalda-2026-dinner-moment.mp4",
+    "thumbnail": "/media/yalda-2026-dinner-moment-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A one-second view shows guests standing and chatting between the dinner tables.",
+      "fa": "نمایی یک‌ثانیه‌ای از مهمانانی که میان میزهای شام ایستاده‌اند و گفت‌وگو می‌کنند."
+    },
+    "caption": {
+      "en": "A quick moment from Yalda Night 2026.",
+      "fa": "لحظه‌ای کوتاه از شب یلدای ۲۰۲۶."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-dinner-moment-poster.webp",
+    "duration": 1.066667,
+    "audioContent": "music",
+    "transcript": {
+      "en": "Guests beside the dinner tables.",
+      "fa": "مهمانان کنار میزهای شام."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-dinner-moment-en.vtt",
+      "fa": "/media/yalda-2026-dinner-moment-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-dinner-buffet",
+    "src": "/media/yalda-2026-dinner-buffet.mp4",
+    "thumbnail": "/media/yalda-2026-dinner-buffet-small.webp",
+    "kind": "video",
+    "width": 1920,
+    "height": 1080,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "The camera moves from people waiting near the dinner tables toward guests serving food at the buffet.",
+      "fa": "دوربین از مهمانان کنار میزهای شام به سمت بوفه و افرادی که غذا می‌کشند حرکت می‌کند."
+    },
+    "caption": {
+      "en": "Dinner at Yalda Night 2026.",
+      "fa": "شام شب یلدای ۲۰۲۶."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-dinner-buffet-poster.webp",
+    "duration": 27.07,
+    "audioContent": "music",
+    "transcript": {
+      "en": "Guests stand near the dinner tables. Music and room sound. The camera moves toward the buffet and decorated Yalda table. Guests serve dinner from the buffet.",
+      "fa": "مهمانان کنار میزهای شام ایستاده‌اند. موسیقی و صدای سالن. دوربین به سمت بوفه و سفرهٔ یلدا حرکت می‌کند. مهمانان در بوفه شام می‌کشند."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-dinner-buffet-en.vtt",
+      "fa": "/media/yalda-2026-dinner-buffet-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-dinner-and-conversation",
+    "src": "/media/yalda-2026-dinner-and-conversation.mp4",
+    "thumbnail": "/media/yalda-2026-dinner-and-conversation-small.webp",
+    "kind": "video",
+    "width": 1080,
+    "height": 1920,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A portrait video pans from the dinner buffet toward guests talking and eating around the room.",
+      "fa": "ویدیویی عمودی از بوفهٔ شام به سمت مهمانانی که در سالن غذا می‌خورند و گفت‌وگو می‌کنند می‌چرخد."
+    },
+    "caption": {
+      "en": "Dinner and conversation at Yalda Night 2026.",
+      "fa": "شام و گفت‌وگو در شب یلدای ۲۰۲۶."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-dinner-and-conversation-poster.webp",
+    "duration": 17.278,
+    "audioContent": "music",
+    "transcript": {
+      "en": "Guests serve food at the dinner buffet. Music and room sound. The camera moves past guests talking near the Yalda table. A wider view of guests around the dinner room.",
+      "fa": "مهمانان در بوفه غذا می‌کشند. موسیقی و صدای سالن. دوربین از کنار مهمانانی که نزدیک سفرهٔ یلدا گفت‌وگو می‌کنند می‌گذرد. نمایی بازتر از مهمانان در سالن شام."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-dinner-and-conversation-en.vtt",
+      "fa": "/media/yalda-2026-dinner-and-conversation-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-table-video",
+    "src": "/media/yalda-2026-table-video.mp4",
+    "thumbnail": "/media/yalda-2026-table-video-small.webp",
+    "kind": "video",
+    "width": 1080,
+    "height": 1920,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "The camera starts at a printed Fal-e Hafez card and pulls back over pomegranates, watermelon, an open Hafez book and candles.",
+      "fa": "دوربین از کارت چاپ‌شدهٔ فال حافظ شروع می‌کند و با فاصله گرفتن، انار، هندوانه، کتاب باز حافظ و شمع‌ها را نشان می‌دهد."
+    },
+    "caption": {
+      "en": "The Yalda table, with Hafez and candlelight.",
+      "fa": "سفرهٔ یلدا با حافظ و نور شمع‌ها."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-table-video-poster.webp",
+    "duration": 22.612,
+    "audioContent": "music",
+    "transcript": {
+      "en": "A Fal-e Hafez card lies on the red Yalda table. Music. The camera pulls back over pomegranates and an open Hafez book. Candles, fruit, a mirror and envelopes decorate the table. The full Yalda table comes into view.",
+      "fa": "کارت فال حافظ روی سفرهٔ قرمز یلدا قرار دارد. موسیقی. دوربین با فاصله گرفتن، انارها و کتاب باز حافظ را نشان می‌دهد. شمع، میوه، آینه و پاکت‌ها سفره را تزیین کرده‌اند. تمام سفرهٔ یلدا در تصویر دیده می‌شود."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-table-video-en.vtt",
+      "fa": "/media/yalda-2026-table-video-fa.vtt"
+    }
+  },
+  {
+    "id": "yalda-2026-snacks-and-tea",
+    "src": "/media/yalda-2026-snacks-and-tea.mp4",
+    "thumbnail": "/media/yalda-2026-snacks-and-tea-small.webp",
+    "kind": "video",
+    "width": 1080,
+    "height": 1920,
+    "eventId": "yalda-2026",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "alt": {
+      "en": "A portrait camera pan follows a red-covered table with dips, chips, cupcakes, cups, hot drinks, pastries, nuts and fruit.",
+      "fa": "دوربین در نمای عمودی از روی میزی با رومیزی قرمز و دیپ، چیپس، کاپ‌کیک، لیوان، نوشیدنی گرم، شیرینی، آجیل و میوه می‌گذرد."
+    },
+    "caption": {
+      "en": "Snacks, tea and fruit for Yalda Night 2026.",
+      "fa": "خوراکی، چای و میوه برای شب یلدای ۲۰۲۶."
+    },
+    "credit": "Videographer not recorded.",
+    "publication": "published",
+    "rights": "approved",
+    "videoPoster": "/media/yalda-2026-snacks-and-tea-poster.webp",
+    "duration": 10.537,
+    "audioContent": "ambient",
+    "transcript": {
+      "en": "A pan along the snacks table shows dips, chips and cupcakes. Cups, hot drinks and pastries line the red-covered table. The camera reaches bowls of nuts and fruit.",
+      "fa": "دوربین روی میز خوراکی، دیپ، چیپس و کاپ‌کیک را نشان می‌دهد. لیوان، نوشیدنی گرم و شیرینی روی میز با رومیزی قرمز چیده شده است. دوربین به ظرف‌های آجیل و میوه می‌رسد."
+    },
+    "captions": {
+      "en": "/media/yalda-2026-snacks-and-tea-en.vtt",
+      "fa": "/media/yalda-2026-snacks-and-tea-fa.vtt"
+    }
   }
 ]

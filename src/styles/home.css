@@ -37,6 +37,7 @@
 .gathering-event-poster>a{display:block;border-radius:5px;overflow:hidden;background:var(--canvas)}
 .gathering-event-poster img{display:block;width:100%;height:auto;object-fit:contain}
 .gathering-event-poster figcaption{font-size:12px;color:var(--muted);margin-top:8px}
+.gathering-next.gathering-next-with-poster:has(.gathering-event-poster[data-media-kind=photo]){grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
 html[lang=fa] .gathering-next-featured h3{line-height:1.55}
 .gathering-recent{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,240px);gap:32px;align-items:center;padding-block:26px 30px;border-bottom:1px solid var(--line)}
 .gathering-recent h2{font-size:13px;line-height:1.5;font-weight:650;color:var(--muted);margin:0 0 10px}
@@ -120,6 +121,8 @@ html[lang=fa] .gathering-section-heading h2{line-height:1.5}
   .gathering-event-details dd{font-size:15px}
   .gathering-event-actions{margin-top:22px;gap:8px 20px}
   .gathering-event-poster{max-width:390px;justify-self:center}
+  .gathering-next.gathering-next-with-poster:has(.gathering-event-poster[data-media-kind=photo]){grid-template-columns:minmax(0,1fr)}
+  .gathering-event-poster[data-media-kind=photo]{max-width:none}
   .gathering-recent{grid-template-columns:minmax(0,1fr) minmax(84px,112px);gap:20px;padding-block:24px 28px}
   .gathering-recent h2{font-size:12px;margin-bottom:8px}
   .gathering-recent h3{font-size:20px;line-height:1.4}

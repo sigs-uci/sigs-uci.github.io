@@ -9,7 +9,7 @@ import { eventMetadata, serializeMetadata } from '../lib/metadata';
 import { calendarDownload } from '../lib/calendar';
 import Gallery from './Gallery.astro';
 import Video from './Video.astro';
-import {mediaCollections,collectionItems,collectionPath} from '../lib/media';
+import {mediaCollections,collectionItems,collectionPath,videoDuration} from '../lib/media';
 import {displayMediaCredit} from '../lib/media-credit';
 import '../styles/event-detail.css';
 const { event, translation, locale = 'en' } = Astro.props as { event: EventRecord; translation?: EventTranslation; locale: Locale };
@@ -24,8 +24,12 @@ const { past, status } = eventViewState(event);
 const pastStatus = elapsedEventStatus(event);
 const hero = media.find(item => item.id === event.heroImage && item.publication === 'published' && item.rights === 'approved');
 const heroCredit = hero ? displayMediaCredit(hero.credit, locale) : undefined;
-const gallery = media.filter(item => item.kind !== 'video' && item.id !== hero?.id && event.gallery.includes(item.id) && item.publication === 'published' && item.rights === 'approved');
+const orderedGallery = event.id === 'yalda-2026' ? event.gallery.flatMap(id => media.filter(item => item.id === id)) : media;
+const gallery = orderedGallery.filter(item => item.kind !== 'video' && item.id !== hero?.id && event.gallery.includes(item.id) && item.publication === 'published' && item.rights === 'approved');
 const eventVideos = media.filter(item => item.kind === 'video' && (event.gallery.includes(item.id) || item.eventId === event.id) && item.publication === 'published' && item.rights === 'approved');
+const recap = event.id === 'yalda-2026' ? eventVideos.find(item => item.id === 'yalda-2026-recap') : undefined;
+const videoAlbum = recap ? mediaCollections.find(collection => collection.id === 'yalda-2026') : undefined;
+const otherVideos = eventVideos.filter(item => item.id !== recap?.id);
 const albums = mediaCollections.filter(collection=>collection.eventIds.includes(event.id)).map(collection=>{
   const items=collectionItems(collection);
   return {collection,photos:items.filter(item=>item.kind!=='video').length,videos:items.filter(item=>item.kind==='video').length};
@@ -62,6 +66,7 @@ const time = formatTimeRange(event, locale);
       {event.accessibility && <p class="event-accessibility">{t(event.accessibility)}</p>}
   </section>
   {hero && <figure class="event-media" data-media-kind={hero.kind??'photo'}><a href={hero.src}><img src={hero.src} width={hero.width} height={hero.height} alt={hero.alt[locale] ?? hero.alt.en ?? ''} lang={hero.alt[locale] ? locale : 'en'} loading="lazy" style={`object-position:${hero.focalPoint[0]*100}% ${hero.focalPoint[1]*100}%`} /></a><figcaption><span lang={hero.caption[locale] ? locale : 'en'}>{hero.caption[locale] ?? hero.caption.en}</span> {heroCredit&&<span class="event-media-credit" dir="auto">{heroCredit}</span>}</figcaption></figure>}
+  {recap && <section class="event-context event-recap"><h2>{t('Video')}</h2><div class="event-context-content"><Video item={recap} locale={locale}/>{videoAlbum&&<p><a class="text-link" href={`${href(locale,collectionPath(videoAlbum))}#videos`}>{t('Browse the full album')} <span aria-hidden="true">↗</span></a></p>}</div></section>}
   {translation&&translation.body.length>0&&<article class="event-detail-prose">{translation.body.map(paragraph => <p>{paragraph}</p>)}</article>}
   {(roleNote || event.publicSourceLinks.length > 0) && <section class="event-context"><h2>{t('About the event')}</h2><div class="event-context-content">{roleNote && <p>{t(roleNote)}</p>}
     {event.publicSourceLinks.length > 0 && <ul>{event.publicSourceLinks.map((url, index) => <li><a href={url}>{t('More information')} {event.publicSourceLinks.length > 1 ? formatNumber(locale, index + 1) : ''}</a></li>)}</ul>}
@@ -69,7 +74,7 @@ const time = formatTimeRange(event, locale);
   {programContext.length>0&&<section class="event-context"><h2>{t('More about this program')}</h2><div class="related">{programContext.map(program=><a href={href(locale,`community/programs/${program.id}`)}><h3>{t(program.title)}</h3><p>{t(program.intro)}</p></a>)}</div></section>}
   {(past || gallery.length > 0) && <section class:list={['event-context',{'event-detail-gallery':gallery.length>0}]}><h2>{t('Photographs & memories')}</h2>{gallery.length ? <Gallery items={gallery} locale={locale} photoCaptions={false} /> : <div class="event-context-content"><p>{t('Have a photo from this event?')} <a href={emailLink(`${t('Memory')}: ${title}`)}>{t('Share a memory')}</a>.</p></div>}</section>}
   {albums.length>0&&<section class="event-context"><h2>{t('Related albums')}</h2><div class="related">{albums.map(({collection,photos,videos})=><a href={href(locale,collectionPath(collection))}><h3>{collection.title[locale]}</h3><p>{collection.description[locale]}</p><p>{photos>0&&<>{formatNumber(locale,photos)} {t(photos===1?'image':'images')}</>}{photos>0&&videos>0&&' · '}{videos>0&&<>{formatNumber(locale,videos)} {t(videos===1?'video':'videos')}</>}</p><span>{t('Browse the full album')} <span aria-hidden="true">↗</span></span></a>)}</div></section>}
-  {eventVideos.length>0&&<section class="event-context"><h2>{t('Related videos')}</h2><div class="video-grid">{eventVideos.map(item=><Video item={item} locale={locale}/>)}</div></section>}
+  {otherVideos.length>0&&<section class="event-context"><h2>{t('Related videos')}</h2>{videoAlbum ? <nav class="collection-video-index event-video-links" aria-label={t('Choose a video')}>{otherVideos.map(item=><a href={`${href(locale,collectionPath(videoAlbum))}#${item.id}`}><span class="collection-video-poster"><img src={item.thumbnail??item.videoPoster} width={item.width} height={item.height} alt="" loading="lazy"/><span aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false"><path d="m8 4 12 8-12 8Z" fill="currentColor"/></svg></span><bdi dir="ltr">{videoDuration(item.duration??0,locale)}</bdi></span><span>{item.caption[locale]}</span></a>)}</nav> : <div class="video-grid">{otherVideos.map(item=><Video item={item} locale={locale}/>)}</div>}</section>}
   {related.length > 0 && <section class="event-context" data-pagefind-ignore><h2>{t('Keep exploring')}</h2><div class="related">{related.map(record => <a href={eventHref(record, locale)} lang={eventLocale(record, locale)}><h3>{eventLocale(record, locale) === 'fa' ? reviewedTranslation(record.id)?.title : record.title}</h3><p><bdi>{formatDate(record, locale)}</bdi>{['cancelled', 'postponed', 'rescheduled'].includes(record.eventState) && <> · {t(record.eventState)}</>}</p>{locale === 'fa' && eventLocale(record, locale) === 'en' && <span>{t('English record')}</span>}</a>)}</div></section>}
   <p class="event-detail-back"><a href={href(locale,'events/archive')}>{t('View all events')} <span aria-hidden="true">↗</span></a></p>
 </div>

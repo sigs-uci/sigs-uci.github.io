@@ -35,8 +35,13 @@ test('shared canonical lookup counts approved photographs while videos stay on a
 });
 
 test('all 60 removed homepage fragments resolve to existing media in the same language', () => {
-  assert.equal(current.length, 20);
+  assert.equal(current.length, 22);
+  assert.deepEqual(current.slice(0, 2), ['yalda-2026-recap', 'yalda-2026-group-01']);
   for (const locale of ['en', 'fa'] as const) {
+    for (const id of current.slice(0, 2)) {
+      assert.equal(canonicalMediaTarget(id, mediaCollections, publicMedia, locale)?.path,
+        `/${locale}/community/memories/yalda-2026/`);
+    }
     const redirects = buildHomeMediaRedirects(current, mediaCollections, publicMedia, locale);
     assert.equal(redirects.length, 60);
     assert.equal(new Set(redirects.map(item => item.hash)).size, 60);

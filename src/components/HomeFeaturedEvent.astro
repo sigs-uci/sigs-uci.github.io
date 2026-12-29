@@ -12,7 +12,7 @@ const candidates = events.filter(isFeatureCandidate);
 const feature = featuredEvent(candidates);
 const poster = feature && publicMedia.some(item => item.id === feature.heroImage && item.kind !== 'video');
 ---
-<div data-home-event-feature data-candidates={JSON.stringify(publicEventClocks(candidates))} data-next-title={tr(locale, 'The next gathering')} data-latest-title={tr(locale, 'Our latest event')}>
+<div data-home-event-feature data-candidates={JSON.stringify(publicEventClocks(candidates))} data-next-title={tr(locale, 'The next gathering')} data-latest-title={tr(locale, 'From our last gathering')}>
   <section class:list={['wrap', 'gathering-next', { 'gathering-next-featured': Boolean(feature), 'gathering-next-with-poster': Boolean(poster) }]} aria-labelledby="next-title" data-feature-content data-featured-event={feature?.id ?? ''}>
     <HomeFeaturedEventCard event={feature} locale={locale} headingId="next-title" />
   </section>

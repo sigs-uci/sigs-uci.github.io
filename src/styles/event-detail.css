@@ -46,6 +46,9 @@
 .event-detail .event-detail-gallery>h2{margin-block-end:24px}
 .event-detail .event-detail-back{margin:44px 0 0;padding-block-start:24px;border-top:1px solid var(--line);font-size:15px}
 .event-detail .event-detail-back a{display:inline-flex;align-items:center;gap:20px;min-height:44px;color:var(--cobalt)}
+.event-detail .event-recap .video-record video{height:min(65vh,580px);min-height:220px;object-fit:contain}
+.event-detail .event-video-links{grid-template-columns:repeat(3,minmax(0,1fr));margin-block:0}
+@media(max-width:767px){.event-detail .event-video-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 html[lang=fa] .event-detail .event-heading{line-height:1.5;letter-spacing:normal}
 html[lang=fa] .event-detail :is(.summary,.meta-list dd,.event-context p,.event-detail-prose,.event-historical-note){line-height:1.95}
 @media(max-width:1023px){.event-detail .event-context{grid-template-columns:minmax(150px,.65fr) minmax(0,2fr);gap:28px 36px}.event-detail .meta-list{gap:0 28px}.event-detail .event-detail-heading .summary{font-size:18px}}
