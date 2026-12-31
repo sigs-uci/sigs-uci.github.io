@@ -26,6 +26,14 @@ The UI uses Manrope and Vazirmatn, CSS tokens and small client enhancements. The
 
 `src/styles/shell.css` refines the shared masthead and footer. The photographic homepage uses `home.css`; the event explorer and detail use `events.css` and `event-detail.css`. `media.css` controls collection directories, photo contact sheets and video browsing. Homepage features are selected from approved records in `HomeFeaturedEvent.astro` and `HomeMedia.astro`; the complete libraries remain on their collection and archive pages. Event URLs use their approved hero image and localized alternative text in sharing metadata, with the SIGS identity image as a fallback.
 
+## Community Benefits
+
+`src/data/benefits.json` contains bilingual community offers and their individual booking options. `src/lib/benefits.ts` validates public fields, dates, destinations and the actual poster dimensions. It supplies publication selectors and factual WebPage, BreadcrumbList and CollectionPage metadata. Benefit posters have a separate folder and schema, so commercial offers do not enter the community event or gallery counts.
+
+`src/lib/benefit-state.ts` is a browser-safe module for Pacific dates, offer state, chronological ordering and Persian search normalization. It does not import content records or server dependencies. The directory and detail templates render all published terms in ordinary HTML. Browser enhancements filter the directory, keep query state and update expiry notices and booking labels as dates pass. Individual codes remain selectable when copy controls are unavailable.
+
+The route registry creates both locale versions of the directory and each published detail. The existing canonical, language, sitemap and Pagefind paths cover them. Source links, eligibility, code windows and poster captions stay visible to readers and crawlers. Search inclusion and ranking depend on each search service; the site does not serve a separate version to crawlers.
+
 ## Verification
 
 `npm run check` validates content, collection assignments and collection text in both languages, then checks Astro/TypeScript. `npm test` exercises selectors, registration, query state, date precision, both daylight-saving transitions, calendar serialization and content relationships. `npm run links` checks internal targets and anchors in built HTML. `npm run output:check` checks static output, search, metadata and language counterparts. These commands run locally; GitHub CI is not configured. Deployment remains a manual release step.

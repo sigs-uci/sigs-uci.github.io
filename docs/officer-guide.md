@@ -54,6 +54,18 @@ Resource records use official destinations, a factual description, the date chec
 
 Current partner recognition needs a confirmed relationship, permitted identity assets and accurate context. Dated acknowledgments stay historical. Do not add a payment link, sponsorship price or tax claim without an approved arrangement.
 
+## Maintain Community Benefits
+
+`src/data/benefits.json` holds the offers shared with the SIGS community. Each announcement has one stable `id`, a public announcement link, English and Persian text, its poster and one or more options. Keep separate events, ticket types and code deadlines in separate options. A code for one city must not acquire another city's expiry date. Preserve code capitalization. A code containing a number does not establish a discount percentage.
+
+Record the actual announcement time in `publishedAt` and the date the public details were checked in `checkedOn`. Add current provider links and explain changes that affect booking. Keep historical poster wording in context when a venue or ticket tier changes. Poster files belong under `public/media/benefits/`; these offers do not create SIGS-hosted events, gallery albums or supporter relationships.
+
+Use `availability: "dated"` only with supported dates or days. Use `confirm` when the offer or ticket inventory needs checking, and `ended` when the provider has explicitly withdrawn it or ended the relevant run. `validFrom` and `validThrough` describe the announced code window; `eventDate` is the local event day. Add `eventEnd` with an explicit UTC offset only when the exact end is known. The site includes the complete final Pacific day for a date-only expiry and handles an exact cross-midnight end separately.
+
+State eligibility, identification, fees, refunds, booking steps and any referral arrangement in both languages. Publish only the contacts expressly advertised for redemption. Keep financial account details and private correspondence out of records and images. Use the organizer's page to confirm ticket inventory; a published code is not proof that seats remain. Past offers stay reachable with their original terms and a past-offer notice.
+
+The directory and every detail page are static HTML in both languages. They enter the sitemap and site search through the existing page registry. Filters and code-copy controls are optional browser enhancements; the terms, selectable codes, posters and ordinary links work without them. Benefit interface labels are in `src/i18n/benefits.ts`, merged into the shared dictionary. Keep both record languages in step, then run the normal checks and inspect the directory, a multi-option detail and an expired offer on phone and desktop screens before release.
+
 ## Maintain Support SIGS
 
 The Support page uses `src/data/support.json` for its campaign, copy, audience estimates, media choices and optional sponsorship table. Its Persian copy belongs in `src/i18n/fa.json`. Keep the estimates dated and separate: a person may use several channels. Review the campaign at the end of spring 2027 and replace or retire the proposals before reusing them for another year. Funding here is for independent SIGS programs; photographs of an earlier collaboration do not establish a future funding arrangement or an attendee endorsement.

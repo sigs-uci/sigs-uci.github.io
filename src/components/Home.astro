@@ -8,6 +8,8 @@ import { publicMedia, mediaCollections, collectionPath } from '../lib/media';
 import HomeMedia from './HomeMedia.astro';
 import HomeFeaturedEvent from './HomeFeaturedEvent.astro';
 import Supporters from './Supporters.astro';
+import LocalizedText from './LocalizedText.astro';
+import '../styles/benefits.css';
 import '../styles/home.css';
 const { locale = 'en' } = Astro.props as { locale: Locale };
 const t = (text: string) => tr(locale, text);
@@ -51,6 +53,8 @@ const memorySummary = memory && eventLocale(memory, locale) === 'fa' ? reviewedT
     <div><h2 id="history-title">{t('Earlier gatherings')}</h2><p>{t('Look back at our poetry nights, film screenings, Nowruz and Yalda celebrations.')}</p><a class="text-link" href={href(locale, 'events/archive')}>{t('Explore the event archive')} <span aria-hidden="true">↗</span></a></div>
     {memory && <article><time datetime={memory.date.value ?? undefined}><bdi>{formatDate(memory, locale)}</bdi></time><div><h3><a href={eventHref(memory, locale)} lang={eventLocale(memory, locale)}>{memoryTitle}</a></h3><p lang={eventLocale(memory, locale)}>{memorySummary}</p><a class="text-link" href={eventHref(memory, locale)}>{t('See event details')} <span aria-hidden="true">↗</span></a></div></article>}
   </section>
+
+  <section class="wrap home-benefits" aria-labelledby="home-benefits-title"><div><h2 id="home-benefits-title"><LocalizedText locale={locale} text={t('Community benefits')} /></h2><p><LocalizedText locale={locale} text={t('Discounts and ticket offers for the SIGS community.')} /></p></div><a class="text-link" href={href(locale,'community/benefits')}>{t('See community benefits')} <span aria-hidden="true">↗</span></a></section>
 
   <div class="gathering-collaborate"><div class="wrap gathering-help-grid"><Supporters locale={locale} compact /><section aria-labelledby="collaborate-title"><h2 id="collaborate-title">{t('Have an idea for a gathering?')}</h2><a class="text-link" href={href(locale, 'partners')}>{t('Talk with SIGS')} <span aria-hidden="true">↗</span></a></section></div></div>
 </div>

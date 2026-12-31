@@ -2,7 +2,7 @@
 import type { Locale } from '../config/site';
 interface Props { text: string; locale: Locale }
 const { text, locale } = Astro.props;
-const parts = locale === 'fa' ? text.split(/(501\(c\)\(3\)|[A-Za-z]+(?:[ .&-][A-Za-z]+)*)/g) : [text];
+const parts = locale === 'fa' ? text.split(/(501\(c\)\(3\)|(?:[A-Za-z][A-Za-z0-9]*|[0-9]+[A-Za-z][A-Za-z0-9]*)(?:[ .&-](?:[A-Za-z][A-Za-z0-9]*|[0-9]+[A-Za-z][A-Za-z0-9]*))*)/g) : [text];
 ---
 <span>{parts.map(part => locale === 'fa' && /[A-Za-z]/.test(part) ? <bdi class:list={{'latin-short': part.length < 24}} dir="ltr" lang="en">{part}</bdi> : part)}</span>
 <style>.latin-short{white-space:nowrap}</style>

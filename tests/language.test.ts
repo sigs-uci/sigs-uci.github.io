@@ -27,3 +27,12 @@ test('album search keeps its query and album jump when switching language', () =
   assert.equal(url.searchParams.has('extra'), false);
   assert.equal(url.hash, '#photo-collections');
 });
+
+test('benefit searches keep their category, area, period and section in both languages', () => {
+  const current = new URL('https://sigs-uci.github.io/en/community/benefits/?q=KM20&category=music&area=los-angeles&period=current&extra=unused#current-offers');
+  const target = new URL(languageSwitchHref('/fa/community/benefits/',current));
+  assert.equal(target.pathname,'/fa/community/benefits/');
+  assert.equal(target.hash,'#current-offers');
+  for (const key of ['q','category','area','period']) assert.equal(target.searchParams.get(key),current.searchParams.get(key));
+  assert.equal(target.searchParams.has('extra'),false);
+});

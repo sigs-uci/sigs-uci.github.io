@@ -3,6 +3,7 @@ import { archiveYears, archiveDescription } from './archive';
 import { mediaCollections, albumPagePath, albumRoutePages } from './media';
 import type { Locale } from '../config/site';
 import { supportContent } from './support';
+import { publicBenefits, benefitPath } from './benefits';
 
 export interface PageDefinition {
   path: string;
@@ -17,6 +18,7 @@ const corePages = [
   { path: 'events', title: 'Events', description: "See what's coming up at SIGS, or find past events by year or topic." },
   { path: 'events/archive', title: 'The event archive', description: 'Past SIGS events and invitations, from Nowruz and Yalda to film nights and beach outings.' },
   { path: 'community', title: 'Community', description: 'Meet the Iranian graduate community at UC Irvine through our celebrations, photos and stories.' },
+  { path: 'community/benefits', title: 'Community benefits', description: 'Discounts and ticket offers shared with the SIGS community at UC Irvine. Find codes, eligibility, dates and booking details.' },
   { path: 'community/memories', title: 'Memories', description: 'Photos and videos from SIGS celebrations and outings, alongside invitations from past events.' },
   { path: 'community/videos', title: 'Videos', description: 'Watch videos from SIGS events and rehearsals, along with invitations from past years.' },
   { path: 'resources', title: 'Campus resources', description: 'Official UC Irvine resources for arriving on campus, student life, and support.' },
@@ -36,6 +38,7 @@ const corePages = [
 export function buildPages(): PageDefinition[] {
   return [
     ...corePages,
+    ...publicBenefits.map(benefit => ({ path: benefitPath(benefit), title: benefit.title.en, description: benefit.summary.en, localized: { fa: { title: benefit.title.fa, description: benefit.summary.fa } } })),
     ...programs.map(program => ({ path: `community/programs/${program.id}`, title: program.name, description: program.summary })),
     ...mediaCollections.flatMap(collection=>Array.from({length:albumRoutePages(collection)},(_,index)=>({path:albumPagePath(collection,index+1),title:collection.title.en,description:collection.description.en,localized:{fa:{title:collection.title.fa,description:collection.description.fa}}}))),
     ...archiveYears().map(entry => ({ path: `events/archive/${entry.year}`, title: `SIGS in ${entry.year}`,

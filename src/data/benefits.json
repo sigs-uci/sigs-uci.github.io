@@ -1,0 +1,1551 @@
+[
+  {
+    "id": "the-escape-game-irvine",
+    "publication": "published",
+    "category": "experiences",
+    "title": {
+      "en": "The Escape Game Irvine",
+      "fa": "اسکیپ گیم ارواین"
+    },
+    "provider": {
+      "en": "The Escape Game",
+      "fa": "The Escape Game"
+    },
+    "summary": {
+      "en": "Escape rooms at Irvine Spectrum, with 25% off Monday to Thursday and 10% off Friday to Sunday.",
+      "fa": "بازی اتاق فرار در Irvine Spectrum، با ۲۵٪ تخفیف دوشنبه تا پنج‌شنبه و ۱۰٪ تخفیف جمعه تا یکشنبه."
+    },
+    "publishedAt": "2026-11-29T22:03:19+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/16",
+    "poster": {
+      "src": "/media/benefits/the-escape-game-irvine-poster.jpg",
+      "thumbnail": "/media/benefits/the-escape-game-irvine-small.webp",
+      "width": 800,
+      "height": 488,
+      "alt": {
+        "en": "Booking screenshot shared with the escape-room offer. Its times and spaces are from the original screenshot.",
+        "fa": "تصویر صفحهٔ رزرو همراه پیشنهاد اتاق فرار. ساعت‌ها و ظرفیت‌های تصویر مربوط به زمان ثبت آن است."
+      },
+      "caption": {
+        "en": "Booking screenshot shared with the escape-room offer. Its times and spaces are from the original screenshot.",
+        "fa": "تصویر صفحهٔ رزرو همراه پیشنهاد اتاق فرار. ساعت‌ها و ظرفیت‌های تصویر مربوط به زمان ثبت آن است."
+      }
+    },
+    "details": [
+      {
+        "en": "The experiences last 60 minutes. Choose the best available offer for the date you want to play.",
+        "fa": "بازی‌ها ۶۰ دقیقه طول می‌کشند. از بین پیشنهادها، گزینهٔ مناسب تاریخ مراجعه را انتخاب کنید."
+      },
+      {
+        "en": "The announced regular price was $46.99 per person. Check the final price and availability with the venue before booking.",
+        "fa": "قیمت عادی اعلام‌شده برای هر نفر ۴۶٫۹۹ دلار بود. پیش از رزرو، مبلغ نهایی و ظرفیت را در سایت مجموعه بررسی کنید."
+      }
+    ],
+    "terms": [
+      {
+        "en": "Holiday exclusions, availability, extra fees and other restrictions may apply.",
+        "fa": "ممکن است روزهای تعطیل شامل تخفیف نباشند. ظرفیت، هزینه‌های اضافه و محدودیت‌های دیگر را پیش از پرداخت بررسی کنید."
+      }
+    ],
+    "options": [
+      {
+        "id": "weekday",
+        "title": {
+          "en": "Monday to Thursday",
+          "fa": "دوشنبه تا پنج‌شنبه"
+        },
+        "summary": {
+          "en": "25% off per person.",
+          "fa": "۲۵٪ تخفیف برای هر نفر."
+        },
+        "venue": {
+          "en": "The Escape Game, Irvine Spectrum Center",
+          "fa": "اسکیپ گیم، مرکز خرید Irvine Spectrum"
+        },
+        "city": "irvine",
+        "audience": {
+          "en": "SIGS community. The announcement did not specify a student ID requirement.",
+          "fa": "برای جامعهٔ SIGS. در اطلاعیه شرط ارائهٔ کارت دانشجویی ذکر نشده است."
+        },
+        "redemption": [
+          {
+            "en": "Choose a booking date and a room, then enter the code that matches the day of your visit at checkout.",
+            "fa": "تاریخ و اتاق بازی را انتخاب کنید و هنگام پرداخت، کد مناسب روز مراجعه را وارد کنید."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "validThrough": "2027-07-28",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "code": "LETSIRV25",
+        "discount": {
+          "kind": "percent",
+          "value": 25
+        },
+        "price": {
+          "regular": 46.99,
+          "discounted": 35.24,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://theescapegame.com/irvine/book-now/"
+      },
+      {
+        "id": "weekend",
+        "title": {
+          "en": "Friday to Sunday",
+          "fa": "جمعه تا یکشنبه"
+        },
+        "summary": {
+          "en": "10% off per person.",
+          "fa": "۱۰٪ تخفیف برای هر نفر."
+        },
+        "venue": {
+          "en": "The Escape Game, Irvine Spectrum Center",
+          "fa": "اسکیپ گیم، مرکز خرید Irvine Spectrum"
+        },
+        "city": "irvine",
+        "audience": {
+          "en": "SIGS community. The announcement did not specify a student ID requirement.",
+          "fa": "برای جامعهٔ SIGS. در اطلاعیه شرط ارائهٔ کارت دانشجویی ذکر نشده است."
+        },
+        "redemption": [
+          {
+            "en": "Choose a booking date and a room, then enter the code that matches the day of your visit at checkout.",
+            "fa": "تاریخ و اتاق بازی را انتخاب کنید و هنگام پرداخت، کد مناسب روز مراجعه را وارد کنید."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "validThrough": "2027-07-28",
+        "weekdays": [
+          5,
+          6,
+          7
+        ],
+        "code": "LETSIRV10",
+        "discount": {
+          "kind": "percent",
+          "value": 10
+        },
+        "price": {
+          "regular": 46.99,
+          "discounted": 42.29,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://theescapegame.com/irvine/book-now/"
+      },
+      {
+        "id": "sigs-february",
+        "title": {
+          "en": "SIGS February code",
+          "fa": "کد SIGS برای فوریه"
+        },
+        "summary": {
+          "en": "10% off Monday to Thursday during February 2027.",
+          "fa": "۱۰٪ تخفیف دوشنبه تا پنج‌شنبه در فوریهٔ ۲۰۲۷."
+        },
+        "venue": {
+          "en": "The Escape Game, Irvine Spectrum Center",
+          "fa": "اسکیپ گیم، مرکز خرید Irvine Spectrum"
+        },
+        "city": "irvine",
+        "audience": {
+          "en": "SIGS community. The announcement did not specify a student ID requirement.",
+          "fa": "برای جامعهٔ SIGS. در اطلاعیه شرط ارائهٔ کارت دانشجویی ذکر نشده است."
+        },
+        "redemption": [
+          {
+            "en": "Choose a booking date and a room, then enter the code that matches the day of your visit at checkout.",
+            "fa": "تاریخ و اتاق بازی را انتخاب کنید و هنگام پرداخت، کد مناسب روز مراجعه را وارد کنید."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "validFrom": "2027-02-01",
+        "validThrough": "2027-02-28",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "code": "SIGS10",
+        "discount": {
+          "kind": "percent",
+          "value": 10
+        },
+        "price": {
+          "regular": 46.99,
+          "discounted": 42.29,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://theescapegame.com/irvine/book-now/"
+      }
+    ]
+  },
+  {
+    "id": "ociacc-holiday-yalda-2026",
+    "publication": "published",
+    "category": "networking",
+    "title": {
+      "en": "OCIACC Holiday & Yalda Celebration",
+      "fa": "جشن یلدا و تعطیلات OCIACC"
+    },
+    "provider": {
+      "en": "Orange County Iranian American Chamber of Commerce (OCIACC)",
+      "fa": "اتاق بازرگانی ایرانی‌آمریکایی اورنج کانتی (OCIACC)"
+    },
+    "summary": {
+      "en": "A $20 UCI student ticket for OCIACC’s December 3 celebration in Costa Mesa.",
+      "fa": "بلیت ۲۰ دلاری دانشجویان UCI برای جشن ۳ دسامبر OCIACC در کوستا مسا."
+    },
+    "publishedAt": "2026-11-30T23:22:01+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/17",
+    "poster": {
+      "src": "/media/benefits/ociacc-holiday-yalda-2026-poster.jpg",
+      "thumbnail": "/media/benefits/ociacc-holiday-yalda-2026-small.webp",
+      "width": 601,
+      "height": 800,
+      "alt": {
+        "en": "OCIACC poster for the Holiday & Yalda Celebration on December 3, 2026.",
+        "fa": "پوستر جشن یلدا و تعطیلات OCIACC در ۳ دسامبر ۲۰۲۶."
+      },
+      "caption": {
+        "en": "OCIACC poster for the Holiday & Yalda Celebration on December 3, 2026.",
+        "fa": "پوستر جشن یلدا و تعطیلات OCIACC در ۳ دسامبر ۲۰۲۶."
+      }
+    },
+    "details": [
+      {
+        "en": "The invitation was for a cultural celebration and networking evening with business leaders, entrepreneurs and Iranian-American community members.",
+        "fa": "در دعوت‌نامه، برنامه شبی برای جشن و آشنایی با فعالان کسب‌وکار، کارآفرینان و اعضای جامعهٔ ایرانی‌آمریکایی معرفی شده بود."
+      },
+      {
+        "en": "Appetizers and complimentary parking were included. The poster also advertised a cash bar and a toy drive benefiting Child International; guests could bring an unwrapped toy or gift card. Holiday clothing and formal gowns were welcome.",
+        "fa": "پیش‌غذا و پارکینگ رایگان در بلیت گنجانده شده بود. پوستر به بار با پرداخت جداگانه و جمع‌آوری اسباب‌بازی برای Child International هم اشاره داشت؛ مهمانان می‌توانستند اسباب‌بازی بدون کادو یا کارت هدیه بیاورند. پوشش مناسب جشن و لباس رسمی نیز پیشنهاد شده بود."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "uci-student",
+        "title": {
+          "en": "UCI student ticket",
+          "fa": "بلیت دانشجویان UCI"
+        },
+        "summary": {
+          "en": "$20 instead of the $50 non-member ticket, a 60% discount.",
+          "fa": "۲۰ دلار به‌جای بلیت ۵۰ دلاری غیرعضو، با ۶۰٪ تخفیف."
+        },
+        "venue": {
+          "en": "Avenue of the Arts Hotel, Costa Mesa",
+          "fa": "هتل Avenue of the Arts، کوستا مسا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "UCI students with a valid UCI student ID.",
+          "fa": "دانشجویان UCI با کارت دانشجویی معتبر دانشگاه."
+        },
+        "redemption": [
+          {
+            "en": "Select the $50 non-member ticket and apply uci at checkout.",
+            "fa": "بلیت ۵۰ دلاری غیرعضو را انتخاب کنید و هنگام پرداخت کد uci را وارد کنید."
+          },
+          {
+            "en": "Bring a valid UCI student ID.",
+            "fa": "کارت دانشجویی معتبر UCI همراه داشته باشید."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "eventDate": "2026-12-03",
+        "time": {
+          "en": "5:00 PM to 9:00 PM",
+          "fa": "۵ عصر تا ۹ شب"
+        },
+        "address": "3350 Avenue of the Arts, Costa Mesa, CA 92626",
+        "code": "uci",
+        "discount": {
+          "kind": "percent",
+          "value": 60
+        },
+        "price": {
+          "regular": 50,
+          "discounted": 20,
+          "fees": "not-specified"
+        },
+        "bookingUrl": "https://www.ociacc.com/event-calendar#!event/register/2026/12/3/ociacc-holiday-gathering-avenue-of-the-arts-hotel-costa-mesa-thursday-december-3-2026-5-00-pm-8211-9-00-pm"
+      }
+    ]
+  },
+  {
+    "id": "yalda-christmas-art-workshop-2026",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "Yalda & Christmas Art Workshop",
+      "fa": "کارگاه هنری یلدا و کریسمس"
+    },
+    "provider": {
+      "en": "Mahshid Fadaei at Mona Niko Gallery",
+      "fa": "مهشید فدایی در گالری مونا نیکو"
+    },
+    "summary": {
+      "en": "10% off a vase-decoupage workshop at Mona Niko Gallery in Mission Viejo.",
+      "fa": "۱۰٪ تخفیف کارگاه دکوپاژ گلدان در گالری مونا نیکو در میشن ویهو."
+    },
+    "publishedAt": "2026-12-01T18:47:01+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/18",
+    "poster": {
+      "src": "/media/benefits/yalda-christmas-art-workshop-2026-poster.jpg",
+      "thumbnail": "/media/benefits/yalda-christmas-art-workshop-2026-small.webp",
+      "width": 800,
+      "height": 400,
+      "alt": {
+        "en": "Poster for the Yalda & Christmas vase-decoupage workshop, December 5, 2026.",
+        "fa": "پوستر کارگاه دکوپاژ گلدان یلدا و کریسمس در ۵ دسامبر ۲۰۲۶."
+      },
+      "caption": {
+        "en": "Poster for the Yalda & Christmas vase-decoupage workshop, December 5, 2026.",
+        "fa": "پوستر کارگاه دکوپاژ گلدان یلدا و کریسمس در ۵ دسامبر ۲۰۲۶."
+      }
+    },
+    "details": [
+      {
+        "en": "The workshop was advertised as a vase-decoupage session with instructor Mahshid Fadaei. The ticket covered a ceramic vase to take home, all materials, step-by-step instruction, Persian tea, coffee and pastries.",
+        "fa": "این کارگاه با آموزش دکوپاژ گلدان با مهشید فدایی معرفی شده بود. گلدان سرامیکی برای بردن به خانه، همهٔ وسایل، آموزش مرحله‌به‌مرحله، چای ایرانی، قهوه و شیرینی در هزینهٔ بلیت گنجانده شده بود."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "community-ticket",
+        "title": {
+          "en": "SIGS community ticket",
+          "fa": "بلیت جامعهٔ SIGS"
+        },
+        "summary": {
+          "en": "$67.50 instead of $75, before Eventbrite fees.",
+          "fa": "۶۷٫۵۰ دلار به‌جای ۷۵ دلار، پیش از کارمزد Eventbrite."
+        },
+        "venue": {
+          "en": "Mona Niko Gallery, The Shops at Mission Viejo",
+          "fa": "گالری مونا نیکو، مرکز خرید The Shops at Mission Viejo"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "SIGS community. No previous art experience was required.",
+          "fa": "برای جامعهٔ SIGS. تجربهٔ قبلی در هنر لازم نبود."
+        },
+        "redemption": [
+          {
+            "en": "Apply SIGS10 at online checkout.",
+            "fa": "هنگام پرداخت آنلاین کد SIGS10 را وارد کنید."
+          }
+        ],
+        "terms": [
+          {
+            "en": "The announcement offered limited spaces; Eventbrite fees could apply.",
+            "fa": "ظرفیت اعلام‌شده محدود بود و ممکن بود کارمزد Eventbrite به مبلغ بلیت اضافه شود."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2026-12-05",
+        "time": {
+          "en": "5:00 PM to 7:00 PM",
+          "fa": "۵ عصر تا ۷ شب"
+        },
+        "code": "SIGS10",
+        "discount": {
+          "kind": "percent",
+          "value": 10
+        },
+        "price": {
+          "regular": 75,
+          "discounted": 67.5,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://www.eventbrite.com/e/yalda-christmas-vase-napkin-decoupage-tickets-2004792360919"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "Instructor’s Instagram",
+          "fa": "اینستاگرام مدرس"
+        },
+        "url": "https://www.instagram.com/artsy.mahshid/"
+      }
+    ]
+  },
+  {
+    "id": "eastalgia-yalda-2026",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Yalda Night with Eastalgia",
+      "fa": "شب یلدا با Eastalgia"
+    },
+    "provider": {
+      "en": "Eastalgia Collective",
+      "fa": "Eastalgia Collective"
+    },
+    "summary": {
+      "en": "A 5% student discount for Eastalgia’s December 13 Yalda Night in Hollywood.",
+      "fa": "۵٪ تخفیف دانشجویی شب یلدای Eastalgia در ۱۳ دسامبر در هالیوود."
+    },
+    "publishedAt": "2026-12-08T07:10:38+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/19",
+    "poster": {
+      "src": "/media/benefits/eastalgia-yalda-2026-poster.jpg",
+      "thumbnail": "/media/benefits/eastalgia-yalda-2026-small.webp",
+      "width": 800,
+      "height": 391,
+      "alt": {
+        "en": "Eastalgia Yalda Night poster for Casita Hollywood, December 13, 2026.",
+        "fa": "پوستر شب یلدای Eastalgia در Casita Hollywood در ۱۳ دسامبر ۲۰۲۶."
+      },
+      "caption": {
+        "en": "Eastalgia Yalda Night poster for Casita Hollywood, December 13, 2026.",
+        "fa": "پوستر شب یلدای Eastalgia در Casita Hollywood در ۱۳ دسامبر ۲۰۲۶."
+      }
+    },
+    "details": [
+      {
+        "en": "The program advertised live Persian music, poetry and dance. The Telegram lineup named Milad Bagheri, Homa Samiei, Sheenubb, Shervin Najafian and Arash Arvin.",
+        "fa": "برنامه با موسیقی زندهٔ ایرانی، شعر و رقص معرفی شده بود. در متن تلگرام نام میلاد باقری، هما سمیعی، Sheenubb، شروین نجفیان و Arash Arvin آمده بود."
+      }
+    ],
+    "terms": [
+      {
+        "en": "The original ticket link no longer opens. The Telegram announcement and poster remain available below.",
+        "fa": "لینک اصلی فروش بلیت دیگر باز نمی‌شود. اطلاعیهٔ تلگرام و پوستر در این صفحه در دسترس‌اند."
+      }
+    ],
+    "options": [
+      {
+        "id": "student-offer",
+        "title": {
+          "en": "Student ticket offer",
+          "fa": "پیشنهاد بلیت دانشجویی"
+        },
+        "summary": {
+          "en": "$71.25 at the announced $75 ticket tier.",
+          "fa": "۷۱٫۲۵ دلار در مرحله‌ای که قیمت اعلام‌شدهٔ بلیت ۷۵ دلار بود."
+        },
+        "venue": {
+          "en": "Casita Hollywood, Los Angeles",
+          "fa": "Casita Hollywood، لس‌آنجلس"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "Students.",
+          "fa": "دانشجویان."
+        },
+        "redemption": [
+          {
+            "en": "The announcement asked students to apply Yalda5EC at checkout.",
+            "fa": "در اطلاعیه از دانشجویان خواسته شده بود کد Yalda5EC را هنگام پرداخت وارد کنند."
+          }
+        ],
+        "terms": [
+          {
+            "en": "At announcement time, 40 tickets remained at $75 before a planned increase to $98. This was the price tier described then.",
+            "fa": "هنگام انتشار اطلاعیه، ۴۰ بلیت با قیمت ۷۵ دلار باقی مانده بود و قرار بود قیمت بعدی ۹۸ دلار باشد. این قیمت‌ها مربوط به همان زمان‌اند."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2026-12-13",
+        "time": {
+          "en": "5:00 PM to 10:00 PM",
+          "fa": "۵ عصر تا ۱۰ شب"
+        },
+        "address": "1323 Highland Ave, Los Angeles, CA 90028",
+        "code": "Yalda5EC",
+        "discount": {
+          "kind": "percent",
+          "value": 5
+        },
+        "price": {
+          "regular": 75,
+          "discounted": 71.25,
+          "fees": "extra"
+        }
+      }
+    ]
+  },
+  {
+    "id": "radio-javan-christmas-2026",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Radio Javan Christmas Party",
+      "fa": "مهمانی کریسمس رادیو جوان"
+    },
+    "provider": {
+      "en": "Radio Javan",
+      "fa": "رادیو جوان"
+    },
+    "summary": {
+      "en": "A $38.50 student ticket, including fees, for Radio Javan’s December 26 party in Los Angeles.",
+      "fa": "بلیت دانشجویی ۳۸٫۵۰ دلاری، با احتساب کارمزد، برای مهمانی ۲۶ دسامبر رادیو جوان در لس‌آنجلس."
+    },
+    "publishedAt": "2026-12-08T18:04:33+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/20",
+    "poster": {
+      "src": "/media/benefits/radio-javan-christmas-2026-poster.jpg",
+      "thumbnail": "/media/benefits/radio-javan-christmas-2026-small.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "Radio Javan Christmas Party poster for the Mayan in Los Angeles, December 26, 2026.",
+        "fa": "پوستر مهمانی کریسمس رادیو جوان در سالن Mayan لس‌آنجلس در ۲۶ دسامبر ۲۰۲۶."
+      },
+      "caption": {
+        "en": "Radio Javan Christmas Party poster for the Mayan in Los Angeles, December 26, 2026.",
+        "fa": "پوستر مهمانی کریسمس رادیو جوان در سالن Mayan لس‌آنجلس در ۲۶ دسامبر ۲۰۲۶."
+      }
+    },
+    "details": [
+      {
+        "en": "The announced lineup included Deejay Al, DJ Taahaa, DJ Alert, Vahura and Yasi, with a surprise artist performance. An RJ Premium membership was not required.",
+        "fa": "در فهرست اجراها نام Deejay Al، DJ Taahaa، DJ Alert، Vahura و Yasi همراه با اجرای یک هنرمند مهمان اعلام‌نشده آمده بود. عضویت RJ Premium لازم نبود."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "student-ticket",
+        "title": {
+          "en": "Student ticket",
+          "fa": "بلیت دانشجویی"
+        },
+        "summary": {
+          "en": "12.5% off: $38.50 instead of $44, including fees.",
+          "fa": "۱۲٫۵٪ تخفیف؛ ۳۸٫۵۰ دلار به‌جای ۴۴ دلار، با احتساب کارمزد."
+        },
+        "venue": {
+          "en": "Mayan Music Venue, Los Angeles",
+          "fa": "سالن موسیقی Mayan، لس‌آنجلس"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "Students aged 21 or older. A valid government-issued ID was required.",
+          "fa": "دانشجویان ۲۱ ساله و بالاتر. ارائهٔ مدرک شناسایی معتبر دولتی الزامی بود."
+        },
+        "redemption": [
+          {
+            "en": "The shared student-ticket URL included StudentsOC.",
+            "fa": "کد StudentsOC در لینک بلیت دانشجویی قرار داشت."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "eventDate": "2026-12-26",
+        "eventEnd": "2026-12-27T02:00:00-08:00",
+        "time": {
+          "en": "9:00 PM to 2:00 AM the following morning",
+          "fa": "۹ شب تا ۲ بامداد روز بعد"
+        },
+        "code": "StudentsOC",
+        "discount": {
+          "kind": "percent",
+          "value": 12.5
+        },
+        "price": {
+          "regular": 44,
+          "discounted": 38.5,
+          "fees": "included"
+        },
+        "bookingUrl": "https://radiojavan.com/tickets/event/10724?code=StudentsOC"
+      }
+    ]
+  },
+  {
+    "id": "the-friends-house-is-here-2026",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "The Friend’s House Is Here",
+      "fa": "فیلم The Friend’s House Is Here"
+    },
+    "provider": {
+      "en": "The Frida Cinema and Laemmle Royal",
+      "fa": "سینماهای Frida و Laemmle Royal"
+    },
+    "summary": {
+      "en": "$5 Frida tickets and a separate Laemmle Royal pass giveaway for an Iranian film about friendship and Tehran’s art scene.",
+      "fa": "بلیت ۵ دلاری سینمای Frida و پیشنهاد جداگانهٔ بلیت رایگان Laemmle Royal برای فیلمی ایرانی دربارهٔ دوستی و فضای هنری تهران."
+    },
+    "publishedAt": "2026-12-15T18:15:25+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/24",
+    "poster": {
+      "src": "/media/benefits/the-friends-house-is-here-2026-poster.jpg",
+      "thumbnail": "/media/benefits/the-friends-house-is-here-2026-small.webp",
+      "width": 533,
+      "height": 800,
+      "alt": {
+        "en": "The Friend’s House Is Here film poster shared with the cinema ticket offers.",
+        "fa": "پوستر فیلم The Friend’s House Is Here همراه پیشنهادهای بلیت سینما."
+      },
+      "caption": {
+        "en": "The Friend’s House Is Here film poster shared with the cinema ticket offers.",
+        "fa": "پوستر فیلم The Friend’s House Is Here همراه پیشنهادهای بلیت سینما."
+      }
+    },
+    "details": [
+      {
+        "en": "The film is in Persian with English subtitles. The SIGS announcement described friendship and creativity in Tehran’s underground art scene.",
+        "fa": "فیلم به زبان فارسی با زیرنویس انگلیسی است. اطلاعیهٔ SIGS آن را فیلمی دربارهٔ دوستی و خلاقیت در فضای هنری زیرزمینی تهران معرفی کرده بود."
+      },
+      {
+        "en": "The cinema’s event page names co-director Hossein Keshavarz for the December 19 Q&A. The original Telegram caption named Maryam Ataei; the guest information here follows the cinema’s listing.",
+        "fa": "صفحهٔ برنامه در سایت سینما، حسین کشاورز، یکی از کارگردانان فیلم، را مهمان پرسش‌وپاسخ ۱۹ دسامبر معرفی می‌کند. متن اولیهٔ تلگرام نام مریم عطایی را آورده بود؛ اطلاعات مهمان در این صفحه مطابق فهرست سینماست."
+      },
+      {
+        "en": "The film won the 2026 Sundance U.S. Dramatic Special Jury Award for Ensemble Cast.",
+        "fa": "فیلم جایزهٔ ویژهٔ هیئت داوران بخش درام آمریکا برای گروه بازیگران را در جشنوارهٔ ساندنس ۲۰۲۶ دریافت کرد."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "frida-screening",
+        "title": {
+          "en": "The Frida Cinema",
+          "fa": "سینمای Frida"
+        },
+        "summary": {
+          "en": "$5 tickets with SIGS for eligible screenings; the announced Q&A screening was December 19.",
+          "fa": "بلیت ۵ دلاری با کد SIGS برای نمایش‌های مشمول تخفیف؛ نمایش همراه پرسش‌وپاسخ برای ۱۹ دسامبر اعلام شده بود."
+        },
+        "venue": {
+          "en": "The Frida Cinema, Santa Ana",
+          "fa": "سینمای Frida، سانتا آنا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Eligible screenings under the SIGS offer.",
+          "fa": "نمایش‌های مشمول پیشنهاد SIGS."
+        },
+        "redemption": [
+          {
+            "en": "The code was entered at online checkout for eligible screenings.",
+            "fa": "کد هنگام پرداخت آنلاین برای نمایش‌های مشمول تخفیف وارد می‌شد."
+          }
+        ],
+        "terms": [
+          {
+            "en": "The Frida Cinema now lists this film as not currently showing.",
+            "fa": "سینمای Frida اکنون این فیلم را در فهرست فیلم‌های در حال اکران ندارد."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2026-12-19",
+        "time": {
+          "en": "11:00 AM, followed by a Q&A",
+          "fa": "۱۱ صبح، همراه با پرسش‌وپاسخ پس از فیلم"
+        },
+        "code": "SIGS",
+        "price": {
+          "discounted": 5,
+          "fees": "not-specified"
+        },
+        "bookingUrl": "https://thefridacinema.org/movies/the-friends-house-is-here-qa-w-maryam-ataei/"
+      },
+      {
+        "id": "royal-giveaway",
+        "title": {
+          "en": "Laemmle Royal giveaway",
+          "fa": "بلیت رایگان Laemmle Royal"
+        },
+        "summary": {
+          "en": "The December 15 announcement offered three pairs of free passes, with two tickets in each pair.",
+          "fa": "در اطلاعیهٔ ۱۵ دسامبر، سه جفت بلیت رایگان، هر جفت شامل دو بلیت، اعلام شده بود."
+        },
+        "venue": {
+          "en": "Laemmle Royal, West Los Angeles",
+          "fa": "سینمای Laemmle Royal، غرب لس‌آنجلس"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "Passes were for Laemmle Royal only, subject to seating availability.",
+          "fa": "بلیت‌ها فقط برای Laemmle Royal و مشروط به وجود صندلی بودند."
+        },
+        "redemption": [
+          {
+            "en": "The announcement asked interested people to message the SIGS Telegram channel. Passes would be shared directly.",
+            "fa": "در اطلاعیه از علاقه‌مندان خواسته شده بود به کانال تلگرام SIGS پیام بدهند تا بلیت‌ها مستقیم برایشان فرستاده شود."
+          }
+        ],
+        "terms": [
+          {
+            "en": "The passes did not apply at The Frida Cinema.",
+            "fa": "این بلیت‌ها برای سینمای Frida معتبر نبودند."
+          },
+          {
+            "en": "Laemmle now lists the Royal engagement as a past run, December 11 to 22, 2026. The announcement did not state how many giveaway passes remained.",
+            "fa": "Laemmle اکنون اکران Royal در ۱۱ تا ۲۲ دسامبر ۲۰۲۶ را پایان‌یافته نشان می‌دهد. در اطلاعیه مشخص نشده بود چند بلیت رایگان باقی مانده است."
+          }
+        ],
+        "availability": "ended",
+        "price": {
+          "discounted": 0,
+          "fees": "not-specified"
+        },
+        "bookingUrl": "https://www.laemmle.com/film/friends-house-here"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "The Frida Cinema’s film listing",
+          "fa": "صفحهٔ فیلم در سینمای Frida"
+        },
+        "url": "https://thefridacinema.org/movies/the-friends-house-is-here-qa-w-maryam-ataei/"
+      },
+      {
+        "label": {
+          "en": "Laemmle’s film listing",
+          "fa": "صفحهٔ فیلم در Laemmle"
+        },
+        "url": "https://www.laemmle.com/film/friends-house-here"
+      },
+      {
+        "label": {
+          "en": "Sundance’s 2026 award announcement",
+          "fa": "اعلام جوایز ساندنس ۲۰۲۶"
+        },
+        "url": "https://www.sundance.org/blogs/2026-sundance-film-festival-announces-award-winners/"
+      }
+    ]
+  },
+  {
+    "id": "sijal-heliyom-yalda-2026",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Sijal & Heliyom Yalda Party",
+      "fa": "مهمانی یلدا با سیجل و هلیوم"
+    },
+    "provider": {
+      "en": "InMaah and OC Persian Party",
+      "fa": "InMaah و OC Persian Party"
+    },
+    "summary": {
+      "en": "Student ticket code sigs20 for the December 18 Yalda party in Costa Mesa.",
+      "fa": "کد دانشجویی sigs20 برای مهمانی یلدای ۱۸ دسامبر در کوستا مسا."
+    },
+    "publishedAt": "2026-12-16T16:24:31+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/26",
+    "poster": {
+      "src": "/media/benefits/sijal-heliyom-yalda-2026-poster.jpg",
+      "thumbnail": "/media/benefits/sijal-heliyom-yalda-2026-small.webp",
+      "width": 800,
+      "height": 254,
+      "alt": {
+        "en": "Sijal & Heliyom Yalda Party poster, Costa Mesa, December 18, 2026.",
+        "fa": "پوستر مهمانی یلدا با سیجل و هلیوم، کوستا مسا، ۱۸ دسامبر ۲۰۲۶."
+      },
+      "caption": {
+        "en": "Sijal & Heliyom Yalda Party poster, Costa Mesa, December 18, 2026.",
+        "fa": "پوستر مهمانی یلدا با سیجل و هلیوم، کوستا مسا، ۱۸ دسامبر ۲۰۲۶."
+      }
+    },
+    "details": [
+      {
+        "en": "SIGS shared the student offer through a collaboration with InMaah and OC Persian Party for a live Sijal & Heliyom performance.",
+        "fa": "SIGS این پیشنهاد دانشجویی را با همکاری InMaah و OC Persian Party برای اجرای زندهٔ سیجل و هلیوم منتشر کرد."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "student-code",
+        "title": {
+          "en": "Student ticket code",
+          "fa": "کد بلیت دانشجویی"
+        },
+        "summary": {
+          "en": "A discount on eligible tickets. No percentage or dollar amount was announced.",
+          "fa": "تخفیف روی بلیت‌های مشمول پیشنهاد. درصد یا مبلغ تخفیف در اطلاعیه مشخص نشده بود."
+        },
+        "venue": {
+          "en": "The Celebration Venue, Costa Mesa",
+          "fa": "The Celebration Venue، کوستا مسا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Students aged 21 or older.",
+          "fa": "دانشجویان ۲۱ ساله و بالاتر."
+        },
+        "redemption": [
+          {
+            "en": "Enter sigs20 at checkout, using lowercase letters. Tickets were sold directly by InMaah.",
+            "fa": "هنگام پرداخت کد sigs20 را با حروف کوچک وارد کنید. فروش بلیت مستقیم از طریق InMaah انجام می‌شد."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "eventDate": "2026-12-18",
+        "eventEnd": "2026-12-19T02:00:00-08:00",
+        "time": {
+          "en": "9:00 PM to 2:00 AM on Saturday, December 19",
+          "fa": "۹ شب تا ۲ بامداد شنبه، ۱۹ دسامبر"
+        },
+        "address": "1901 Newport Blvd, Costa Mesa, CA 92627",
+        "code": "sigs20",
+        "bookingUrl": "https://events.inmaah.com/events/inmaah/2558976/r/sigsref2026"
+      }
+    ]
+  },
+  {
+    "id": "farnaz-michelle-yalda-2026",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Yalda Night with Farnaz Michelle",
+      "fa": "شب یلدا با فرناز میشل"
+    },
+    "provider": {
+      "en": "Sky Rock Group",
+      "fa": "Sky Rock Group"
+    },
+    "summary": {
+      "en": "$75 SIGS tickets for Farnaz Michelle at Caspian, with a Persian dinner buffet.",
+      "fa": "بلیت ۷۵ دلاری SIGS برای اجرای فرناز میشل در کاسپین، همراه با بوفهٔ شام ایرانی."
+    },
+    "publishedAt": "2026-12-17T18:49:06+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/27",
+    "poster": {
+      "src": "/media/benefits/farnaz-michelle-yalda-2026-poster.jpg",
+      "thumbnail": "/media/benefits/farnaz-michelle-yalda-2026-small.webp",
+      "width": 639,
+      "height": 800,
+      "alt": {
+        "en": "Yalda Night with Farnaz Michelle poster for Caspian, December 21, 2026.",
+        "fa": "پوستر شب یلدا با فرناز میشل در کاسپین، ۲۱ دسامبر ۲۰۲۶."
+      },
+      "caption": {
+        "en": "Yalda Night with Farnaz Michelle poster for Caspian, December 21, 2026.",
+        "fa": "پوستر شب یلدا با فرناز میشل در کاسپین، ۲۱ دسامبر ۲۰۲۶."
+      }
+    },
+    "details": [
+      {
+        "en": "Sky Rock Group offered a limited number of SIGS tickets for the performance. A Persian dinner buffet was included.",
+        "fa": "Sky Rock Group تعداد محدودی بلیت برای اعضای SIGS در نظر گرفته بود. بوفهٔ شام ایرانی در هزینهٔ بلیت گنجانده شده بود."
+      }
+    ],
+    "terms": [
+      {
+        "en": "SIGS may receive a referral share if enough tickets are purchased with the code.",
+        "fa": "اگر تعداد کافی بلیت با این کد خریداری شود، ممکن است سهمی از معرفی به SIGS برسد."
+      }
+    ],
+    "options": [
+      {
+        "id": "referrals-ticket",
+        "title": {
+          "en": "SIGS referral ticket",
+          "fa": "بلیت معرفی SIGS"
+        },
+        "summary": {
+          "en": "$75 before any applicable fees.",
+          "fa": "۷۵ دلار پیش از کارمزدهای احتمالی."
+        },
+        "venue": {
+          "en": "Caspian Mediterranean Kitchen",
+          "fa": "رستوران Caspian Mediterranean Kitchen"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "SIGS members; discounted tickets were limited.",
+          "fa": "اعضای SIGS؛ تعداد بلیت‌های تخفیف‌دار محدود بود."
+        },
+        "redemption": [
+          {
+            "en": "Open the ticket page and choose “Use ticket access code.”",
+            "fa": "صفحهٔ بلیت را باز کنید و گزینهٔ «Use ticket access code» را بزنید."
+          },
+          {
+            "en": "Enter SIGS in uppercase.",
+            "fa": "کد SIGS را با حروف بزرگ وارد کنید."
+          },
+          {
+            "en": "Choose the unlocked “Referrals only” ticket and check out.",
+            "fa": "بلیت «Referrals only» را که باز شده انتخاب کنید و پرداخت را انجام دهید."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "eventDate": "2026-12-21",
+        "time": {
+          "en": "Doors open at 7:00 PM",
+          "fa": "بازشدن درها ساعت ۷ شب"
+        },
+        "address": "26772 Portola Pkwy, Foothill Ranch, CA 92610",
+        "code": "SIGS",
+        "price": {
+          "discounted": 75,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://www.tickettailor.com/events/skyrock/2520808"
+      }
+    ]
+  },
+  {
+    "id": "samelmo-new-years-eve-2026",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "SamElmo New Year’s Eve",
+      "fa": "جشن سال نو با SamElmo"
+    },
+    "provider": {
+      "en": "InMaah",
+      "fa": "InMaah"
+    },
+    "summary": {
+      "en": "10% off eligible student tickets for New Year’s Eve in West Hollywood, plus a separate group-booking offer.",
+      "fa": "۱۰٪ تخفیف بلیت‌های دانشجویی مشمول پیشنهاد برای شب سال نو در وست هالیوود، همراه با پیشنهاد جداگانهٔ رزرو گروهی."
+    },
+    "publishedAt": "2026-12-23T03:11:01+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/29",
+    "poster": {
+      "src": "/media/benefits/samelmo-new-years-eve-2026-poster.jpg",
+      "thumbnail": "/media/benefits/samelmo-new-years-eve-2026-small.webp",
+      "width": 800,
+      "height": 541,
+      "alt": {
+        "en": "Original SamElmo New Year’s Eve announcement image. InMaah has since moved the event from the rooftop to the indoor ballroom at the same hotel.",
+        "fa": "تصویر اطلاعیهٔ اولیهٔ جشن سال نو SamElmo. InMaah پس از انتشار آن، محل برنامه را از پشت‌بام به سالن سرپوشیدهٔ همان هتل تغییر داده است."
+      },
+      "caption": {
+        "en": "Original SamElmo New Year’s Eve announcement image. InMaah has since moved the event from the rooftop to the indoor ballroom at the same hotel.",
+        "fa": "تصویر اطلاعیهٔ اولیهٔ جشن سال نو SamElmo. InMaah پس از انتشار آن، محل برنامه را از پشت‌بام به سالن سرپوشیدهٔ همان هتل تغییر داده است."
+      }
+    },
+    "details": [
+      {
+        "en": "Venue update: InMaah says the celebration has moved indoors to the Andaz West Hollywood ballroom because of rain. The event remains scheduled; the original image still names the rooftop.",
+        "fa": "تغییر محل برگزاری: InMaah اعلام کرده به‌دلیل باران، جشن به سالن سرپوشیدهٔ هتل Andaz West Hollywood منتقل شده است. برنامه طبق اعلام برگزارکننده برقرار است؛ تصویر اولیه هنوز به پشت‌بام اشاره دارد."
+      },
+      {
+        "en": "A single ticket can be bought online with sigs10. A group order or a Zelle payment is not required for that purchase.",
+        "fa": "برای خرید یک بلیت می‌توانید آنلاین از کد sigs10 استفاده کنید. برای این خرید نیازی به رزرو گروهی یا پرداخت با Zelle نیست."
+      },
+      {
+        "en": "For a group of five or more, contact Alireza at InMaah to confirm the group price before paying. InMaah handles group bookings directly through Zelle and offers one complimentary ticket for every five paid tickets in a group order.",
+        "fa": "برای گروه پنج‌نفره یا بیشتر، پیش از پرداخت با علیرضا در InMaah تماس بگیرید و قیمت گروهی را تأیید کنید. رزرو گروهی و پرداخت با Zelle مستقیم از طریق InMaah انجام می‌شود و به‌ازای هر پنج بلیت خریداری‌شده در سفارش گروهی، یک بلیت رایگان ارائه می‌شود."
+      }
+    ],
+    "terms": [
+      {
+        "en": "The organizer states that tickets are non-refundable.",
+        "fa": "طبق اعلام برگزارکننده، بلیت‌ها قابل بازپرداخت نیستند."
+      },
+      {
+        "en": "The organizer asks guests to wear formal or cocktail attire.",
+        "fa": "برگزارکننده از مهمانان خواسته لباس رسمی یا مهمانی بپوشند."
+      }
+    ],
+    "options": [
+      {
+        "id": "student-ticket",
+        "title": {
+          "en": "Student ticket discount",
+          "fa": "تخفیف بلیت دانشجویی"
+        },
+        "summary": {
+          "en": "10% off the current price of eligible tickets.",
+          "fa": "۱۰٪ تخفیف روی قیمت روز بلیت‌های مشمول پیشنهاد."
+        },
+        "venue": {
+          "en": "Andaz West Hollywood, indoor ballroom",
+          "fa": "سالن سرپوشیدهٔ هتل Andaz West Hollywood"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "Student offer. The venue requires guests to be 21 or older.",
+          "fa": "پیشنهاد دانشجویی. طبق شرایط محل برگزاری، مهمانان باید ۲۱ ساله یا بالاتر باشند."
+        },
+        "redemption": [
+          {
+            "en": "Enter sigs10 in lowercase at online checkout.",
+            "fa": "هنگام پرداخت آنلاین کد sigs10 را با حروف کوچک وارد کنید."
+          }
+        ],
+        "terms": [
+          {
+            "en": "The code applies while tickets are available. Ticket prices may change; check the final price before paying.",
+            "fa": "کد تا زمانی که بلیت موجود باشد قابل استفاده است. قیمت بلیت ممکن است تغییر کند؛ مبلغ نهایی را پیش از پرداخت بررسی کنید."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2026-12-31",
+        "eventEnd": "2027-01-01T02:00:00-08:00",
+        "time": {
+          "en": "9:30 PM to 2:00 AM the following morning",
+          "fa": "۹:۳۰ شب تا ۲ بامداد روز بعد"
+        },
+        "address": "8401 Sunset Blvd, West Hollywood, CA 90069",
+        "code": "sigs10",
+        "discount": {
+          "kind": "percent",
+          "value": 10
+        },
+        "bookingUrl": "https://events.inmaah.com/events/inmaah/2591110/r/sigs"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "Current venue and event details from InMaah",
+          "fa": "اطلاعات فعلی برنامه و محل برگزاری در InMaah"
+        },
+        "url": "https://events.inmaah.com/events/inmaah/2591110/r/sigs"
+      },
+      {
+        "label": {
+          "en": "Email Alireza at InMaah about a group booking",
+          "fa": "ایمیل به علیرضا در InMaah برای رزرو گروهی"
+        },
+        "url": "mailto:alireza@inmaah.com"
+      }
+    ]
+  },
+  {
+    "id": "dj-borhan-los-angeles-2026",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "DJ Borhan in Los Angeles",
+      "fa": "دی‌جی برهان در لس‌آنجلس"
+    },
+    "provider": {
+      "en": "NewGen Events",
+      "fa": "NewGen Events"
+    },
+    "summary": {
+      "en": "$5 off student tickets for DJ Borhan at The Vermont Hollywood on December 30.",
+      "fa": "۵ دلار تخفیف دانشجویی برای اجرای دی‌جی برهان در The Vermont Hollywood در ۳۰ دسامبر."
+    },
+    "publishedAt": "2026-12-24T01:18:44+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/30",
+    "poster": {
+      "src": "/media/benefits/dj-borhan-los-angeles-2026-poster.jpg",
+      "thumbnail": "/media/benefits/dj-borhan-los-angeles-2026-small.webp",
+      "width": 640,
+      "height": 800,
+      "alt": {
+        "en": "DJ Borhan poster for The Vermont Hollywood, December 30, 2026.",
+        "fa": "پوستر اجرای دی‌جی برهان در The Vermont Hollywood در ۳۰ دسامبر ۲۰۲۶."
+      },
+      "caption": {
+        "en": "DJ Borhan poster for The Vermont Hollywood, December 30, 2026.",
+        "fa": "پوستر اجرای دی‌جی برهان در The Vermont Hollywood در ۳۰ دسامبر ۲۰۲۶."
+      }
+    },
+    "details": [
+      {
+        "en": "The poster also named Sahab Habibi and guest performances by Koorosh and Heliyom. NewGen Events provided the student discount.",
+        "fa": "پوستر همچنین نام سحاب حبیبی و اجرای مهمان کوروش و هلیوم را آورده بود. تخفیف دانشجویی از طرف NewGen Events ارائه شده بود."
+      }
+    ],
+    "terms": [
+      {
+        "en": "The ticket link is a SIGS affiliate link.",
+        "fa": "این لینک فروش بلیت، لینک همکاری در فروش SIGS است."
+      }
+    ],
+    "options": [
+      {
+        "id": "student-code",
+        "title": {
+          "en": "Individual or group tickets",
+          "fa": "بلیت تکی یا گروهی"
+        },
+        "summary": {
+          "en": "$5 off individual and group tickets.",
+          "fa": "۵ دلار تخفیف روی بلیت تکی و گروهی."
+        },
+        "venue": {
+          "en": "The Vermont Hollywood, Los Angeles",
+          "fa": "The Vermont Hollywood، لس‌آنجلس"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "Student discount. The poster lists ages 18 and over.",
+          "fa": "تخفیف دانشجویی. پوستر حداقل سن ورود را ۱۸ سال اعلام کرده است."
+        },
+        "redemption": [
+          {
+            "en": "Enter 5sigs in lowercase at Eventbrite checkout.",
+            "fa": "هنگام پرداخت در Eventbrite کد 5sigs را با حروف کوچک وارد کنید."
+          }
+        ],
+        "terms": [
+          {
+            "en": "The code had no separate expiry date and applied while tickets were available for this show.",
+            "fa": "برای کد تاریخ انقضای جداگانه‌ای اعلام نشده بود و تا زمان موجودبودن بلیت همین اجرا اعتبار داشت."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2026-12-30",
+        "eventEnd": "2026-12-31T02:30:00-08:00",
+        "time": {
+          "en": "Doors at 10:00 PM; event ends at 2:30 AM the following morning",
+          "fa": "بازشدن درها ساعت ۱۰ شب؛ پایان برنامه ساعت ۲:۳۰ بامداد روز بعد"
+        },
+        "address": "1020 N Vermont Ave, Los Angeles, CA",
+        "code": "5sigs",
+        "discount": {
+          "kind": "amount",
+          "value": 5
+        },
+        "bookingUrl": "https://dec30la.eventbrite.ca/?aff=sigs"
+      }
+    ]
+  },
+  {
+    "id": "hamid-saeidi-koocheh-melli-2027",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Hamid Saeidi’s Koocheh Melli",
+      "fa": "کوچه ملی با حمید سعیدی"
+    },
+    "provider": {
+      "en": "KB Production Event",
+      "fa": "KB Production Event"
+    },
+    "summary": {
+      "en": "20% off student tickets for the Los Angeles and Orange County concerts, with a different booking deadline for each.",
+      "fa": "۲۰٪ تخفیف دانشجویی کنسرت‌های لس‌آنجلس و اورنج کانتی، با مهلت استفادهٔ جداگانه برای هر اجرا."
+    },
+    "publishedAt": "2026-12-27T20:19:01+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/31",
+    "poster": {
+      "src": "/media/benefits/hamid-saeidi-koocheh-melli-2027-poster.jpg",
+      "thumbnail": "/media/benefits/hamid-saeidi-koocheh-melli-2027-small.webp",
+      "width": 768,
+      "height": 244,
+      "alt": {
+        "en": "Koocheh Melli poster for the Orange County concert on February 20, 2027. The offer also includes a separate Los Angeles concert.",
+        "fa": "پوستر کنسرت کوچه ملی در اورنج کانتی در ۲۰ فوریهٔ ۲۰۲۷. پیشنهاد تخفیف، کنسرت جداگانهٔ لس‌آنجلس را هم شامل می‌شود."
+      },
+      "caption": {
+        "en": "Koocheh Melli poster for the Orange County concert on February 20, 2027. The offer also includes a separate Los Angeles concert.",
+        "fa": "پوستر کنسرت کوچه ملی در اورنج کانتی در ۲۰ فوریهٔ ۲۰۲۷. پیشنهاد تخفیف، کنسرت جداگانهٔ لس‌آنجلس را هم شامل می‌شود."
+      }
+    },
+    "details": [
+      {
+        "en": "Hamid Saeidi’s concerts feature Persian traditional and folk music. The student code applies to all available tickets, with student ID checked at entry.",
+        "fa": "کنسرت‌های حمید سعیدی شامل موسیقی سنتی و محلی ایران است. کد دانشجویی برای همهٔ بلیت‌های موجود اعمال می‌شود و کارت دانشجویی هنگام ورود بررسی خواهد شد."
+      }
+    ],
+    "terms": [
+      {
+        "en": "Bring the e-ticket barcode and a valid student ID. The organizer does not permit videography.",
+        "fa": "بارکد بلیت الکترونیکی و کارت دانشجویی معتبر همراه داشته باشید. فیلم‌برداری طبق مقررات برگزارکننده مجاز نیست."
+      },
+      {
+        "en": "The organizer says ticket prices include tax and service charges, and tickets cannot be exchanged or refunded.",
+        "fa": "طبق اعلام برگزارکننده، مالیات و هزینهٔ خدمات در قیمت بلیت گنجانده شده و بلیت‌ها قابل تعویض یا بازپرداخت نیستند."
+      }
+    ],
+    "options": [
+      {
+        "id": "los-angeles",
+        "title": {
+          "en": "Los Angeles concert",
+          "fa": "کنسرت لس‌آنجلس"
+        },
+        "summary": {
+          "en": "20% off with KM20 through January 16.",
+          "fa": "۲۰٪ تخفیف با کد KM20 تا ۱۶ ژانویه."
+        },
+        "venue": {
+          "en": "El Rodeo School Auditorium, Beverly Hills",
+          "fa": "سالن مدرسهٔ El Rodeo، بورلی هیلز"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "Students. A valid student ID is checked at the door.",
+          "fa": "دانشجویان. کارت دانشجویی معتبر هنگام ورود بررسی می‌شود."
+        },
+        "redemption": [
+          {
+            "en": "Select your seats.",
+            "fa": "صندلی‌های خود را انتخاب کنید."
+          },
+          {
+            "en": "On the details step, choose “Use promo, credit or voucher code.”",
+            "fa": "در مرحلهٔ مشخصات، گزینهٔ «Use promo, credit or voucher code» را بزنید."
+          },
+          {
+            "en": "Enter KM20, with uppercase K and M, then choose “Apply.”",
+            "fa": "کد KM20 را با K و M بزرگ وارد کنید و «Apply» را بزنید."
+          }
+        ],
+        "terms": [
+          {
+            "en": "The Los Angeles organizer page lists the show as PG-13; children under 13 are not admitted.",
+            "fa": "صفحهٔ برگزارکننده برای اجرای لس‌آنجلس ردهٔ سنی PG-13 را اعلام کرده و ورود کودکان زیر ۱۳ سال مجاز نیست."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2027-01-31",
+        "time": {
+          "en": "Doors at 6:00 PM; show at 6:30 PM",
+          "fa": "بازشدن درها ساعت ۶ عصر؛ آغاز اجرا ساعت ۶:۳۰ عصر"
+        },
+        "address": "605 Whittier Drive, Beverly Hills",
+        "validThrough": "2027-01-16",
+        "code": "KM20",
+        "discount": {
+          "kind": "percent",
+          "value": 20
+        },
+        "bookingUrl": "https://www.kbproductionevent.com/los-angeles-tickets"
+      },
+      {
+        "id": "orange-county",
+        "title": {
+          "en": "Orange County concert",
+          "fa": "کنسرت اورنج کانتی"
+        },
+        "summary": {
+          "en": "20% off with KM20 through February 6.",
+          "fa": "۲۰٪ تخفیف با کد KM20 تا ۶ فوریه."
+        },
+        "venue": {
+          "en": "Lake Forest Performing Arts Center",
+          "fa": "مرکز هنرهای نمایشی Lake Forest"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Students. A valid student ID is checked at the door.",
+          "fa": "دانشجویان. کارت دانشجویی معتبر هنگام ورود بررسی می‌شود."
+        },
+        "redemption": [
+          {
+            "en": "Select your seats.",
+            "fa": "صندلی‌های خود را انتخاب کنید."
+          },
+          {
+            "en": "On the details step, choose “Use promo, credit or voucher code.”",
+            "fa": "در مرحلهٔ مشخصات، گزینهٔ «Use promo, credit or voucher code» را بزنید."
+          },
+          {
+            "en": "Enter KM20, with uppercase K and M, then choose “Apply.”",
+            "fa": "کد KM20 را با K و M بزرگ وارد کنید و «Apply» را بزنید."
+          }
+        ],
+        "terms": [],
+        "availability": "dated",
+        "eventDate": "2027-02-20",
+        "time": {
+          "en": "Doors at 7:00 PM; show at 7:30 PM",
+          "fa": "بازشدن درها ساعت ۷ شب؛ آغاز اجرا ساعت ۷:۳۰ شب"
+        },
+        "address": "100 Civic Center Drive, Lake Forest",
+        "validThrough": "2027-02-06",
+        "code": "KM20",
+        "discount": {
+          "kind": "percent",
+          "value": 20
+        },
+        "bookingUrl": "https://www.kbproductionevent.com/orange-county-tickets"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "Los Angeles event details from the organizer",
+          "fa": "جزئیات اجرای لس‌آنجلس در سایت برگزارکننده"
+        },
+        "url": "https://www.kbproductionevent.com/copy-of-leyli-ticket-sales-la"
+      },
+      {
+        "label": {
+          "en": "Orange County event details from the organizer",
+          "fa": "جزئیات اجرای اورنج کانتی در سایت برگزارکننده"
+        },
+        "url": "https://www.kbproductionevent.com/copy-of-leyli-ticket-sales-oc"
+      }
+    ]
+  },
+  {
+    "id": "eastalgia-new-year-and-orange-county-2027",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Eastalgia: New Year’s Eve & Orange County",
+      "fa": "Eastalgia؛ شب سال نو و برنامهٔ اورنج کانتی"
+    },
+    "provider": {
+      "en": "Eastalgia Collective",
+      "fa": "Eastalgia Collective"
+    },
+    "summary": {
+      "en": "February 12 offers: $25 student tickets or 5% off early-bird admission. Includes a New Year’s Eve ticket-availability update.",
+      "fa": "پیشنهادهای ۱۲ فوریه؛ بلیت دانشجویی ۲۵ دلاری یا ۵٪ تخفیف پیش‌فروش. وضعیت بلیت‌های شب سال نو هم به‌روز شده است."
+    },
+    "publishedAt": "2026-12-28T21:44:44+00:00",
+    "checkedOn": "2026-12-31",
+    "sourceUrl": "https://t.me/sigs_ucirvine/32",
+    "poster": {
+      "src": "/media/benefits/eastalgia-new-year-and-orange-county-2027-poster.jpg",
+      "thumbnail": "/media/benefits/eastalgia-new-year-and-orange-county-2027-small.webp",
+      "width": 640,
+      "height": 800,
+      "alt": {
+        "en": "Eastalgia New Year’s Eve poster for Casita Hollywood, December 31, 2026. The February Orange County event has separate details below.",
+        "fa": "پوستر شب سال نو Eastalgia در Casita Hollywood در ۳۱ دسامبر ۲۰۲۶. اطلاعات برنامهٔ فوریهٔ اورنج کانتی جداگانه آمده است."
+      },
+      "caption": {
+        "en": "Eastalgia New Year’s Eve poster for Casita Hollywood, December 31, 2026. The February Orange County event has separate details below.",
+        "fa": "پوستر شب سال نو Eastalgia در Casita Hollywood در ۳۱ دسامبر ۲۰۲۶. اطلاعات برنامهٔ فوریهٔ اورنج کانتی جداگانه آمده است."
+      }
+    },
+    "details": [
+      {
+        "en": "The New Year’s Eve poster lists Arabic, Turkish-Azeri, Afghan, Bollywood, Persian and Top 40 music, with singers selected from Eastalgia Open Mic.",
+        "fa": "پوستر شب سال نو به موسیقی عربی، ترکی‌آذری، افغانی، بالیوود، ایرانی و Top 40 همراه با خوانندگان منتخب Eastalgia Open Mic اشاره دارد."
+      },
+      {
+        "en": "Choose the student ticket or the code offer that fits your purchase. The code cannot be added to a student ticket.",
+        "fa": "متناسب با خرید خود، بلیت دانشجویی یا پیشنهاد کد تخفیف را انتخاب کنید. کد روی بلیت دانشجویی اعمال نمی‌شود."
+      }
+    ],
+    "terms": [
+      {
+        "en": "ECUCI5 does not apply to the already discounted student tickets. Additional fees may apply.",
+        "fa": "کد ECUCI5 برای بلیت‌های دانشجویی که از قبل تخفیف دارند قابل استفاده نیست. ممکن است کارمزد جداگانه اضافه شود."
+      },
+      {
+        "en": "Eligible purchases with ECUCI5 generate a 5% referral contribution for SIGS.",
+        "fa": "از خریدهای مشمول کد ECUCI5، سهم معرفی ۵ درصدی به SIGS می‌رسد."
+      }
+    ],
+    "options": [
+      {
+        "id": "new-year-student",
+        "title": {
+          "en": "New Year’s Eve: student ticket",
+          "fa": "شب سال نو؛ بلیت دانشجویی"
+        },
+        "summary": {
+          "en": "$25 with a valid student ID.",
+          "fa": "۲۵ دلار با کارت دانشجویی معتبر."
+        },
+        "venue": {
+          "en": "Casita Hollywood, Los Angeles",
+          "fa": "Casita Hollywood، لس‌آنجلس"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "Students with a valid student ID.",
+          "fa": "دانشجویان با کارت دانشجویی معتبر."
+        },
+        "redemption": [
+          {
+            "en": "Select the $25 student ticket. Do not add ECUCI5; bring your student ID.",
+            "fa": "بلیت دانشجویی ۲۵ دلاری را انتخاب کنید. کد ECUCI5 را وارد نکنید و کارت دانشجویی همراه داشته باشید."
+          }
+        ],
+        "terms": [
+          {
+            "en": "Availability update: the organizer’s current checkout marks the $50 last-tier ticket sold out and no longer lists the $25 student tier. Check with the organizer before making plans.",
+            "fa": "به‌روزرسانی ظرفیت: صفحهٔ فعلی فروش برگزارکننده، بلیت ۵۰ دلاری مرحلهٔ آخر را تمام‌شده نشان می‌دهد و بلیت دانشجویی ۲۵ دلاری دیگر در فهرست نیست. پیش از برنامه‌ریزی، موجودی را از برگزارکننده بپرسید."
+          },
+          {
+            "en": "The organizer lists standing room only and no refunds.",
+            "fa": "برگزارکننده فقط فضای ایستاده و فروش بدون امکان بازپرداخت را اعلام کرده است."
+          }
+        ],
+        "availability": "confirm",
+        "eventDate": "2026-12-31",
+        "eventEnd": "2027-01-01T01:00:00-08:00",
+        "time": {
+          "en": "9:00 PM to 1:00 AM the following morning",
+          "fa": "۹ شب تا ۱ بامداد روز بعد"
+        },
+        "address": "1323 N Highland Ave, Los Angeles, CA 90028",
+        "price": {
+          "discounted": 25,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://checkout.square.site/merchant/ML2ZNAYM4E03B/checkout/GLAZWAJWQDHQTMQKAVFUHGAD"
+      },
+      {
+        "id": "new-year-general",
+        "title": {
+          "en": "New Year’s Eve: general admission",
+          "fa": "شب سال نو؛ بلیت عادی"
+        },
+        "summary": {
+          "en": "$47.50 instead of $50 with ECUCI5.",
+          "fa": "۴۷٫۵۰ دلار به‌جای ۵۰ دلار با کد ECUCI5."
+        },
+        "venue": {
+          "en": "Casita Hollywood, Los Angeles",
+          "fa": "Casita Hollywood، لس‌آنجلس"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "General-admission tickets; the code excludes student tickets.",
+          "fa": "بلیت‌های عادی؛ کد شامل بلیت دانشجویی نمی‌شود."
+        },
+        "redemption": [
+          {
+            "en": "Select general admission and enter ECUCI5 at checkout.",
+            "fa": "بلیت عادی را انتخاب کنید و هنگام پرداخت کد ECUCI5 را وارد کنید."
+          }
+        ],
+        "terms": [
+          {
+            "en": "Availability update: the organizer’s current checkout marks the $50 last-tier ticket sold out and no longer lists the $25 student tier. Check with the organizer before making plans.",
+            "fa": "به‌روزرسانی ظرفیت: صفحهٔ فعلی فروش برگزارکننده، بلیت ۵۰ دلاری مرحلهٔ آخر را تمام‌شده نشان می‌دهد و بلیت دانشجویی ۲۵ دلاری دیگر در فهرست نیست. پیش از برنامه‌ریزی، موجودی را از برگزارکننده بپرسید."
+          },
+          {
+            "en": "The organizer lists standing room only and no refunds.",
+            "fa": "برگزارکننده فقط فضای ایستاده و فروش بدون امکان بازپرداخت را اعلام کرده است."
+          }
+        ],
+        "availability": "confirm",
+        "eventDate": "2026-12-31",
+        "eventEnd": "2027-01-01T01:00:00-08:00",
+        "time": {
+          "en": "9:00 PM to 1:00 AM the following morning",
+          "fa": "۹ شب تا ۱ بامداد روز بعد"
+        },
+        "address": "1323 N Highland Ave, Los Angeles, CA 90028",
+        "code": "ECUCI5",
+        "validThrough": "2027-02-12",
+        "discount": {
+          "kind": "percent",
+          "value": 5
+        },
+        "price": {
+          "regular": 50,
+          "discounted": 47.5,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://checkout.square.site/merchant/ML2ZNAYM4E03B/checkout/GLAZWAJWQDHQTMQKAVFUHGAD"
+      },
+      {
+        "id": "orange-county-student",
+        "title": {
+          "en": "Orange County: student ticket",
+          "fa": "اورنج کانتی؛ بلیت دانشجویی"
+        },
+        "summary": {
+          "en": "$25 student tickets for February 12.",
+          "fa": "بلیت دانشجویی ۲۵ دلاری برای ۱۲ فوریه."
+        },
+        "venue": {
+          "en": "Stages, Santa Ana",
+          "fa": "Stages، سانتا آنا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Students aged 21 or older.",
+          "fa": "دانشجویان ۲۱ ساله و بالاتر."
+        },
+        "redemption": [
+          {
+            "en": "Select the student ticket. ECUCI5 does not apply to this ticket.",
+            "fa": "بلیت دانشجویی را انتخاب کنید. کد ECUCI5 برای این بلیت قابل استفاده نیست."
+          }
+        ],
+        "terms": [
+          {
+            "en": "A valid ID is required for entry; student ID is checked for student tickets. The organizer lists no refunds and limited early-bird tickets.",
+            "fa": "برای ورود، مدرک شناسایی معتبر لازم است و برای بلیت دانشجویی، کارت دانشجویی بررسی می‌شود. طبق اعلام برگزارکننده، بلیت‌ها قابل بازپرداخت نیستند و تعداد بلیت‌های پیش‌فروش محدود است."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2027-02-12",
+        "time": {
+          "en": "Doors at 8:30 PM; show at 9:00 PM",
+          "fa": "بازشدن درها ساعت ۸:۳۰ شب؛ آغاز برنامه ساعت ۹ شب"
+        },
+        "price": {
+          "discounted": 25,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://square.link/u/23JZWzAx"
+      },
+      {
+        "id": "orange-county-early-bird",
+        "title": {
+          "en": "Orange County: early-bird ticket",
+          "fa": "اورنج کانتی؛ بلیت پیش‌فروش"
+        },
+        "summary": {
+          "en": "$36.10 instead of $38 with ECUCI5.",
+          "fa": "۳۶٫۱۰ دلار به‌جای ۳۸ دلار با کد ECUCI5."
+        },
+        "venue": {
+          "en": "Stages, Santa Ana",
+          "fa": "Stages، سانتا آنا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Early-bird tickets; ages 21 and over.",
+          "fa": "بلیت‌های پیش‌فروش؛ افراد ۲۱ ساله و بالاتر."
+        },
+        "redemption": [
+          {
+            "en": "Select the early-bird ticket and enter ECUCI5 at checkout.",
+            "fa": "بلیت پیش‌فروش را انتخاب کنید و هنگام پرداخت کد ECUCI5 را وارد کنید."
+          }
+        ],
+        "terms": [
+          {
+            "en": "A valid ID is required for entry; student ID is checked for student tickets. The organizer lists no refunds and limited early-bird tickets.",
+            "fa": "برای ورود، مدرک شناسایی معتبر لازم است و برای بلیت دانشجویی، کارت دانشجویی بررسی می‌شود. طبق اعلام برگزارکننده، بلیت‌ها قابل بازپرداخت نیستند و تعداد بلیت‌های پیش‌فروش محدود است."
+          }
+        ],
+        "availability": "dated",
+        "eventDate": "2027-02-12",
+        "time": {
+          "en": "Doors at 8:30 PM; show at 9:00 PM",
+          "fa": "بازشدن درها ساعت ۸:۳۰ شب؛ آغاز برنامه ساعت ۹ شب"
+        },
+        "validThrough": "2027-02-12",
+        "code": "ECUCI5",
+        "discount": {
+          "kind": "percent",
+          "value": 5
+        },
+        "price": {
+          "regular": 38,
+          "discounted": 36.1,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://square.link/u/23JZWzAx"
+      }
+    ]
+  }
+]

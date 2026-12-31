@@ -1,7 +1,8 @@
 import type { Locale } from '../config/site';
 import fa from './fa.json';
+import benefitsFa from './benefits';
 
-export const dictionaries: Record<Locale, Record<string, string>> = { en: {}, fa };
+export const dictionaries: Record<Locale, Record<string, string>> = { en: {}, fa: { ...fa, ...benefitsFa } };
 export function tr(locale: Locale, text: string): string {
   const translated = dictionaries[locale]?.[text];
   if (locale === 'fa' && translated === undefined && /[A-Za-z]/.test(text) && !/[\u0621-\u063a\u0641-\u064a\u067e\u0686\u0698\u06a9\u06af\u06cc]/u.test(text)) {
