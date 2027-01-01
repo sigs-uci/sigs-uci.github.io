@@ -1547,5 +1547,1281 @@
         "bookingUrl": "https://square.link/u/23JZWzAx"
       }
     ]
+  },
+  {
+    "id": "sasy-anaheim-2027",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Sasy Live in Anaheim",
+      "fa": "کنسرت ساسی در آناهایم"
+    },
+    "provider": {
+      "en": "Sasy / Grove of Anaheim",
+      "fa": "ساسی / Grove of Anaheim"
+    },
+    "summary": {
+      "en": "Save $10 or $20 online with SIGS, or request the larger $20 or $30 direct-ticket discount through SIGS.",
+      "fa": "با کد SIGS در خرید آنلاین ۱۰ یا ۲۰ دلار تخفیف بگیرید؛ تخفیف خرید مستقیم از SIGS برابر با ۲۰ یا ۳۰ دلار است."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.ticketmaster.com/event/09006581A280659B",
+    "details": [
+      {
+        "en": "Sasy performs in Anaheim on Saturday, February 20, 2027 at 8:00 PM.",
+        "fa": "ساسی شنبه ۲۰ فوریهٔ ۲۰۲۷، ساعت ۸ شب در آناهایم اجرا دارد."
+      },
+      {
+        "en": "Choose online purchase or contact SIGS for direct tickets. The two purchase routes have different discounts.",
+        "fa": "می‌توانید آنلاین خرید کنید یا برای خرید مستقیم با SIGS هماهنگ شوید. مبلغ تخفیف این دو روش متفاوت است."
+      }
+    ],
+    "terms": [
+      {
+        "en": "For a ticket priced exactly $100, ask SIGS which discount applies.",
+        "fa": "برای بلیت دقیقاً ۱۰۰ دلاری، مبلغ تخفیف را از SIGS بپرسید."
+      },
+      {
+        "en": "Check the final ticket price, fees and available seats before paying.",
+        "fa": "پیش از پرداخت، قیمت نهایی، کارمزد و صندلی‌های باقی‌مانده را بررسی کنید."
+      }
+    ],
+    "options": [
+      {
+        "id": "online-under-100",
+        "title": {
+          "en": "Online: tickets under $100",
+          "fa": "آنلاین؛ بلیت کمتر از ۱۰۰ دلار"
+        },
+        "summary": {
+          "en": "$10 off each eligible ticket.",
+          "fa": "10 دلار تخفیف برای هر بلیت مشمول پیشنهاد."
+        },
+        "venue": {
+          "en": "DigAlert Grove of Anaheim",
+          "fa": "سالن DigAlert Grove of Anaheim"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Tickets priced strictly below $100.",
+          "fa": "بلیت‌هایی که قیمتشان کمتر از ۱۰۰ دلار است."
+        },
+        "redemption": [
+          {
+            "en": "Select an eligible ticket and enter SIGS during online checkout.",
+            "fa": "بلیت مشمول پیشنهاد را انتخاب کنید و در مرحلهٔ پرداخت آنلاین کد SIGS را وارد کنید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-02-20",
+        "time": {
+          "en": "8:00 PM",
+          "fa": "۸:۰۰ شب"
+        },
+        "address": "2200 E Katella Ave, Anaheim, CA 92806",
+        "discount": {
+          "kind": "amount",
+          "value": 10
+        },
+        "availability": "dated",
+        "bookingUrl": "https://www.ticketmaster.com/event/09006581A280659B",
+        "code": "SIGS"
+      },
+      {
+        "id": "online-over-100",
+        "title": {
+          "en": "Online: tickets over $100",
+          "fa": "آنلاین؛ بلیت بیشتر از ۱۰۰ دلار"
+        },
+        "summary": {
+          "en": "$20 off each eligible ticket.",
+          "fa": "20 دلار تخفیف برای هر بلیت مشمول پیشنهاد."
+        },
+        "venue": {
+          "en": "DigAlert Grove of Anaheim",
+          "fa": "سالن DigAlert Grove of Anaheim"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Tickets priced strictly above $100.",
+          "fa": "بلیت‌هایی که قیمتشان بیشتر از ۱۰۰ دلار است."
+        },
+        "redemption": [
+          {
+            "en": "Select an eligible ticket and enter SIGS during online checkout.",
+            "fa": "بلیت مشمول پیشنهاد را انتخاب کنید و در مرحلهٔ پرداخت آنلاین کد SIGS را وارد کنید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-02-20",
+        "time": {
+          "en": "8:00 PM",
+          "fa": "۸:۰۰ شب"
+        },
+        "address": "2200 E Katella Ave, Anaheim, CA 92806",
+        "discount": {
+          "kind": "amount",
+          "value": 20
+        },
+        "availability": "dated",
+        "bookingUrl": "https://www.ticketmaster.com/event/09006581A280659B",
+        "code": "SIGS"
+      },
+      {
+        "id": "direct-under-100",
+        "title": {
+          "en": "Through SIGS: tickets under $100",
+          "fa": "خرید از SIGS؛ بلیت کمتر از ۱۰۰ دلار"
+        },
+        "summary": {
+          "en": "$20 off each eligible ticket.",
+          "fa": "20 دلار تخفیف برای هر بلیت مشمول پیشنهاد."
+        },
+        "venue": {
+          "en": "DigAlert Grove of Anaheim",
+          "fa": "سالن DigAlert Grove of Anaheim"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Tickets priced strictly below $100.",
+          "fa": "بلیت‌هایی که قیمتشان کمتر از ۱۰۰ دلار است."
+        },
+        "redemption": [
+          {
+            "en": "Message SIGS using the direct-ticket contact to confirm the seat, ticket price and purchase arrangements.",
+            "fa": "از طریق پیوند درخواست بلیت به SIGS پیام بدهید تا صندلی، قیمت و روش خرید را هماهنگ کنید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-02-20",
+        "time": {
+          "en": "8:00 PM",
+          "fa": "۸:۰۰ شب"
+        },
+        "address": "2200 E Katella Ave, Anaheim, CA 92806",
+        "discount": {
+          "kind": "amount",
+          "value": 20
+        },
+        "availability": "dated",
+        "bookingUrl": "https://t.me/Iman_M_02",
+        "bookingLabel": {
+          "en": "Ask SIGS for direct tickets",
+          "fa": "درخواست بلیت از SIGS"
+        }
+      },
+      {
+        "id": "direct-over-100",
+        "title": {
+          "en": "Through SIGS: tickets over $100",
+          "fa": "خرید از SIGS؛ بلیت بیشتر از ۱۰۰ دلار"
+        },
+        "summary": {
+          "en": "$30 off each eligible ticket.",
+          "fa": "30 دلار تخفیف برای هر بلیت مشمول پیشنهاد."
+        },
+        "venue": {
+          "en": "DigAlert Grove of Anaheim",
+          "fa": "سالن DigAlert Grove of Anaheim"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "Tickets priced strictly above $100.",
+          "fa": "بلیت‌هایی که قیمتشان بیشتر از ۱۰۰ دلار است."
+        },
+        "redemption": [
+          {
+            "en": "Message SIGS using the direct-ticket contact to confirm the seat, ticket price and purchase arrangements.",
+            "fa": "از طریق پیوند درخواست بلیت به SIGS پیام بدهید تا صندلی، قیمت و روش خرید را هماهنگ کنید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-02-20",
+        "time": {
+          "en": "8:00 PM",
+          "fa": "۸:۰۰ شب"
+        },
+        "address": "2200 E Katella Ave, Anaheim, CA 92806",
+        "discount": {
+          "kind": "amount",
+          "value": 30
+        },
+        "availability": "dated",
+        "bookingUrl": "https://t.me/Iman_M_02",
+        "bookingLabel": {
+          "en": "Ask SIGS for direct tickets",
+          "fa": "درخواست بلیت از SIGS"
+        }
+      }
+    ]
+  },
+  {
+    "id": "the-conference-of-the-birds-2027",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "The Conference of the Birds",
+      "fa": "نمایش منطق‌الطیر"
+    },
+    "provider": {
+      "en": "Irvine Barclay Theatre / PersiansHub",
+      "fa": "Irvine Barclay Theatre / PersiansHub"
+    },
+    "summary": {
+      "en": "$20 tickets with SIGS for the January 30 performance at UCI’s Irvine Barclay Theatre.",
+      "fa": "با کد SIGS برای اجرای ۳۰ ژانویه در سالن Irvine Barclay Theatre در UCI بلیت ۲۰ دلاری بگیرید."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.thebarclay.org/Online/Article/ConferenceoftheBirds",
+    "details": [
+      {
+        "en": "SIGS and PersiansHub share this ticket offer for The Conference of the Birds on Saturday, January 30, 2027.",
+        "fa": "SIGS و PersiansHub این پیشنهاد بلیت را برای نمایش منطق‌الطیر در شنبه ۳۰ ژانویهٔ ۲۰۲۷ ارائه می‌کنند."
+      },
+      {
+        "en": "The performance starts at 8:00 PM; doors open at 7:00 PM. The theatre lists a 60-minute performance without an intermission.",
+        "fa": "اجرا ساعت ۸ شب آغاز می‌شود و درها از ساعت ۷ باز می‌شوند. طبق اطلاعات سالن، مدت اجرا ۶۰ دقیقه و بدون تنفس است."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "sigs-ticket",
+        "title": {
+          "en": "Any available seat",
+          "fa": "هر صندلی موجود"
+        },
+        "summary": {
+          "en": "$20 with code SIGS; ticket fees may be added.",
+          "fa": "۲۰ دلار با کد SIGS؛ ممکن است کارمزد بلیت اضافه شود."
+        },
+        "venue": {
+          "en": "Irvine Barclay Theatre, UC Irvine",
+          "fa": "سالن Irvine Barclay Theatre، دانشگاه کالیفرنیا در ارواین"
+        },
+        "city": "irvine",
+        "audience": {
+          "en": "SIGS community; available seats for the January 30 performance.",
+          "fa": "جامعهٔ SIGS؛ صندلی‌های موجود برای اجرای ۳۰ ژانویه."
+        },
+        "redemption": [
+          {
+            "en": "Choose an available seat for January 30 and enter SIGS in the promo-code field.",
+            "fa": "برای اجرای ۳۰ ژانویه صندلی موجود را انتخاب کنید و در بخش کد تخفیف، SIGS را وارد کنید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-01-30",
+        "time": {
+          "en": "Show at 8:00 PM; doors at 7:00 PM",
+          "fa": "آغاز اجرا ۸ شب؛ باز شدن درها ۷ شب"
+        },
+        "code": "SIGS",
+        "price": {
+          "discounted": 20,
+          "fees": "extra"
+        },
+        "bookingUrl": "https://www.thebarclay.org/Online/Article/ConferenceoftheBirds",
+        "availability": "dated"
+      }
+    ]
+  },
+  {
+    "id": "mainly-mozart-2027",
+    "publication": "published",
+    "category": "music",
+    "title": {
+      "en": "Mainly Mozart 2027",
+      "fa": "برنامه‌های Mainly Mozart در ۲۰۲۷"
+    },
+    "provider": {
+      "en": "Mainly Mozart",
+      "fa": "Mainly Mozart"
+    },
+    "summary": {
+      "en": "$25 Spotlight student tickets with Student27, plus a June 26 festival offer whose reservation details are coming later.",
+      "fa": "بلیت دانشجویی ۲۵ دلاری Spotlight با کد Student27، همراه با پیشنهاد شب پایانی جشنواره در ۲۶ ژوئن که روش رزرو آن بعداً اعلام می‌شود."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.mainlymozart.org/spotlight",
+    "details": [
+      {
+        "en": "The Spotlight Chamber Music concerts are on Saturdays: January 30, February 20, April 3 and May 1, 2027. All four begin at 6:00 PM at TSRI in La Jolla.",
+        "fa": "اجراهای موسیقی مجلسی Spotlight در روزهای شنبه، ۳۰ ژانویه، ۲۰ فوریه، ۳ آوریل و ۱ مهٔ ۲۰۲۷، همگی ساعت ۶ عصر در TSRI در لا هویا برگزار می‌شوند."
+      },
+      {
+        "en": "The June 26 All-Star Festival finale at UC San Diego has a separate offer: $25 bleacher tickets and a free lawn-ticket option. Reservation details will follow.",
+        "fa": "برای شب پایانی جشنوارهٔ All-Star در ۲۶ ژوئن در UC San Diego پیشنهاد جداگانه‌ای داریم: بلیت ۲۵ دلاری سکوی تماشاگران و گزینهٔ بلیت رایگان محوطهٔ چمن. روش رزرو بعداً اعلام می‌شود."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "spotlight-chamber-music",
+        "title": {
+          "en": "Spotlight Chamber Music series",
+          "fa": "مجموعهٔ موسیقی مجلسی Spotlight"
+        },
+        "summary": {
+          "en": "$25 student tickets in Sections A and B with Student27.",
+          "fa": "بلیت دانشجویی بخش‌های A و B با کد Student27 برابر با ۲۵ دلار است."
+        },
+        "venue": {
+          "en": "The Auditorium at TSRI, La Jolla",
+          "fa": "سالن The Auditorium at TSRI، لا هویا"
+        },
+        "city": "san-diego",
+        "audience": {
+          "en": "Students with a valid student ID.",
+          "fa": "دانشجویان با کارت دانشجویی معتبر."
+        },
+        "redemption": [
+          {
+            "en": "Choose one of the four listed Spotlight concerts, select Section A or B, and apply Student27.",
+            "fa": "یکی از چهار اجرای اعلام‌شدهٔ Spotlight را انتخاب کنید، بخش A یا B را انتخاب کنید و کد Student27 را وارد کنید."
+          },
+          {
+            "en": "Bring your valid student ID. Individual bookings are accepted without a group minimum.",
+            "fa": "کارت دانشجویی معتبر همراه داشته باشید. خرید فردی بدون حداقل تعداد گروهی ممکن است."
+          }
+        ],
+        "terms": [
+          {
+            "en": "The announced student price has no added ticket fee.",
+            "fa": "طبق شرایط اعلام‌شده، کارمزد اضافه‌ای به این قیمت دانشجویی افزوده نمی‌شود."
+          }
+        ],
+        "eventDates": [
+          "2027-01-30",
+          "2027-02-20",
+          "2027-04-03",
+          "2027-05-01"
+        ],
+        "time": {
+          "en": "6:00 PM for each listed concert",
+          "fa": "ساعت ۶ عصر برای هر چهار اجرا"
+        },
+        "code": "Student27",
+        "price": {
+          "discounted": 25,
+          "fees": "included"
+        },
+        "bookingUrl": "https://www.mainlymozart.org/spotlight",
+        "availability": "dated"
+      },
+      {
+        "id": "festival-bleacher",
+        "title": {
+          "en": "All-Star Festival finale: bleacher",
+          "fa": "شب پایانی جشنوارهٔ All-Star؛ سکوی تماشاگران"
+        },
+        "summary": {
+          "en": "$25 bleacher tickets; reservation details will be announced later.",
+          "fa": "بلیت ۲۵ دلاری سکوی تماشاگران؛ روش رزرو بعداً اعلام می‌شود."
+        },
+        "venue": {
+          "en": "UC San Diego",
+          "fa": "دانشگاه کالیفرنیا در سن‌دیگو"
+        },
+        "city": "san-diego",
+        "audience": {
+          "en": "SIGS community; reservation eligibility and arrangements will be announced.",
+          "fa": "جامعهٔ SIGS؛ شرایط و روش رزرو بعداً اعلام می‌شود."
+        },
+        "redemption": [
+          {
+            "en": "Wait for the reservation instructions before making a booking.",
+            "fa": "پیش از رزرو، منتظر اعلام روش دریافت بلیت باشید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-06-26",
+        "availability": "confirm"
+      },
+      {
+        "id": "festival-lawn",
+        "title": {
+          "en": "All-Star Festival finale: lawn",
+          "fa": "شب پایانی جشنوارهٔ All-Star؛ محوطهٔ چمن"
+        },
+        "summary": {
+          "en": "A free lawn-ticket option; reservation details will be announced later.",
+          "fa": "گزینهٔ بلیت رایگان محوطهٔ چمن؛ روش رزرو بعداً اعلام می‌شود."
+        },
+        "venue": {
+          "en": "UC San Diego",
+          "fa": "دانشگاه کالیفرنیا در سن‌دیگو"
+        },
+        "city": "san-diego",
+        "audience": {
+          "en": "SIGS community; reservation eligibility and arrangements will be announced.",
+          "fa": "جامعهٔ SIGS؛ شرایط و روش رزرو بعداً اعلام می‌شود."
+        },
+        "redemption": [
+          {
+            "en": "Wait for the reservation instructions before making a booking.",
+            "fa": "پیش از رزرو، منتظر اعلام روش دریافت بلیت باشید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-06-26",
+        "availability": "confirm"
+      }
+    ]
+  },
+  {
+    "id": "segerstrom-uci-discounts",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "Segerstrom tickets for the UCI community",
+      "fa": "تخفیف اجراهای Segerstrom برای جامعهٔ UCI"
+    },
+    "provider": {
+      "en": "Segerstrom Center for the Arts",
+      "fa": "مرکز هنرهای Segerstrom"
+    },
+    "summary": {
+      "en": "Use UCI code 60808 for selected performances and available seats in Costa Mesa.",
+      "fa": "با کد UCI یعنی 60808، اجراها و صندلی‌های مشمول تخفیف را در کوستا مسا ببینید."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.scfta.org/",
+    "details": [
+      {
+        "en": "Selected 2027 performances include Stuttgart Ballet’s Onegin on February 5 and 6, Ballet Folklórico de México on February 21, and The Who’s Tommy on March 9, 10 and 14.",
+        "fa": "اجراهای منتخب ۲۰۲۷ شامل Onegin از بالهٔ اشتوتگارت در ۵ و ۶ فوریه، Ballet Folklórico de México در ۲۱ فوریه و The Who’s Tommy در ۹، ۱۰ و ۱۴ مارس است."
+      },
+      {
+        "en": "Selected performances of The Great Gatsby, Waitress and other productions are also part of the offer. Check the code on the current booking page for eligible dates and seats.",
+        "fa": "اجراهای منتخبی از The Great Gatsby، Waitress و برنامه‌های دیگر هم در این پیشنهاد هستند. برای دیدن تاریخ‌ها و صندلی‌های مشمول تخفیف، کد را در صفحهٔ رزرو فعلی بررسی کنید."
+      }
+    ],
+    "terms": [
+      {
+        "en": "Discounts vary by production and seat availability. All sales are final.",
+        "fa": "تخفیف به اجرا و موجودی صندلی بستگی دارد. همهٔ خریدها قطعی و غیرقابل بازپرداخت هستند."
+      }
+    ],
+    "options": [
+      {
+        "id": "uci-code",
+        "title": {
+          "en": "Selected UCI ticket offers",
+          "fa": "بلیت‌های منتخب با تخفیف UCI"
+        },
+        "summary": {
+          "en": "The discount varies by performance; apply 60808 to see eligible prices.",
+          "fa": "مبلغ تخفیف به اجرا بستگی دارد؛ با وارد کردن 60808 قیمت‌های مشمول پیشنهاد را ببینید."
+        },
+        "venue": {
+          "en": "Segerstrom Center for the Arts, Costa Mesa",
+          "fa": "مرکز هنرهای Segerstrom، کوستا مسا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "UCI students, faculty, staff and alumni.",
+          "fa": "دانشجویان، اعضای هیئت علمی، کارکنان و فارغ‌التحصیلان UCI."
+        },
+        "redemption": [
+          {
+            "en": "Enter 60808 on the Segerstrom ticket site, then choose an eligible performance and seat.",
+            "fa": "در سایت بلیت Segerstrom کد 60808 را وارد کنید و سپس اجرا و صندلی مشمول پیشنهاد را انتخاب کنید."
+          },
+          {
+            "en": "Book individually; no group reservation is required.",
+            "fa": "خرید فردی ممکن است و رزرو گروهی لازم نیست."
+          }
+        ],
+        "terms": [],
+        "code": "60808",
+        "bookingUrl": "https://www.scfta.org/",
+        "availability": "ongoing"
+      }
+    ]
+  },
+  {
+    "id": "infinity-escape-fullerton",
+    "publication": "published",
+    "category": "experiences",
+    "title": {
+      "en": "Infinity Escape Fullerton",
+      "fa": "اتاق فرار Infinity Escape در فولرتون"
+    },
+    "provider": {
+      "en": "Infinity Escape",
+      "fa": "Infinity Escape"
+    },
+    "summary": {
+      "en": "15% off weekday and weekend private escape-room bookings with SIGS15.",
+      "fa": "با کد SIGS15 برای رزرو خصوصی اتاق فرار در روزهای هفته و آخر هفته ۱۵٪ تخفیف بگیرید."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.infinityescape.com/",
+    "details": [
+      {
+        "en": "The Magic Cottage | The Sisters’ Curse accommodates 2 to 6 players for up to 75 minutes. The Zombie Lab accommodates 2 to 7 players for 60 minutes.",
+        "fa": "اتاق The Magic Cottage | The Sisters’ Curse برای ۲ تا ۶ نفر و تا ۷۵ دقیقه است. اتاق The Zombie Lab برای ۲ تا ۷ نفر و ۶۰ دقیقه است."
+      },
+      {
+        "en": "Every booking is private, so your group will not share the room with strangers.",
+        "fa": "همهٔ رزروها خصوصی هستند و گروه شما با افراد ناشناس هم‌اتاق نمی‌شود."
+      }
+    ],
+    "terms": [
+      {
+        "en": "The listed SIGS prices include the discount and tax, with no added booking fee.",
+        "fa": "قیمت‌های SIGS در این صفحه شامل تخفیف و مالیات هستند و کارمزد رزرو اضافه ندارند."
+      },
+      {
+        "en": "The offer currently has no stated expiry date. Check availability and the final total before paying.",
+        "fa": "در حال حاضر برای این پیشنهاد تاریخ انقضا اعلام نشده است. پیش از پرداخت، موجودی و مبلغ نهایی را بررسی کنید."
+      }
+    ],
+    "options": [
+      {
+        "id": "magic-cottage",
+        "title": {
+          "en": "The Magic Cottage | The Sisters’ Curse",
+          "fa": "کلبهٔ جادویی؛ نفرین خواهران"
+        },
+        "summary": {
+          "en": "15% off with SIGS15. $34.00 per person, with a $102 reservation minimum.",
+          "fa": "۱۵٪ تخفیف با SIGS15. ۳۴ دلار برای هر نفر، با حداقل ۱۰۲ دلار برای هر رزرو."
+        },
+        "venue": {
+          "en": "Infinity Escape, Fullerton",
+          "fa": "Infinity Escape، فولرتون"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "2 to 6 players; up to 75 minutes.",
+          "fa": "۲ تا ۶ نفر؛ تا ۷۵ دقیقه."
+        },
+        "redemption": [
+          {
+            "en": "Choose your room and group size, then enter SIGS15 at checkout. Tell the game master you are with SIGS.",
+            "fa": "اتاق و تعداد نفرات را انتخاب کنید و در مرحلهٔ پرداخت SIGS15 را وارد کنید. به مسئول بازی بگویید که از طرف SIGS آمده‌اید."
+          }
+        ],
+        "terms": [],
+        "code": "SIGS15",
+        "discount": {
+          "kind": "percent",
+          "value": 15
+        },
+        "price": {
+          "discounted": 34,
+          "fees": "included",
+          "unit": {
+            "en": "per person",
+            "fa": "برای هر نفر"
+          },
+          "minimumTotal": 102
+        },
+        "bookingUrl": "https://www.infinityescape.com/",
+        "availability": "ongoing"
+      },
+      {
+        "id": "zombie-two",
+        "title": {
+          "en": "The Zombie Lab: 2 players",
+          "fa": "آزمایشگاه زامبی؛ ۲ نفر"
+        },
+        "summary": {
+          "en": "15% off with SIGS15. $76.50 for the full booking.",
+          "fa": "۱۵٪ تخفیف با SIGS15. ۷۶٫۵۰ دلار برای کل رزرو دو نفره."
+        },
+        "venue": {
+          "en": "Infinity Escape, Fullerton",
+          "fa": "Infinity Escape، فولرتون"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "2 players; 60 minutes.",
+          "fa": "۲ نفر؛ ۶۰ دقیقه."
+        },
+        "redemption": [
+          {
+            "en": "Choose your room and group size, then enter SIGS15 at checkout. Tell the game master you are with SIGS.",
+            "fa": "اتاق و تعداد نفرات را انتخاب کنید و در مرحلهٔ پرداخت SIGS15 را وارد کنید. به مسئول بازی بگویید که از طرف SIGS آمده‌اید."
+          }
+        ],
+        "terms": [],
+        "code": "SIGS15",
+        "discount": {
+          "kind": "percent",
+          "value": 15
+        },
+        "price": {
+          "discounted": 76.5,
+          "fees": "included",
+          "unit": {
+            "en": "total for 2 players",
+            "fa": "مجموع برای ۲ نفر"
+          }
+        },
+        "bookingUrl": "https://www.infinityescape.com/",
+        "availability": "ongoing"
+      },
+      {
+        "id": "zombie-three",
+        "title": {
+          "en": "The Zombie Lab: 3 players",
+          "fa": "آزمایشگاه زامبی؛ ۳ نفر"
+        },
+        "summary": {
+          "en": "15% off with SIGS15. $95.20 for the full booking.",
+          "fa": "۱۵٪ تخفیف با SIGS15. ۹۵٫۲۰ دلار برای کل رزرو سه نفره."
+        },
+        "venue": {
+          "en": "Infinity Escape, Fullerton",
+          "fa": "Infinity Escape، فولرتون"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "3 players; 60 minutes.",
+          "fa": "۳ نفر؛ ۶۰ دقیقه."
+        },
+        "redemption": [
+          {
+            "en": "Choose your room and group size, then enter SIGS15 at checkout. Tell the game master you are with SIGS.",
+            "fa": "اتاق و تعداد نفرات را انتخاب کنید و در مرحلهٔ پرداخت SIGS15 را وارد کنید. به مسئول بازی بگویید که از طرف SIGS آمده‌اید."
+          }
+        ],
+        "terms": [],
+        "code": "SIGS15",
+        "discount": {
+          "kind": "percent",
+          "value": 15
+        },
+        "price": {
+          "discounted": 95.2,
+          "fees": "included",
+          "unit": {
+            "en": "total for 3 players",
+            "fa": "مجموع برای ۳ نفر"
+          }
+        },
+        "bookingUrl": "https://www.infinityescape.com/",
+        "availability": "ongoing"
+      },
+      {
+        "id": "zombie-four-seven",
+        "title": {
+          "en": "The Zombie Lab: 4 to 7 players",
+          "fa": "آزمایشگاه زامبی؛ ۴ تا ۷ نفر"
+        },
+        "summary": {
+          "en": "15% off with SIGS15. $31.45 per person.",
+          "fa": "۱۵٪ تخفیف با SIGS15. ۳۱٫۴۵ دلار برای هر نفر."
+        },
+        "venue": {
+          "en": "Infinity Escape, Fullerton",
+          "fa": "Infinity Escape، فولرتون"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "4 to 7 players; 60 minutes.",
+          "fa": "۴ تا ۷ نفر؛ ۶۰ دقیقه."
+        },
+        "redemption": [
+          {
+            "en": "Choose your room and group size, then enter SIGS15 at checkout. Tell the game master you are with SIGS.",
+            "fa": "اتاق و تعداد نفرات را انتخاب کنید و در مرحلهٔ پرداخت SIGS15 را وارد کنید. به مسئول بازی بگویید که از طرف SIGS آمده‌اید."
+          }
+        ],
+        "terms": [],
+        "code": "SIGS15",
+        "discount": {
+          "kind": "percent",
+          "value": 15
+        },
+        "price": {
+          "discounted": 31.45,
+          "fees": "included",
+          "unit": {
+            "en": "per person",
+            "fa": "برای هر نفر"
+          }
+        },
+        "bookingUrl": "https://www.infinityescape.com/",
+        "availability": "ongoing"
+      }
+    ]
+  },
+  {
+    "id": "operation-mincemeat-hollywood-2027",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "Operation Mincemeat at Hollywood Pantages",
+      "fa": "نمایش Operation Mincemeat در Hollywood Pantages"
+    },
+    "provider": {
+      "en": "Broadway in Hollywood",
+      "fa": "Broadway in Hollywood"
+    },
+    "summary": {
+      "en": "Discounted tickets for selected performances from March 30 to April 18, 2027, with direct individual booking.",
+      "fa": "بلیت تخفیف‌دار برای اجراهای منتخب از ۳۰ مارس تا ۱۸ آوریل ۲۰۲۷، با امکان خرید مستقیم و فردی."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.broadwayinhollywood.com/whollywood",
+    "details": [
+      {
+        "en": "The partner offer covers selected Operation Mincemeat performances at Hollywood Pantages Theatre. Its current listing starts at $53 with no added fees.",
+        "fa": "پیشنهاد همکاری شامل اجراهای منتخب Operation Mincemeat در سالن Hollywood Pantages است. در صفحهٔ فعلی، قیمت از ۵۳ دلار و بدون کارمزد اضافه اعلام شده است."
+      }
+    ],
+    "terms": [
+      {
+        "en": "No group reservation, minimum purchase or group deposit is required. Select an eligible performance and available seat.",
+        "fa": "رزرو گروهی، حداقل خرید یا ودیعهٔ گروهی لازم نیست. اجرا و صندلی موجودِ مشمول پیشنهاد را انتخاب کنید."
+      }
+    ],
+    "options": [
+      {
+        "id": "partner-tickets",
+        "title": {
+          "en": "Selected partner performances",
+          "fa": "اجراهای منتخب در پیشنهاد همکاری"
+        },
+        "summary": {
+          "en": "Tickets start at $53, including fees.",
+          "fa": "قیمت بلیت از ۵۳ دلار، با احتساب کارمزدها، شروع می‌شود."
+        },
+        "venue": {
+          "en": "Hollywood Pantages Theatre",
+          "fa": "سالن Hollywood Pantages"
+        },
+        "city": "los-angeles",
+        "audience": {
+          "en": "SIGS community; selected performances and available seats.",
+          "fa": "جامعهٔ SIGS؛ اجراها و صندلی‌های موجودِ مشمول پیشنهاد."
+        },
+        "redemption": [
+          {
+            "en": "Open the partner ticket portal and select a discounted performance and seat.",
+            "fa": "صفحهٔ بلیت پیشنهاد همکاری را باز کنید و اجرا و صندلی تخفیف‌دار را انتخاب کنید."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-03-30",
+        "eventThrough": "2027-04-18",
+        "address": "6233 Hollywood Blvd, Los Angeles, CA 90028",
+        "price": {
+          "discounted": 53,
+          "unit": {
+            "en": "and up per ticket",
+            "fa": "به بالا برای هر بلیت"
+          },
+          "fees": "included"
+        },
+        "bookingUrl": "https://am.ticketmaster.com/ndr/promotional-page?id=842363e8-30f4-4064-b8ad-3f3ebc542da7",
+        "bookingLabel": {
+          "en": "See partner ticket options",
+          "fa": "دیدن بلیت‌های پیشنهاد همکاری"
+        },
+        "availability": "dated"
+      }
+    ]
+  },
+  {
+    "id": "the-lion-king-san-diego",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "Disney’s The Lion King in San Diego",
+      "fa": "نمایش شیرشاه دیزنی در سن‌دیگو"
+    },
+    "provider": {
+      "en": "Broadway San Diego",
+      "fa": "Broadway San Diego"
+    },
+    "summary": {
+      "en": "UCI student tickets from $30 to $225, including fees, for selected performances.",
+      "fa": "بلیت دانشجویان UCI برای اجراهای منتخب، از ۳۰ تا ۲۲۵ دلار با احتساب مالیات و کارمزد."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://am.ticketmaster.com/bsd/promotional-page?id=94aefcb8-9fc0-4332-8793-2ce179e0f458",
+    "details": [
+      {
+        "en": "The San Diego run is February 18 to March 7, 2027 at San Diego Civic Theatre. The UCI offer covers selected performances; all Saturday shows and Sunday matinees are excluded.",
+        "fa": "اجراهای سن‌دیگو از ۱۸ فوریه تا ۷ مارس ۲۰۲۷ در سالن San Diego Civic Theatre برگزار می‌شوند. پیشنهاد UCI برای اجراهای منتخب است و همهٔ اجراهای شنبه و اجراهای بعدازظهر یکشنبه از آن مستثنی هستند."
+      }
+    ],
+    "terms": [
+      {
+        "en": "There is no minimum purchase; each order may contain up to 9 tickets.",
+        "fa": "حداقل خرید وجود ندارد؛ در هر سفارش حداکثر ۹ بلیت می‌توان گرفت."
+      },
+      {
+        "en": "Using your UCI email at checkout is recommended. A student ID is not required for this offer.",
+        "fa": "پیشنهاد می‌شود در مرحلهٔ پرداخت از ایمیل UCI استفاده کنید. برای این پیشنهاد کارت دانشجویی لازم نیست."
+      }
+    ],
+    "options": [
+      {
+        "id": "uci-student-tickets",
+        "title": {
+          "en": "Selected UCI performances",
+          "fa": "اجراهای منتخب برای دانشجویان UCI"
+        },
+        "summary": {
+          "en": "$30 to $225 per ticket, including all taxes and fees.",
+          "fa": "هر بلیت ۳۰ تا ۲۲۵ دلار، با احتساب همهٔ مالیات‌ها و کارمزدها."
+        },
+        "venue": {
+          "en": "San Diego Civic Theatre",
+          "fa": "سالن San Diego Civic Theatre"
+        },
+        "city": "san-diego",
+        "audience": {
+          "en": "UCI students; eligible performances only.",
+          "fa": "دانشجویان UCI؛ فقط اجراهای مشمول پیشنهاد."
+        },
+        "redemption": [
+          {
+            "en": "Open the UCI offer link and choose an eligible date and seat. No separate code is supplied.",
+            "fa": "پیوند پیشنهاد UCI را باز کنید و تاریخ و صندلی مشمول پیشنهاد را انتخاب کنید. کد جداگانه‌ای اعلام نشده است."
+          }
+        ],
+        "terms": [],
+        "eventDate": "2027-02-18",
+        "eventThrough": "2027-03-07",
+        "address": "1100 Third Ave, San Diego, CA 92101",
+        "price": {
+          "discounted": 30,
+          "maximum": 225,
+          "unit": {
+            "en": "per ticket",
+            "fa": "برای هر بلیت"
+          },
+          "fees": "included"
+        },
+        "bookingUrl": "https://am.ticketmaster.com/bsd/promotional-page?id=94aefcb8-9fc0-4332-8793-2ce179e0f458",
+        "availability": "dated"
+      }
+    ]
+  },
+  {
+    "id": "uci-arts-events",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "UCI Arts events",
+      "fa": "رویدادهای هنری UCI"
+    },
+    "provider": {
+      "en": "UCI Claire Trevor School of the Arts",
+      "fa": "دانشکدهٔ هنر Claire Trevor در UCI"
+    },
+    "summary": {
+      "en": "Most UCI Arts events are free. Ticketed events offer $10 student/youth tickets.",
+      "fa": "بیشتر رویدادهای هنری UCI رایگان هستند. برای رویدادهای بلیت‌دار، بلیت دانشجویی یا نوجوانان ۱۰ دلار است."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.arts.uci.edu/events/calendar",
+    "details": [
+      {
+        "en": "Browse the UCI Arts calendar for performances, exhibitions and other arts events. Each event page lists its admission and any RSVP instructions.",
+        "fa": "برای اجراها، نمایشگاه‌ها و برنامه‌های هنری دیگر، تقویم UCI Arts را ببینید. شرایط ورود و روش RSVP در صفحهٔ هر برنامه آمده است."
+      }
+    ],
+    "terms": [],
+    "options": [
+      {
+        "id": "free-events",
+        "title": {
+          "en": "Free events",
+          "fa": "رویدادهای رایگان"
+        },
+        "summary": {
+          "en": "Most events are free; some still require an RSVP.",
+          "fa": "بیشتر برنامه‌ها رایگان هستند؛ بعضی از آن‌ها همچنان به RSVP نیاز دارند."
+        },
+        "venue": {
+          "en": "UCI Arts venues",
+          "fa": "محل‌های برگزاری UCI Arts"
+        },
+        "city": "irvine",
+        "audience": {
+          "en": "Check the audience and admission details on each event page.",
+          "fa": "مخاطبان و شرایط ورود را در صفحهٔ هر برنامه بررسی کنید."
+        },
+        "redemption": [
+          {
+            "en": "Open the event page. If an RSVP is required, its link is usually near the bottom.",
+            "fa": "صفحهٔ برنامه را باز کنید. اگر RSVP لازم باشد، پیوند آن معمولاً نزدیک پایین صفحه است."
+          }
+        ],
+        "terms": [],
+        "bookingUrl": "https://www.arts.uci.edu/events/calendar",
+        "bookingLabel": {
+          "en": "Browse the arts calendar",
+          "fa": "دیدن تقویم هنر"
+        },
+        "availability": "ongoing"
+      },
+      {
+        "id": "student-youth-tickets",
+        "title": {
+          "en": "Student/youth tickets",
+          "fa": "بلیت دانشجویی یا نوجوانان"
+        },
+        "summary": {
+          "en": "$10 for the listed student/youth ticket option at ticketed events.",
+          "fa": "گزینهٔ بلیت دانشجویی یا نوجوانان در برنامه‌های بلیت‌دار ۱۰ دلار است."
+        },
+        "venue": {
+          "en": "UCI Arts venues",
+          "fa": "محل‌های برگزاری UCI Arts"
+        },
+        "city": "irvine",
+        "audience": {
+          "en": "Student/youth attendees meeting the event’s stated conditions.",
+          "fa": "دانشجویان و نوجوانانی که شرایط اعلام‌شدهٔ برنامه را دارند."
+        },
+        "redemption": [
+          {
+            "en": "Look for “Ticketed” on the event listing, then choose the $10 student/youth option.",
+            "fa": "در فهرست برنامه‌ها عبارت Ticketed را پیدا کنید و سپس گزینهٔ بلیت ۱۰ دلاری student/youth را انتخاب کنید."
+          }
+        ],
+        "terms": [],
+        "price": {
+          "discounted": 10,
+          "unit": {
+            "en": "per student/youth ticket",
+            "fa": "برای هر بلیت دانشجویی یا نوجوانان"
+          },
+          "fees": "not-specified"
+        },
+        "bookingUrl": "https://ucirvinetickets.evenue.net/list/ARTS?rsrc=artstix-dwalker&rdat=CampusGroups-ZotSpot_SIGS",
+        "bookingLabel": {
+          "en": "Browse UCI Arts tickets",
+          "fa": "دیدن بلیت‌های UCI Arts"
+        },
+        "availability": "ongoing"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "UCI Arts ticket listings",
+          "fa": "فهرست بلیت‌های UCI Arts"
+        },
+        "url": "https://ucirvinetickets.evenue.net/list/ARTS?rsrc=artstix-dwalker&rdat=CampusGroups-ZotSpot_SIGS"
+      }
+    ]
+  },
+  {
+    "id": "color-me-mine-costa-mesa",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "Color Me Mine Costa Mesa",
+      "fa": "نقاشی روی سفال در Color Me Mine کوستا مسا"
+    },
+    "provider": {
+      "en": "Color Me Mine Costa Mesa",
+      "fa": "Color Me Mine کوستا مسا"
+    },
+    "summary": {
+      "en": "An $8 student studio fee, with UCI ID, during the listed weekday hours. Ceramic pieces are priced separately.",
+      "fa": "هزینهٔ استودیوی دانشجویی در ساعات اعلام‌شده، با کارت UCI، برابر با ۸ دلار است. قیمت قطعهٔ سرامیکی جداگانه محاسبه می‌شود."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://costamesa.colormemine.com/mon-fri/",
+    "details": [
+      {
+        "en": "The studio fee covers up to two hours of painting, supplies, glazing and firing. Choose and pay for your ceramic piece separately.",
+        "fa": "هزینهٔ استودیو شامل تا دو ساعت نقاشی، وسایل، لعاب‌کاری و پخت است. قطعهٔ سرامیکی را جداگانه انتخاب و پرداخت می‌کنید."
+      },
+      {
+        "en": "Walk-ins are welcome. Reservations are available for groups of 6 or more; confirm space and charges with the studio.",
+        "fa": "مراجعه بدون رزرو پذیرفته می‌شود. برای گروه‌های ۶ نفره یا بیشتر می‌توان رزرو کرد؛ موجودی فضا و هزینه‌ها را با استودیو هماهنگ کنید."
+      }
+    ],
+    "terms": [
+      {
+        "en": "The student offer excludes public holidays and special events.",
+        "fa": "تخفیف دانشجویی در تعطیلات رسمی و رویدادهای ویژه اعمال نمی‌شود."
+      },
+      {
+        "en": "For groups of 6 or more, the studio’s posted reservation policy lists a $100 deposit refunded after checkout, a $12 charge per no-show and a 12% service fee. Confirm these group conditions before reserving.",
+        "fa": "طبق شرایط رزرو استودیو، برای گروه‌های ۶ نفره یا بیشتر ۱۰۰ دلار ودیعه دریافت و پس از تسویه بازپرداخت می‌شود؛ برای هر فرد غایب ۱۲ دلار و برای گروه ۱۲٪ هزینهٔ خدمات در نظر گرفته شده است. پیش از رزرو این شرایط گروهی را تأیید کنید."
+      }
+    ],
+    "options": [
+      {
+        "id": "monday-thursday",
+        "title": {
+          "en": "Monday to Thursday",
+          "fa": "دوشنبه تا پنج‌شنبه"
+        },
+        "summary": {
+          "en": "$8 student studio fee instead of $12; ceramic pieces cost extra.",
+          "fa": "هزینهٔ استودیوی دانشجویی ۸ دلار به‌جای ۱۲ دلار است؛ قطعهٔ سرامیکی جداگانه محاسبه می‌شود."
+        },
+        "venue": {
+          "en": "Color Me Mine Costa Mesa",
+          "fa": "Color Me Mine کوستا مسا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "UCI students with a valid UCI student ID.",
+          "fa": "دانشجویان UCI با کارت دانشجویی معتبر دانشگاه."
+        },
+        "redemption": [
+          {
+            "en": "Visit during the eligible hours and show your UCI student ID. No code or group minimum is required.",
+            "fa": "در ساعات مشمول پیشنهاد مراجعه کنید و کارت دانشجویی UCI را نشان بدهید. کد یا حداقل تعداد گروهی لازم نیست."
+          }
+        ],
+        "terms": [],
+        "weekdays": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "time": {
+          "en": "Noon to 5:00 PM",
+          "fa": "۱۲ ظهر تا ۵ عصر"
+        },
+        "address": "949 South Coast Dr, #103, Costa Mesa, CA 92626",
+        "price": {
+          "regular": 12,
+          "discounted": 8,
+          "unit": {
+            "en": "studio fee per person",
+            "fa": "هزینهٔ استودیو برای هر نفر"
+          },
+          "fees": "extra"
+        },
+        "bookingUrl": "https://costamesa.colormemine.com/mon-fri/",
+        "bookingLabel": {
+          "en": "See the student studio offer",
+          "fa": "دیدن پیشنهاد استودیوی دانشجویی"
+        },
+        "availability": "dated"
+      },
+      {
+        "id": "friday",
+        "title": {
+          "en": "Friday",
+          "fa": "جمعه"
+        },
+        "summary": {
+          "en": "$8 student studio fee instead of $12; ceramic pieces cost extra.",
+          "fa": "هزینهٔ استودیوی دانشجویی ۸ دلار به‌جای ۱۲ دلار است؛ قطعهٔ سرامیکی جداگانه محاسبه می‌شود."
+        },
+        "venue": {
+          "en": "Color Me Mine Costa Mesa",
+          "fa": "Color Me Mine کوستا مسا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "UCI students with a valid UCI student ID.",
+          "fa": "دانشجویان UCI با کارت دانشجویی معتبر دانشگاه."
+        },
+        "redemption": [
+          {
+            "en": "Visit during the eligible hours and show your UCI student ID. No code or group minimum is required.",
+            "fa": "در ساعات مشمول پیشنهاد مراجعه کنید و کارت دانشجویی UCI را نشان بدهید. کد یا حداقل تعداد گروهی لازم نیست."
+          }
+        ],
+        "terms": [],
+        "weekdays": [
+          5
+        ],
+        "time": {
+          "en": "2:00 PM to 9:00 PM",
+          "fa": "۲ بعدازظهر تا ۹ شب"
+        },
+        "address": "949 South Coast Dr, #103, Costa Mesa, CA 92626",
+        "price": {
+          "regular": 12,
+          "discounted": 8,
+          "unit": {
+            "en": "studio fee per person",
+            "fa": "هزینهٔ استودیو برای هر نفر"
+          },
+          "fees": "extra"
+        },
+        "bookingUrl": "https://costamesa.colormemine.com/mon-fri/",
+        "bookingLabel": {
+          "en": "See the student studio offer",
+          "fa": "دیدن پیشنهاد استودیوی دانشجویی"
+        },
+        "availability": "dated"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "Studio visits and group reservation conditions",
+          "fa": "شرایط مراجعه و رزرو گروهی استودیو"
+        },
+        "url": "https://costamesa.colormemine.com/visit-studio/"
+      }
+    ]
+  },
+  {
+    "id": "south-coast-repertory-student-tickets",
+    "publication": "published",
+    "category": "arts-film",
+    "title": {
+      "en": "South Coast Repertory student tickets",
+      "fa": "بلیت دانشجویی South Coast Repertory"
+    },
+    "provider": {
+      "en": "South Coast Repertory",
+      "fa": "South Coast Repertory"
+    },
+    "summary": {
+      "en": "$23 advance or $14 day-of-show rush tickets for eligible UCI graduate students.",
+      "fa": "برای دانشجویان واجد شرایط تحصیلات تکمیلی UCI، بلیت پیش‌خرید ۲۳ دلار و بلیت rush در روز اجرا ۱۴ دلار است."
+    },
+    "sourceKind": "sigs",
+    "checkedOn": "2027-01-01",
+    "sourceUrl": "https://www.scr.org/",
+    "details": [
+      {
+        "en": "The advance student rate applies to Sections A and B, excluding Sunday matinees. Rush tickets depend on remaining availability on the performance day.",
+        "fa": "نرخ دانشجویی پیش‌خرید برای بخش‌های A و B است و اجراهای بعدازظهر یکشنبه را شامل نمی‌شود. بلیت rush به موجودی باقی‌مانده در روز اجرا بستگی دارد."
+      }
+    ],
+    "terms": [
+      {
+        "en": "At most one discounted ticket per student ID. Offers vary by production and availability.",
+        "fa": "به ازای هر کارت دانشجویی حداکثر یک بلیت تخفیف‌دار ارائه می‌شود. پیشنهادها به اجرا و موجودی بستگی دارند."
+      },
+      {
+        "en": "Student discounts exclude A Christmas Carol, Theatre for Young Audiences and Families, Youth Conservatory and SCR Presents. They cannot be combined with other offers or applied retroactively.",
+        "fa": "تخفیف دانشجویی شامل A Christmas Carol، برنامه‌های Theatre for Young Audiences and Families، Youth Conservatory و SCR Presents نمی‌شود. این تخفیف با پیشنهادهای دیگر ترکیب نمی‌شود و پس از خرید قابل اعمال نیست."
+      }
+    ],
+    "options": [
+      {
+        "id": "advance",
+        "title": {
+          "en": "Advance student tickets",
+          "fa": "بلیت دانشجویی پیش‌خرید"
+        },
+        "summary": {
+          "en": "$23 in Sections A and B; Sunday matinees excluded.",
+          "fa": "۲۳ دلار برای بخش‌های A و B؛ اجراهای بعدازظهر یکشنبه مستثنی هستند."
+        },
+        "venue": {
+          "en": "South Coast Repertory, Costa Mesa",
+          "fa": "سالن South Coast Repertory، کوستا مسا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "UCI graduate students enrolled in at least 9 units, with a current UCI student ID.",
+          "fa": "دانشجویان تحصیلات تکمیلی UCI که دست‌کم ۹ واحد دارند و کارت دانشجویی فعلی دانشگاه را ارائه می‌کنند."
+        },
+        "redemption": [
+          {
+            "en": "Choose an eligible production or ask the box office about student availability. Your current UCI student ID is sufficient for verification.",
+            "fa": "اجرای مشمول پیشنهاد را انتخاب کنید یا از گیشه دربارهٔ موجودی بلیت دانشجویی بپرسید. کارت دانشجویی فعلی UCI برای تأیید کافی است."
+          },
+          {
+            "en": "Bring the ID for verification when collecting the ticket. No group booking or SIGS code is needed.",
+            "fa": "هنگام دریافت بلیت، کارت را برای تأیید همراه داشته باشید. رزرو گروهی یا کد SIGS لازم نیست."
+          }
+        ],
+        "terms": [],
+        "address": "655 Town Center Drive, Costa Mesa, CA 92626",
+        "price": {
+          "discounted": 23,
+          "unit": {
+            "en": "per student ticket",
+            "fa": "برای هر بلیت دانشجویی"
+          },
+          "fees": "included"
+        },
+        "bookingUrl": "https://www.scr.org/",
+        "bookingLabel": {
+          "en": "See available SCR performances",
+          "fa": "دیدن اجراهای SCR"
+        },
+        "availability": "ongoing"
+      },
+      {
+        "id": "rush",
+        "title": {
+          "en": "Day-of-show student rush",
+          "fa": "بلیت دانشجویی rush در روز اجرا"
+        },
+        "summary": {
+          "en": "$14 student rush tickets, subject to availability on the day of the show.",
+          "fa": "بلیت دانشجویی rush در روز اجرا، در صورت موجودی، ۱۴ دلار است."
+        },
+        "venue": {
+          "en": "South Coast Repertory, Costa Mesa",
+          "fa": "سالن South Coast Repertory، کوستا مسا"
+        },
+        "city": "orange-county",
+        "audience": {
+          "en": "UCI graduate students enrolled in at least 9 units, with a current UCI student ID.",
+          "fa": "دانشجویان تحصیلات تکمیلی UCI که دست‌کم ۹ واحد دارند و کارت دانشجویی فعلی دانشگاه را ارائه می‌کنند."
+        },
+        "redemption": [
+          {
+            "en": "Choose an eligible production or ask the box office about student availability. Your current UCI student ID is sufficient for verification.",
+            "fa": "اجرای مشمول پیشنهاد را انتخاب کنید یا از گیشه دربارهٔ موجودی بلیت دانشجویی بپرسید. کارت دانشجویی فعلی UCI برای تأیید کافی است."
+          },
+          {
+            "en": "Bring the ID for verification when collecting the ticket. No group booking or SIGS code is needed.",
+            "fa": "هنگام دریافت بلیت، کارت را برای تأیید همراه داشته باشید. رزرو گروهی یا کد SIGS لازم نیست."
+          }
+        ],
+        "terms": [],
+        "address": "655 Town Center Drive, Costa Mesa, CA 92626",
+        "price": {
+          "discounted": 14,
+          "unit": {
+            "en": "per student ticket",
+            "fa": "برای هر بلیت دانشجویی"
+          },
+          "fees": "included"
+        },
+        "bookingUrl": "https://www.scr.org/",
+        "bookingLabel": {
+          "en": "See available SCR performances",
+          "fa": "دیدن اجراهای SCR"
+        },
+        "availability": "ongoing"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "en": "Email the box office",
+          "fa": "ایمیل به گیشه"
+        },
+        "url": "mailto:boxoffice@scr.org"
+      },
+      {
+        "label": {
+          "en": "(714) 708-5555",
+          "fa": "(714) 708-5555"
+        },
+        "url": "tel:+17147085555"
+      }
+    ]
   }
 ]

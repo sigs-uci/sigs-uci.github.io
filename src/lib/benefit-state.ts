@@ -1,8 +1,10 @@
 export type BenefitStatus = 'listed' | 'upcoming' | 'ended' | 'confirm';
 
 export interface BenefitOptionTiming {
-  availability: 'dated' | 'confirm' | 'ended';
+  availability: 'dated' | 'ongoing' | 'confirm' | 'ended';
   eventDate?: string;
+  eventThrough?: string;
+  eventDates?: readonly string[];
   eventEnd?: string;
   validFrom?: string;
   validThrough?: string;
@@ -27,15 +29,40 @@ function validInstant(value: string): boolean {
   return Boolean(match && validDay(match[1]) && Number.isFinite(Date.parse(value)));
 }
 
+function validDateList(values: unknown): string[] | undefined {
+  if (!Array.isArray(values) || values.length < 2
+    || values.some(value => typeof value !== 'string' || !validDay(value))
+    || values.some((value,index) => index > 0 && values[index-1] >= value)) return;
+  return [...values];
+}
+
+export function benefitOptionDate(option: BenefitOptionTiming, now = new Date()): string | undefined {
+  const day = benefitDay(now);
+  if (option.eventDates !== undefined) {
+    const dates = validDateList(option.eventDates);
+    if (!dates || option.eventDate !== undefined || option.eventThrough !== undefined || option.eventEnd !== undefined) return;
+    return dates.find(date => date >= day) ?? dates.at(-1);
+  }
+  if (!option.eventDate || !validDay(option.eventDate)
+    || (option.eventThrough !== undefined && (!validDay(option.eventThrough) || option.eventThrough < option.eventDate))) return;
+  return option.eventDate;
+}
+
 export function optionStatus(option: BenefitOptionTiming, now = new Date()): BenefitStatus {
   const day = benefitDay(now);
   if (option.availability === 'ended') return 'ended';
-  if ([option.eventDate, option.validFrom, option.validThrough].some(value => value !== undefined && !validDay(value))
-    || (option.eventEnd !== undefined && !validInstant(option.eventEnd))) return 'confirm';
+  const dates = option.eventDates !== undefined ? validDateList(option.eventDates) : undefined;
+  if ([option.eventDate, option.eventThrough, option.validFrom, option.validThrough].some(value => value !== undefined && !validDay(value))
+    || (option.eventEnd !== undefined && (!validInstant(option.eventEnd) || !option.eventDate || benefitDay(new Date(option.eventEnd)) < option.eventDate))
+    || (option.eventThrough !== undefined && (!option.eventDate || option.eventThrough < option.eventDate))
+    || (option.validFrom && option.validThrough && option.validFrom > option.validThrough)
+    || (option.eventDates !== undefined && (!dates || option.eventDate !== undefined || option.eventThrough !== undefined || option.eventEnd !== undefined))) return 'confirm';
+  const lastEventDay = dates?.at(-1) ?? option.eventThrough ?? option.eventDate;
   if ((option.validThrough && option.validThrough < day)
-    || (option.eventEnd ? Date.parse(option.eventEnd) <= now.getTime() : option.eventDate && option.eventDate < day)) return 'ended';
+    || (option.eventEnd ? Date.parse(option.eventEnd) <= now.getTime() : lastEventDay && lastEventDay < day)) return 'ended';
+  if (option.availability === 'confirm') return 'confirm';
   if (option.validFrom && option.validFrom > day) return 'upcoming';
-  return option.availability === 'confirm' ? 'confirm' : 'listed';
+  return 'listed';
 }
 
 export function recordStatus(record: { options: readonly BenefitOptionTiming[] }, now = new Date()): BenefitStatus {
@@ -57,17 +84,37 @@ export function benefitOptionsForView<T extends BenefitOptionTiming & { city?: s
   });
 }
 
-export function benefitSortDate(record: { publishedAt: string; options: readonly BenefitOptionTiming[] }, now = new Date()): string {
-  const state = recordStatus(record,now);
-  const options = state === 'ended' ? record.options : record.options.filter(option=>optionStatus(option,now) === state);
-  const dates = options.map(option=>option.eventDate ?? option.validFrom ?? option.validThrough ?? record.publishedAt.slice(0,10)).sort();
-  return (state === 'ended' ? dates.at(-1) : dates[0]) ?? record.publishedAt.slice(0,10);
+interface BenefitSortRecord<T extends BenefitOptionTiming = BenefitOptionTiming> {
+  publishedAt?: string;
+  checkedOn?: string;
+  options: readonly T[];
 }
 
-export function primaryBenefitOption<T extends BenefitOptionTiming>(record: { publishedAt: string; options: readonly T[] }, now = new Date()): T | undefined {
+function recordSortFallback(record: BenefitSortRecord): string {
+  const publishedDay = record.publishedAt?.slice(0,10);
+  return publishedDay && validDay(publishedDay) ? publishedDay : record.checkedOn && validDay(record.checkedOn) ? record.checkedOn : '';
+}
+
+function optionSortDate(option: BenefitOptionTiming, fallback: string, now: Date): string {
+  if (optionStatus(option,now) === 'ended' && option.eventThrough && validDay(option.eventThrough)) return option.eventThrough;
+  return benefitOptionDate(option,now)
+    ?? (option.validFrom && validDay(option.validFrom) ? option.validFrom : undefined)
+    ?? (option.validThrough && validDay(option.validThrough) ? option.validThrough : undefined)
+    ?? fallback;
+}
+
+export function benefitSortDate(record: BenefitSortRecord, now = new Date()): string {
+  const state = recordStatus(record,now);
+  const options = state === 'ended' ? record.options : record.options.filter(option=>optionStatus(option,now) === state);
+  const fallback = recordSortFallback(record);
+  const dates = options.map(option=>optionSortDate(option,fallback,now)).sort();
+  return (state === 'ended' ? dates.at(-1) : dates[0]) ?? fallback;
+}
+
+export function primaryBenefitOption<T extends BenefitOptionTiming>(record: BenefitSortRecord<T>, now = new Date()): T | undefined {
   const state = recordStatus(record,now);
   const date = benefitSortDate(record,now);
-  return record.options.find(option=>optionStatus(option,now)===state && (option.eventDate??option.validFrom??option.validThrough??record.publishedAt.slice(0,10))===date)
+  return record.options.find(option=>optionStatus(option,now)===state && optionSortDate(option,recordSortFallback(record),now)===date)
     ?? record.options.find(option=>optionStatus(option,now)===state) ?? record.options[0];
 }
 

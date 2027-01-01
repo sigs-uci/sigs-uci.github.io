@@ -1,6 +1,6 @@
-import { matchesBenefitSearch, optionStatus, recordStatus, benefitSortDate, primaryBenefitOption, benefitOptionsForView, type BenefitOptionTiming } from '../lib/benefit-state';
+import { matchesBenefitSearch, optionStatus, recordStatus, benefitSortDate, primaryBenefitOption, benefitOptionDate, benefitOptionsForView, type BenefitOptionTiming } from '../lib/benefit-state';
 
-interface DirectoryTiming extends BenefitOptionTiming { id: string; city: string; displayTitle: string; displayDate: string; datePrefix: string }
+interface DirectoryTiming extends BenefitOptionTiming { id: string; city: string; displayTitle: string; dateLabels: Record<string,string>; datePrefix: string }
 
 function timing(element: HTMLElement): BenefitOptionTiming[] {
   try {
@@ -59,14 +59,18 @@ export function setupBenefitDirectory(root: HTMLElement) {
         && matchesBenefitSearch(row.dataset.search ?? '',query.value);
       row.hidden = !matches;
       if (matches) visible++;
-      const primary = primaryBenefitOption({publishedAt:row.dataset.published!,options},now);
+      const primary = primaryBenefitOption({publishedAt:row.dataset.published,checkedOn:row.dataset.checkedOn,options},now);
       const date = row.querySelector<HTMLElement>('[data-benefit-row-date]')!;
-      const dateValue = primary?.eventDate ?? primary?.validThrough;
       date.replaceChildren();
-      if(primary && dateValue){
-        const time = document.createElement('time');time.dateTime=dateValue;time.textContent=primary.displayDate;
+      if(primary){
+        const eventDate = benefitOptionDate(primary,now);
+        const dateValues = primary.eventDates??(eventDate?[eventDate,...(primary.eventThrough?[primary.eventThrough]:[])]:primary.validThrough?[primary.validThrough]:[]);
         if(primary.datePrefix)date.append(document.createTextNode(`${primary.datePrefix} `));
-        date.append(time);
+        dateValues.forEach((value,index)=>{
+          if(index>0)date.append(document.createTextNode(primary.eventThrough?` ${root.dataset.rangeSeparator} `:root.dataset.locale==='fa'?'، ':', '));
+          const time = document.createElement('time');time.dateTime=value;time.textContent=primary.dateLabels[value]??value;
+          date.append(time);
+        });
       }
       const summary = row.querySelector<HTMLElement>('[data-benefit-row-summary]')!;
       const context = row.querySelector<HTMLElement>('[data-benefit-row-context]')!;
@@ -91,7 +95,7 @@ export function setupBenefitDirectory(root: HTMLElement) {
     }
     for (const group of groups) {
       const groupRows = [...group.querySelectorAll<HTMLElement>('[data-benefit-record]')];
-      const sortDate = (row: HTMLElement) => benefitSortDate({publishedAt:row.dataset.published!,options:scopedOptions.get(row)??[]},now);
+      const sortDate = (row: HTMLElement) => benefitSortDate({publishedAt:row.dataset.published,checkedOn:row.dataset.checkedOn,options:scopedOptions.get(row)??[]},now);
       const ordered = groupRows.sort((a,b)=>group.dataset.benefitGroup==='past-offers'?sortDate(b).localeCompare(sortDate(a)):sortDate(a).localeCompare(sortDate(b)));
       const target = group.querySelector('[data-benefit-group-items]')!;
       for (let index=0;index<ordered.length;index++) if(target.children[index]!==ordered[index]) target.insertBefore(ordered[index],target.children[index]??null);

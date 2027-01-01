@@ -8,7 +8,7 @@ import {
   isSafeBenefitUrl, validBenefitDay, validBenefitInstant, benefitMetadata, benefitsDirectoryMetadata,
   type BenefitRecord,
 } from '../src/lib/benefits';
-import { benefitDay, optionStatus, recordStatus, benefitOptionsForView, benefitSortDate, primaryBenefitOption, matchesBenefitSearch, normalizeBenefitSearch } from '../src/lib/benefit-state';
+import { benefitDay, benefitOptionDate, optionStatus, recordStatus, benefitOptionsForView, benefitSortDate, primaryBenefitOption, matchesBenefitSearch, normalizeBenefitSearch, type BenefitOptionTiming } from '../src/lib/benefit-state';
 import { serializeMetadata } from '../src/lib/metadata';
 
 const clock = new Date('2026-12-31T20:00:00Z');
@@ -27,6 +27,14 @@ function fixture(): BenefitRecord {
       price: { regular: 100, discounted: 80, fees: 'extra' }, bookingUrl: 'https://example.com/lessons',
       redemption: [text('Use the published code when booking.', 'هنگام رزرو، کد اعلام‌شده را وارد کنید.')], terms: [], availability: 'dated' }],
   };
+}
+function sigsFixture(): BenefitRecord {
+  const record = fixture();
+  record.sourceKind = 'sigs';
+  delete record.publishedAt;
+  delete record.sourceUrl;
+  delete record.poster;
+  return record;
 }
 const validateFixture = (record: unknown) => validateBenefits([record], { now: clock, checkAssets: false });
 
@@ -113,6 +121,47 @@ test('draft benefits cannot enter routes, filters or metadata', () => {
   assert.throws(() => benefitPath('../private'), RangeError);
 });
 
+test('SIGS-provided text-only benefits need no invented announcement, date or poster', () => {
+  const record = sigsFixture();
+  assert.deepEqual(validateBenefits([record],{now:clock,publicDirectory:join(tmpdir(),'sigs-no-poster-fixture')}),[]);
+  assert.deepEqual(validateBenefits([record,{...record,id:'second-sigs-benefit'}],{now:clock,checkAssets:false}),[]);
+  assert.equal(benefitAtPath(benefitPath(record),[record]),record);
+  for (const locale of ['en','fa'] as const) {
+    const graph = benefitMetadata(record,locale)!['@graph'] as Record<string,unknown>[];
+    assert.equal(graph[0].lastReviewed,'2026-12-30');
+    for (const field of ['datePublished','citation','primaryImageOfPage']) assert.equal(field in graph[0],false);
+    assert.equal(graph[0].description,record.summary[locale]);
+  }
+  record.publishedAt = '2027-01-01T20:00:00Z';
+  assert.ok(validateFixture(record).some(error=>error.includes('future')));
+  delete record.publishedAt;
+  record.checkedOn = '2027-01-01';
+  assert.ok(validateFixture(record).some(error=>error.includes('checked date')));
+});
+
+test('Telegram source requirements remain strict while provider offers may share a public source', () => {
+  for (const sourceKind of [undefined,'telegram'] as const) {
+    const record = fixture();
+    record.sourceKind = sourceKind;
+    delete record.sourceUrl;
+    assert.ok(validateFixture(record).some(error=>error.includes('post URL')));
+    record.sourceUrl = fixture().sourceUrl;
+    delete record.publishedAt;
+    assert.ok(validateFixture(record).some(error=>error.includes('publication time')));
+  }
+  const first = {...sigsFixture(),sourceKind:'provider' as const,sourceUrl:'https://example.com/student-offers'};
+  assert.deepEqual(validateFixture(first),[]);
+  const second = {...first,id:'second-provider-offer'};
+  assert.deepEqual(validateBenefits([first,second],{now:clock,checkAssets:false}),[]);
+  const missing: BenefitRecord = {...first};
+  delete missing.sourceUrl;
+  assert.ok(validateFixture(missing).some(error=>error.includes('provider URL')));
+  assert.ok(validateFixture({...first,sourceUrl:'https://t.me/c/123/45'}).length>0);
+  const telegram = {...fixture()};
+  delete telegram.poster;
+  assert.ok(validateBenefits([telegram,{...telegram,id:'duplicate-announcement'}],{now:clock,checkAssets:false}).some(error=>error.includes('Each announcement')));
+});
+
 test('validation rejects private fields at every nested publication boundary without printing values', () => {
   const cases = [
     { ...fixture(), reviewNotes: 'PRIVATE_FIXTURE' },
@@ -154,15 +203,40 @@ test('dates preserve real calendar days and time zones without rolling invalid v
   assert.ok(validateFixture(record).some(error => error.includes('checked date')));
 });
 
+test('performance ranges, discrete dates and ongoing offers have distinct validated timing models', () => {
+  const range = sigsFixture();
+  range.options[0] = {...range.options[0],eventDate:'2027-03-30',eventThrough:'2027-04-18'};
+  assert.deepEqual(validateFixture(range),[]);
+  for (const change of [{eventDate:undefined},{eventThrough:'2027-03-29'},{eventThrough:'2027-04-31'}]) {
+    assert.ok(validateFixture({...range,options:[{...range.options[0],...change}]}).length>0);
+  }
+  const list = sigsFixture();
+  list.options[0] = {...list.options[0],eventDates:['2027-01-10','2027-02-10','2027-03-10','2027-04-10'],city:'san-diego'};
+  assert.deepEqual(validateFixture(list),[]);
+  for (const eventDates of [[],['2027-01-10'],['2027-01-10','2027-01-10'],['2027-02-10','2027-01-10'],['2027-01-10','2027-02-29']]) {
+    assert.ok(validateFixture({...list,options:[{...list.options[0],eventDates}]}).length>0);
+  }
+  for (const change of [{eventDate:'2027-01-10'},{eventThrough:'2027-04-10'},{eventEnd:'2027-04-11T07:00:00Z'}]) {
+    assert.ok(validateFixture({...list,options:[{...list.options[0],...change}]}).length>0);
+  }
+  const ongoing = sigsFixture();
+  delete ongoing.options[0].validFrom;
+  delete ongoing.options[0].validThrough;
+  ongoing.options[0].availability = 'ongoing';
+  assert.deepEqual(validateFixture(ongoing),[]);
+  ongoing.options[0].availability = 'dated';
+  assert.ok(validateFixture(ongoing).some(error=>error.includes('needs a published date')));
+});
+
 test('IDs, public announcement links, poster paths and discount terms remain distinct and valid', () => {
   const record = fixture();
   assert.ok(validateBenefits([record, record], { now: clock, checkAssets: false }).some(error => error.includes('unique')));
   record.options.push(structuredClone(record.options[0]));
   assert.ok(validateFixture(record).some(error => error.includes('Option IDs')));
   record.options.pop();
-  record.poster.src = '/media/benefits/../example-poster.jpg';
+  record.poster!.src = '/media/benefits/../example-poster.jpg';
   assert.ok(validateFixture(record).length > 0);
-  record.poster.src = fixture().poster.src;
+  record.poster!.src = fixture().poster!.src;
   record.sourceUrl = 'https://t.me/c/123/45';
   assert.ok(validateFixture(record).length > 0);
   record.sourceUrl = fixture().sourceUrl;
@@ -186,6 +260,20 @@ test('IDs, public announcement links, poster paths and discount terms remain dis
   }
 });
 
+test('price ranges preserve their units and minimum totals while rejecting invalid amounts', () => {
+  const record = sigsFixture();
+  record.options[0].price = {discounted:80,maximum:90,minimumTotal:160,unit:text('per lane per hour','برای هر مسیر در هر ساعت'),fees:'not-specified'};
+  assert.deepEqual(validateFixture(record),[]);
+  assert.deepEqual(filterBenefits([record],{query:'90 lane'},clock),[record]);
+  for (const maximum of [79,-1,Infinity,-Infinity,NaN]) {
+    assert.ok(validateFixture({...record,options:[{...record.options[0],price:{...record.options[0].price,maximum}}]}).length>0);
+  }
+  for (const minimumTotal of [-1,Infinity,-Infinity,NaN]) {
+    assert.ok(validateFixture({...record,options:[{...record.options[0],price:{...record.options[0].price,minimumTotal}}]}).length>0);
+  }
+  assert.ok(validateFixture({...record,options:[{...record.options[0],price:{...record.options[0].price,unit:text('per lane','English only')}}]}).length>0);
+});
+
 test('public actions reject credentials, private invites, local hosts and unsafe schemes', () => {
   for (const value of ['javascript:alert(1)', 'http://example.com/', 'https://example:example@example.com/', 'https://localhost/',
     'https://127.0.0.1/', 'https://example.local/', 'https://t.me/+PRIVATE_FIXTURE', 'https://t.me/joinchat/PRIVATE_FIXTURE',
@@ -198,21 +286,37 @@ test('public actions reject credentials, private invites, local hosts and unsafe
   assert.equal(isSafeBenefitUrl('mailto:example@example.com%0a', true), false);
 });
 
+test('approved public phone links work only as contact actions and reject appended instructions', () => {
+  const telephone = publicBenefits.flatMap(record=>record.links??[]).find(link=>link.url.startsWith('tel:'))?.url;
+  assert.ok(telephone,'The approved benefit contact should have a public phone link');
+  assert.equal(isSafeBenefitUrl(telephone),false);
+  assert.equal(isSafeBenefitUrl(telephone,true),true);
+  for (const value of [`${telephone}?ext=1`,`${telephone}#extension`,`${telephone};ext=1`,`${telephone}%0a`,` ${telephone}`]) {
+    assert.equal(isSafeBenefitUrl(value,true),false);
+  }
+  assert.equal(isSafeBenefitUrl(telephone.replace('tel:+','tel:'),true),false);
+  const record = sigsFixture();
+  record.links = [{label:text('Provider phone','تلفن برگزارکننده'),url:telephone}];
+  assert.deepEqual(validateFixture(record),[]);
+  record.options[0].bookingUrl = telephone;
+  assert.ok(validateFixture(record).length>0);
+});
+
 test('poster validation checks actual file signatures and dimensions within the public directory', () => {
   const record = structuredClone(publicBenefits[0]);
   const directory = mkdtempSync(join(tmpdir(), 'sigs-benefits-'));
   try {
-    for (const src of [record.poster.src, record.poster.thumbnail]) {
+    for (const src of [record.poster!.src, record.poster!.thumbnail]) {
       const destination = join(directory, src.slice(1));
       mkdirSync(dirname(destination), { recursive: true });
       writeFileSync(destination, readFileSync(join('public', src.slice(1))));
     }
     const options = { publicDirectory: directory };
     assert.deepEqual(validateBenefits([record], options), []);
-    record.poster.width++;
+    record.poster!.width++;
     assert.ok(validateBenefits([record], options).some(error => error.includes('recorded dimensions')));
-    record.poster.width--;
-    writeFileSync(join(directory, record.poster.thumbnail.slice(1)), Buffer.from('invalid image'));
+    record.poster!.width--;
+    writeFileSync(join(directory, record.poster!.thumbnail.slice(1)), Buffer.from('invalid image'));
     assert.ok(validateBenefits([record], options).some(error => error.includes('thumbnail')));
   } finally {
     const target = resolve(directory);
@@ -239,6 +343,96 @@ test('an exact cross-midnight end takes precedence over the event date', () => {
   const dated = { availability: 'dated' as const, eventDate: '2026-12-31' };
   assert.equal(optionStatus(dated, new Date('2027-01-01T07:59:59Z')), 'listed');
   assert.equal(optionStatus(dated, new Date('2027-01-01T08:00:00Z')), 'ended');
+});
+
+test('a performance range stays current through its last full Pacific day', () => {
+  const option = { id: 'theatre-run', availability: 'dated' as const, eventDate: '2027-03-30', eventThrough: '2027-04-18' };
+  const during = new Date('2027-04-01T19:00:00Z');
+  assert.equal(optionStatus(option,during),'listed');
+  assert.equal(benefitOptionDate(option,during),'2027-03-30');
+  assert.equal(optionStatus(option,new Date('2027-04-19T06:59:59Z')),'listed');
+  assert.equal(optionStatus(option,new Date('2027-04-19T07:00:00Z')),'ended');
+  const record = { checkedOn: '2026-12-30', options: [option] };
+  assert.equal(benefitSortDate(record,during),'2027-03-30');
+  assert.equal(benefitSortDate(record,new Date('2027-04-19T07:00:00Z')),'2027-04-18');
+  assert.equal(primaryBenefitOption(record,during),option);
+  assert.equal(optionStatus({...option,validThrough:'2027-04-10'},new Date('2027-04-11T19:00:00Z')),'ended');
+});
+
+test('discrete performance dates advance to the next date without ending after the first show', () => {
+  const option = { availability: 'dated' as const, eventDates: ['2027-01-10','2027-02-10','2027-03-10','2027-04-10'] };
+  const original = structuredClone(option);
+  assert.equal(benefitOptionDate(option,new Date('2027-01-11T07:59:59Z')),'2027-01-10');
+  assert.equal(benefitOptionDate(option,new Date('2027-01-11T08:00:00Z')),'2027-02-10');
+  assert.equal(optionStatus(option,new Date('2027-01-11T08:00:00Z')),'listed');
+  assert.equal(benefitSortDate({checkedOn:'2026-12-30',options:[option]},new Date('2027-01-11T08:00:00Z')),'2027-02-10');
+  assert.equal(optionStatus(option,new Date('2027-04-11T06:59:59Z')),'listed');
+  assert.equal(optionStatus(option,new Date('2027-04-11T07:00:00Z')),'ended');
+  assert.equal(benefitOptionDate(option,new Date('2027-04-11T07:00:00Z')),'2027-04-10');
+  assert.deepEqual(option,original);
+});
+
+test('malformed ranges and date lists require confirmation instead of implying availability', () => {
+  const cases: BenefitOptionTiming[] = [
+    {availability:'dated',eventThrough:'2027-04-18'},
+    {availability:'dated',eventDate:'2027-04-18',eventThrough:'2027-03-30'},
+    {availability:'dated',eventDate:'2027-03-30',eventThrough:'2027-04-31'},
+    {availability:'dated',eventDates:[]},
+    {availability:'dated',eventDates:['2027-01-10']},
+    {availability:'dated',eventDates:['2027-02-10','2027-01-10']},
+    {availability:'dated',eventDates:['2027-01-10','2027-02-29']},
+    {availability:'dated',eventDates:['2027-01-10','2027-01-10']},
+    {availability:'dated',eventDates:['2027-01-10'],eventDate:'2027-01-10'},
+    {availability:'dated',eventDates:['2027-01-10'],eventThrough:'2027-01-10'},
+    {availability:'dated',eventDates:['2027-01-10'],eventEnd:'2027-01-11T08:00:00Z'},
+  ];
+  for (const option of cases) {
+    assert.equal(optionStatus(option,clock),'confirm');
+    assert.equal(benefitOptionDate(option,clock),undefined);
+  }
+  assert.equal(optionStatus({availability:'ongoing',validFrom:'2027-02-01',validThrough:'2027-01-01'},clock),'confirm');
+});
+
+test('confirmed ongoing benefits need no invented date or weekday and honor real limits', () => {
+  const option = {availability:'ongoing' as const};
+  assert.equal(optionStatus(option,clock),'listed');
+  assert.equal(optionStatus(option,new Date('2030-06-15T19:00:00Z')),'listed');
+  assert.equal(benefitOptionDate(option,clock),undefined);
+  assert.equal(optionStatus({...option,validFrom:'2027-02-01'},clock),'upcoming');
+  assert.equal(optionStatus({...option,validThrough:'2026-12-30'},clock),'ended');
+  assert.equal(recordStatus({options:[{availability:'confirm'},option]},clock),'listed');
+});
+
+test('pending reservations stay uncertain even when their valid-from date is in the future', () => {
+  const pending = {availability:'confirm' as const,validFrom:'2027-06-01',eventDate:'2027-06-26'};
+  assert.equal(optionStatus(pending,clock),'confirm');
+  assert.equal(optionStatus(pending,new Date('2027-06-27T06:59:59Z')),'confirm');
+  assert.equal(optionStatus(pending,new Date('2027-06-27T07:00:00Z')),'ended');
+  assert.equal(optionStatus({...pending,validFrom:'2026-12-01',validThrough:'2026-12-30'},clock),'ended');
+  assert.equal(optionStatus({...pending,availability:'dated'},clock),'upcoming');
+});
+
+test('review dates are sort fallbacks and never become dates of an undated event', () => {
+  const option = {id:'undated',availability:'ongoing' as const};
+  const record = {checkedOn:'2026-12-30',options:[option]};
+  assert.equal(benefitSortDate(record,clock),'2026-12-30');
+  assert.equal(primaryBenefitOption(record,clock),option);
+  assert.equal(benefitOptionDate(option,clock),undefined);
+  assert.equal(optionStatus(option,clock),'listed');
+  assert.equal(benefitSortDate({...record,publishedAt:'2026-12-01T20:00:00Z'},clock),'2026-12-01');
+  assert.equal(benefitSortDate({...record,publishedAt:'not-a-date'},clock),'2026-12-30');
+  assert.equal(benefitSortDate({options:[option]},clock),'');
+});
+
+test('San Diego filtering keeps an active date list separate from another area’s expired option', () => {
+  const options = [
+    {id:'san-diego',city:'san-diego',availability:'dated' as const,eventDates:['2027-01-10','2027-04-10']},
+    {id:'orange-county',city:'orange-county',availability:'dated' as const,eventDate:'2026-12-01'},
+  ];
+  assert.deepEqual(benefitOptionsForView(options,{area:'san-diego',period:'current'},clock).map(option=>option.id),['san-diego']);
+  assert.deepEqual(benefitOptionsForView(options,{area:'san-diego',period:'past'},clock),[]);
+  assert.deepEqual(benefitOptionsForView(options,{area:'orange-county',period:'current'},clock),[]);
+  assert.deepEqual(benefitOptionsForView(options,{area:'san-diego',period:'past'},new Date('2027-04-11T19:00:00Z')).map(option=>option.id),['san-diego']);
 });
 
 test('withdrawn and uncertain options retain their meaning and aggregate without reviving past offers', () => {

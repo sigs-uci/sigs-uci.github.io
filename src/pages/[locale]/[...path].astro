@@ -41,7 +41,7 @@ const benefit=benefitAtPath(path);
 const title=collection?`${collection.title[locale]}${album&&album.page>1?`${locale==='fa'?'، ':', '}${t('Page')} ${formatNumber(locale,album.page)}`:''}`:page.localized?.[locale]?.title??page.title;
 const description=page.localized?.[locale]?.description??page.description;
 const supportPhoto=path==='support'?publicMedia.find(item=>item.id===supportContent.media.heroId):undefined;
-const shareImage=benefit?{src:benefit.poster.src,alt:benefit.poster.alt[locale],width:benefit.poster.width,height:benefit.poster.height}:supportPhoto?{src:supportPhoto.src,alt:supportPhoto.alt[locale]??supportPhoto.alt.en??supportContent.title,width:supportPhoto.width,height:supportPhoto.height}:eventShareImage(event,locale,media);
+const shareImage=benefit?.poster?{src:benefit.poster.src,alt:benefit.poster.alt[locale],width:benefit.poster.width,height:benefit.poster.height}:supportPhoto?{src:supportPhoto.src,alt:supportPhoto.alt[locale]??supportPhoto.alt.en??supportContent.title,width:supportPhoto.width,height:supportPhoto.height}:eventShareImage(event,locale,media);
 ---
 <Base title={title} description={description} locale={locale} path={path} redirectTo={page.redirectTo} noindex={noindex} search={!noindex&&(!album||album.page===1)} shareImage={shareImage}>
 {page.redirectTo?<section class="wrap page-body"><h1>{t('About SIGS')}</h1><p><a href={href(locale,page.redirectTo)}>{t('Continue to About SIGS')}</a></p></section>:path===''?<Home locale={locale}/>:path==='support'?<Support locale={locale}/>:path==='community/benefits'?<Benefits locale={locale}/>:benefit?<BenefitDetail locale={locale} benefit={benefit}/>:event?<EventDetail event={event} translation={translation} locale={locale}/>:story?<Story story={story} locale={locale}/>:<>
