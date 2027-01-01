@@ -1267,7 +1267,9 @@
     "gallery": [
       "iftar-2018-poster",
       "iftar-2018-archive-clip-01",
-      "iftar-2018-archive-photo-01"
+      "iftar-2018-archive-photo-01",
+      "community-sigs-dessert-video",
+      "community-soup-preparation-video"
     ],
     "heroImage": "iftar-2018-poster",
     "editorial": {
@@ -1800,7 +1802,8 @@
       "iftar-2019-archive-photo-08",
       "iftar-2019-archive-photo-09",
       "iftar-2019-archive-photo-10",
-      "iftar-2019-archive-clip-02"
+      "iftar-2019-archive-clip-02",
+      "community-ash-serving-video"
     ],
     "heroImage": "iftar-2019-archive-photo-01",
     "editorial": {
@@ -3098,15 +3101,17 @@
     "venue": "Verano Community Center, UC Irvine",
     "category": "professional",
     "sigsRole": "partner",
-    "summary": "IAW Foundation’s Orange County Rising Leaders announced a partnership with SIGS for professional discussion circles and networking activities.",
-    "occurrenceEvidence": "announced",
-    "archiveLabel": "Archived announcement",
+    "summary": "SIGS joined IAW Foundation’s Orange County Rising Leaders for a networking event at Verano Community Center.",
+    "occurrenceEvidence": "occurrence_corroborated",
+    "archiveLabel": "Documented gathering",
     "publication": "published",
-    "eventState": "scheduled",
+    "eventState": "completed",
     "registration": "closed",
     "registrationUrl": null,
     "gallery": [
-      "networking-2025-program-poster"
+      "networking-2025-program-poster",
+      "professional-community-networking-video",
+      "professional-community-networking-photo"
     ],
     "heroImage": "networking-2025-program-poster",
     "editorial": {
@@ -3405,7 +3410,9 @@
     "registrationUrl": null,
     "gallery": [
       "potluck-2019-invitation",
-      "potluck-2019-archive-clip-01"
+      "potluck-2019-archive-clip-01",
+      "community-watermelon-photo",
+      "community-picnic-food-photo"
     ],
     "heroImage": "potluck-2019-invitation",
     "editorial": {

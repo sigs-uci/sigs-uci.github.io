@@ -2671,10 +2671,14 @@
       "fa": "دور یک سفره"
     },
     "description": {
-      "en": "Picnic lunches, food preparation and desserts from the SIGS community.",
-      "fa": "ناهارهای پیک‌نیکی، آماده‌کردن غذا و دسر در جمع SIGS."
+      "en": "Iftar preparations in 2018 and 2019, the 2019 end-of-year barbecue at Verano Place, and meals with friends.",
+      "fa": "آماده‌کردن غذا برای افطاری‌های ۲۰۱۸ و ۲۰۱۹، باربیکیوی پایان سال تحصیلی ۲۰۱۹ در ورانو پلیس و غذا خوردن در جمع دوستان."
     },
-    "eventIds": [],
+    "eventIds": [
+      "potluck-2019",
+      "iftar-2019",
+      "iftar-2018"
+    ],
     "coverId": "community-picnic-food-photo",
     "mediaIds": [
       "community-watermelon-photo",
@@ -2709,8 +2713,8 @@
       "fa": "نوروز در کنار دانشجوهای دیگر"
     },
     "description": {
-      "en": "Music and dancing in Nowruz clips shared by SIGS.",
-      "fa": "موسیقی و رقص در کلیپ‌های نوروزی که SIGS به اشتراک گذاشته است."
+      "en": "A joint Nowruz celebration with SIGS and Iranian student groups from USC and UCLA.",
+      "fa": "جشن مشترک نوروز با SIGS و انجمن‌های دانشجویی ایرانی USC و UCLA."
     },
     "eventIds": [],
     "coverId": "joint-nowruz-dance-floor-clip-01",
@@ -2780,12 +2784,12 @@
   {
     "id": "watching-iran-japan",
     "title": {
-      "en": "Watching Iran and Japan",
-      "fa": "تماشای ایران و ژاپن"
+      "en": "Iran and Japan: Asian Cup 2019",
+      "fa": "ایران و ژاپن در جام ملت‌های آسیا ۲۰۱۹"
     },
     "description": {
-      "en": "Watching the Iran and Japan football match together.",
-      "fa": "تماشای بازی فوتبال ایران و ژاپن در جمع دوستان."
+      "en": "Watching the Iran and Japan Asian Cup semifinal together on January 28, 2019.",
+      "fa": "تماشای نیمه‌نهایی جام ملت‌های آسیا بین ایران و ژاپن در جمع دوستان، ۲۸ ژانویهٔ ۲۰۱۹."
     },
     "eventIds": [],
     "coverId": "iran-japan-watch-party-clip-01",
@@ -2815,14 +2819,16 @@
   {
     "id": "professional-community",
     "title": {
-      "en": "IAW Foundation gatherings",
-      "fa": "دیدارهای بنیاد IAW"
+      "en": "OC Rising Leaders and SIGS",
+      "fa": "دیدار OC Rising Leaders و SIGS"
     },
     "description": {
-      "en": "IAW Foundation events shared by SIGS.",
-      "fa": "برنامه‌های بنیاد IAW که SIGS به اشتراک گذاشته است."
+      "en": "The February 8, 2025 networking event with IAW Foundation’s Orange County Rising Leaders at Verano Community Center.",
+      "fa": "گردهمایی آشنایی و گفت‌وگوی حرفه‌ای با گروه OC Rising Leaders بنیاد IAW در مرکز اجتماعی ورانو، ۸ فوریهٔ ۲۰۲۵."
     },
-    "eventIds": [],
+    "eventIds": [
+      "networking-2025"
+    ],
     "coverId": "professional-community-networking-photo",
     "mediaIds": [
       "professional-community-networking-video",
