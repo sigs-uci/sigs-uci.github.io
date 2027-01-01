@@ -1,12 +1,27 @@
 import { matchesBenefitSearch, optionStatus, recordStatus, benefitSortDate, primaryBenefitOption, benefitOptionsForView, type BenefitOptionTiming } from '../lib/benefit-state';
 
-interface DirectoryTiming extends BenefitOptionTiming { city: string; displayTitle: string; displayDate: string; datePrefix: string }
+interface DirectoryTiming extends BenefitOptionTiming { id: string; city: string; displayTitle: string; displayDate: string; datePrefix: string }
 
 function timing(element: HTMLElement): BenefitOptionTiming[] {
   try {
     const value = JSON.parse(element.dataset.timing ?? '[]');
     return Array.isArray(value) ? value : [value];
   } catch { return [{ availability: 'confirm' }]; }
+}
+
+function setupBenefitCodeCopy(root: HTMLElement) {
+  const message = root.querySelector<HTMLElement>('[data-benefit-copy-status]')!;
+  for (const button of root.querySelectorAll<HTMLButtonElement>('[data-copy-code]')) button.addEventListener('click',async()=>{
+    const feedback = button.parentElement?.querySelector<HTMLElement>('[data-copy-feedback]');
+    try {
+      await navigator.clipboard.writeText(button.dataset.copyCode!);
+      message.textContent = `${root.dataset.copySuccess}: ${button.dataset.copyCode}`;
+      if(feedback){feedback.textContent=root.dataset.copySuccess!;feedback.hidden=false;}
+    } catch {
+      message.textContent = root.dataset.copyFallback!;
+      if(feedback){feedback.textContent=root.dataset.copyFallback!;feedback.hidden=false;}
+    }
+  });
 }
 
 export function setupBenefitDirectory(root: HTMLElement) {
@@ -31,7 +46,8 @@ export function setupBenefitDirectory(root: HTMLElement) {
     const scopedOptions = new Map<HTMLElement,DirectoryTiming[]>();
     let visible = 0;
     for (const row of rows) {
-      const options = benefitOptionsForView(timing(row) as DirectoryTiming[], {area:area.value,period:period.value as 'all'|'current'|'past'},now);
+      const allOptions = timing(row) as DirectoryTiming[];
+      const options = benefitOptionsForView(allOptions, {area:area.value,period:period.value as 'all'|'current'|'past'},now);
       scopedOptions.set(row,options);
       const state = recordStatus({ options }, now);
       row.dataset.state = state;
@@ -58,6 +74,20 @@ export function setupBenefitDirectory(root: HTMLElement) {
       summary.hidden = filtered;
       context.hidden = !filtered;
       context.textContent = primary?.displayTitle ?? '';
+      const codeRows = [...row.querySelectorAll<HTMLElement>('[data-benefit-code-option]')];
+      for (const codeRow of codeRows) {
+        const option = allOptions.find(option=>option.id===codeRow.dataset.benefitCodeOption);
+        codeRow.hidden = !options.some(item=>item.id===codeRow.dataset.benefitCodeOption);
+        const state = option ? optionStatus(option,now) : 'confirm';
+        codeRow.dataset.state = state;
+        const status = codeRow.querySelector<HTMLElement>('[data-benefit-code-state]')!;
+        status.hidden = state==='listed';
+        status.textContent = state==='ended'?root.dataset.endedLabel!:state==='upcoming'?root.dataset.upcomingLabel!:state==='confirm'?root.dataset.confirmLabel!:'';
+        const copy = codeRow.querySelector<HTMLButtonElement>('[data-copy-code]')!;
+        copy.hidden = state==='ended'||state==='confirm';
+      }
+      const codeList = row.querySelector<HTMLElement>('[data-benefit-code-list]');
+      if(codeList){codeList.hidden = codeRows.every(item=>item.hidden);date.hidden = !codeList.hidden;}
     }
     for (const group of groups) {
       const groupRows = [...group.querySelectorAll<HTMLElement>('[data-benefit-record]')];
@@ -102,13 +132,13 @@ export function setupBenefitDirectory(root: HTMLElement) {
   let refresh = setInterval(update,60_000);
   window.addEventListener('pagehide',()=>{clearTimeout(debounce);clearInterval(refresh);});
   window.addEventListener('pageshow',()=>{read();clearInterval(refresh);refresh=setInterval(update,60_000);});
+  setupBenefitCodeCopy(root);
   read();
   form.hidden = false;
 }
 
 export function setupBenefitDetail(root: HTMLElement) {
   const options = [...root.querySelectorAll<HTMLElement>('[data-benefit-option]')];
-  const message = root.querySelector<HTMLElement>('[data-benefit-copy-status]')!;
   const update = () => {
     const now = new Date();
     for (const option of options) {
@@ -136,17 +166,7 @@ export function setupBenefitDetail(root: HTMLElement) {
     note.querySelector<HTMLElement>('[data-record-ended]')!.hidden = state !== 'ended';
     note.querySelector<HTMLElement>('[data-record-current]')!.hidden = state === 'ended';
   };
-  for (const button of root.querySelectorAll<HTMLButtonElement>('[data-copy-code]')) button.addEventListener('click',async()=>{
-    const feedback = button.parentElement?.querySelector<HTMLElement>('[data-copy-feedback]');
-    try {
-      await navigator.clipboard.writeText(button.dataset.copyCode!);
-      message.textContent = `${root.dataset.copySuccess}: ${button.dataset.copyCode}`;
-      if(feedback){feedback.textContent=root.dataset.copySuccess!;feedback.hidden=false;}
-    } catch {
-      message.textContent = root.dataset.copyFallback!;
-      if(feedback){feedback.textContent=root.dataset.copyFallback!;feedback.hidden=false;}
-    }
-  });
+  setupBenefitCodeCopy(root);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)update();});
   let refresh = setInterval(update,60_000);
   window.addEventListener('pagehide',()=>clearInterval(refresh));

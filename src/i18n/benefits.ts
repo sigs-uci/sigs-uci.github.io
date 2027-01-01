@@ -61,6 +61,7 @@ const benefitsFa: Record<string, string> = {
   'Fees included.': 'کارمزد در قیمت گنجانده شده است.',
   'The announcement did not specify fees.': 'کارمزد در اطلاعیه مشخص نشده بود.',
   'Discount code': 'کد تخفیف',
+  'Discount codes': 'کدهای تخفیف',
   'Copy code': 'کپی کد',
   'Code copied': 'کد کپی شد',
   'Select and copy the code above.': 'کد بالا را انتخاب و کپی کنید.',

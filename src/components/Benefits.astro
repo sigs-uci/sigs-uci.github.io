@@ -1,7 +1,7 @@
 ---
 import { href, emailLink, type Locale } from '../config/site';
 import { tr, formatDay, formatNumber } from '../i18n/ui';
-import { publicBenefits, benefitPath, benefitSearchText, benefitsDirectoryMetadata, recordStatus } from '../lib/benefits';
+import { publicBenefits, benefitPath, benefitSearchText, benefitsDirectoryMetadata, recordStatus, optionStatus } from '../lib/benefits';
 import {benefitSortDate,primaryBenefitOption} from '../lib/benefit-state';
 import { benefitCategoryLabels, benefitCityLabels } from '../lib/benefit-display';
 import { serializeMetadata } from '../lib/metadata';
@@ -17,12 +17,12 @@ const groups = [
   { id: 'past-offers', title: 'Past offers', states: ['ended'] },
 ];
 const countGroup = (states: string[]) => records.filter(record => states.includes(recordStatus(record, now))).length;
-const timing = (record: typeof records[number]) => record.options.map(({availability,eventDate,eventEnd,validFrom,validThrough,city,title}) => ({availability,eventDate,eventEnd,validFrom,validThrough,city,displayTitle:title[locale],displayDate:eventDate||validThrough?formatDay(locale,eventDate??validThrough!):'',datePrefix:!eventDate&&validThrough?t('Code valid through'):''}));
+const timing = (record: typeof records[number]) => record.options.map(({id,availability,eventDate,eventEnd,validFrom,validThrough,city,title}) => ({id,availability,eventDate,eventEnd,validFrom,validThrough,city,displayTitle:title[locale],displayDate:eventDate||validThrough?formatDay(locale,eventDate??validThrough!):'',datePrefix:!eventDate&&validThrough?t('Code valid through'):''}));
 const groupRecords = (group: typeof groups[number]) => records.filter(record => group.states.includes(recordStatus(record,now))).sort((a,b)=>group.id==='past-offers'?benefitSortDate(b,now).localeCompare(benefitSortDate(a,now)):benefitSortDate(a,now).localeCompare(benefitSortDate(b,now)));
 const orderedRecords = groups.flatMap(groupRecords);
 const posterLabels: Record<string,string> = {'the-escape-game-irvine':'Original booking screenshot','hamid-saeidi-koocheh-melli-2027':'Orange County concert poster','eastalgia-new-year-and-orange-county-2027':'New Year’s Eve poster'};
 ---
-<div class="benefits-page" data-benefits-directory data-locale={locale} data-single={t('benefit found')} data-plural={t('benefits found')}>
+<div class="benefits-page" data-benefits-directory data-locale={locale} data-single={t('benefit found')} data-plural={t('benefits found')} data-ended-label={t('Offer ended')} data-upcoming-label={t('Not started yet')} data-confirm-label={t('Check availability')} data-copy-success={t('Code copied')} data-copy-fallback={t('Select and copy the code above.')}>
   <section class="benefits-opening wrap" aria-labelledby="benefits-title">
     <div><p class="eyebrow">{t('For the SIGS community')}</p><h1 id="benefits-title" data-pagefind-meta="title"><LocalizedText locale={locale} text={t('Community benefits')} /></h1><p class="benefits-intro"><LocalizedText locale={locale} text={t('Find the ticket discounts and activities we’ve shared on Telegram, with the codes and booking details in one place.')} /></p></div>
     <details class="benefits-before" open data-benefits-before><summary>{t('Before you book')}</summary><div><p>{t('Bookings go through the provider. Check eligibility, availability and the final price before paying.')}</p><a href="https://t.me/sigs_ucirvine">{t('Follow benefits on Telegram')} <span aria-hidden="true">↗</span></a></div></details>
@@ -49,13 +49,26 @@ const posterLabels: Record<string,string> = {'the-escape-game-irvine':'Original 
         const primary = primaryBenefitOption(record,now)!;
         return <article class="benefit-row" data-benefit-record={record.id} data-category={record.category} data-published={record.publishedAt} data-areas={[...new Set(record.options.map(option=>option.city))].join(' ')} data-search={benefitSearchText(record)} data-timing={JSON.stringify(timing(record))} data-state={recordStatus(record,now)}>
           <div class="benefit-row-image"><a class="benefit-row-poster" href={href(locale,benefitPath(record))} tabindex="-1" aria-hidden="true"><img src={record.poster.thumbnail} width={record.poster.width} height={record.poster.height} alt="" loading="lazy" decoding="async" /></a>{posterLabels[record.id] && <p>{t(posterLabels[record.id])}</p>}</div>
-          <div class="benefit-row-content"><p class="benefit-kind">{t(benefitCategoryLabels[record.category])}<span aria-hidden="true"> / </span>{[...new Set(record.options.map(option=>t(benefitCityLabels[option.city])))].join(locale === 'fa' ? '، ' : ', ')}</p><h3><a href={href(locale,benefitPath(record))}><LocalizedText locale={locale} text={record.title[locale]} /></a></h3><p data-benefit-row-summary><LocalizedText locale={locale} text={record.summary[locale]} /></p><p data-benefit-row-context hidden dir="auto"></p><div class="benefit-row-meta"><span data-benefit-row-date>{primary.eventDate && <time datetime={primary.eventDate}>{formatDay(locale,primary.eventDate)}</time>}{!primary.eventDate && primary.validThrough && <>{t('Code valid through')} <time datetime={primary.validThrough}>{formatDay(locale,primary.validThrough)}</time></>}</span><a class="text-link" href={href(locale,benefitPath(record))}>{t('Offer details')} <span aria-hidden="true">↗</span></a></div></div>
+          <div class="benefit-row-content"><p class="benefit-kind">{t(benefitCategoryLabels[record.category])}<span aria-hidden="true"> / </span>{[...new Set(record.options.map(option=>t(benefitCityLabels[option.city])))].join(locale === 'fa' ? '، ' : ', ')}</p><h3><a href={href(locale,benefitPath(record))}><LocalizedText locale={locale} text={record.title[locale]} /></a></h3><p data-benefit-row-summary><LocalizedText locale={locale} text={record.summary[locale]} /></p><p data-benefit-row-context hidden dir="auto"></p>
+            {record.options.some(option=>option.code) && <ul class="benefit-directory-codes" data-benefit-code-list aria-label={t('Discount codes')}>{record.options.filter(option=>option.code).map(option=>{
+              const status = optionStatus(option,now);
+              return <li data-benefit-code-option={option.id} data-state={status}>
+                <div class="benefit-directory-code-terms"><a href={`${href(locale,benefitPath(record))}#${option.id}`}><LocalizedText locale={locale} text={option.title[locale]} /></a><p><LocalizedText locale={locale} text={option.summary[locale]} /></p><p class="benefit-code-audience"><LocalizedText locale={locale} text={option.audience[locale]} /></p>
+                  {option.eventDate && <p class="benefit-code-dates"><span>{t('Date of the event')}: <time datetime={option.eventDate}>{formatDay(locale,option.eventDate)}</time></span></p>}
+                  {(option.validFrom||option.validThrough) && <p class="benefit-code-dates">{option.validFrom && <span>{t('Code valid from')}: <time datetime={option.validFrom}>{formatDay(locale,option.validFrom)}</time></span>}{option.validThrough && <span>{t('Code valid through')}: <time datetime={option.validThrough}>{formatDay(locale,option.validThrough)}</time></span>}</p>}
+                  <p class="benefit-directory-code-state" data-benefit-code-state data-pagefind-ignore hidden={status==='listed'}>{t(status==='ended'?'Offer ended':status==='confirm'?'Check availability':'Not started yet')}</p>
+                </div>
+                <div class="benefit-directory-code-action"><code dir="ltr">{option.code}</code><button type="button" data-pagefind-ignore data-copy-code={option.code} aria-label={`${t('Copy code')}: ${option.code}, ${option.title[locale]}`} hidden>{t('Copy code')}</button><p data-copy-feedback data-pagefind-ignore hidden></p></div>
+              </li>;
+            })}</ul>}
+            <div class="benefit-row-meta"><span data-benefit-row-date>{primary.eventDate && <time datetime={primary.eventDate}>{formatDay(locale,primary.eventDate)}</time>}{!primary.eventDate && primary.validThrough && <>{t('Code valid through')} <time datetime={primary.validThrough}>{formatDay(locale,primary.validThrough)}</time></>}</span><a class="text-link" href={href(locale,benefitPath(record))}>{t('Offer details')} <span aria-hidden="true">↗</span></a></div></div>
         </article>;
       })}</div>
     </section>)}
 
     <section class="benefits-contact" aria-labelledby="benefits-contact-title"><div><h2 id="benefits-contact-title">{t('Questions or a correction?')}</h2><p>{t('If an offer has changed, send us the page link and the detail that needs updating. For tickets, payment or refunds, contact the provider directly.')}</p><a class="text-link" href={emailLink(t('SIGS benefit correction'))}>{t('Email SIGS about an offer')} <span aria-hidden="true">↗</span></a></div><div><h2>{t('Offer a benefit to the community')}</h2><p>{t('Run a local business or organize an event? Email us with the offer, eligibility and dates.')}</p><a class="text-link" href={emailLink(t('SIGS community benefit proposal'))}><bdi>sigs@uci.edu</bdi></a></div></section>
   </div>
+  <p class="sr-only" data-pagefind-ignore data-benefit-copy-status role="status" aria-live="polite" aria-atomic="true"></p>
 </div>
 <script type="application/ld+json" is:inline set:html={serializeMetadata(benefitsDirectoryMetadata(locale,orderedRecords,t('Community benefits')))} />
 <script>import {setupBenefitDirectory} from '../scripts/benefits'; document.querySelectorAll<HTMLElement>('[data-benefits-directory]').forEach(setupBenefitDirectory);</script>
